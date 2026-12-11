@@ -1,0 +1,36 @@
+# Publications page (newest first). Fields:
+#   title, authors (HTML; my name in <b>), venue, status, image (transparent PNG in /img/pubs/), alt,
+#   links: list of {label, url}
+- title: "Impact of HPV testing for cervical cancer screening in India: a national and subnational modelling study"
+  authors: "<b>S Arvinth</b>, Rashmi Tiwari, Prerna Bhalla, …, Prashant Mathur, Ganesh Ramakrishnan, Nirav Bhatt"
+  venue: The Lancet Global Health
+  status: Under review
+  image: /img/pubs/hpv-testing-model.png
+  alt: "Compartmental model of HPV infection, progression to cervical cancer, recovery and reinfection across age bands"
+  links:
+    - { label: Preprint, url: "https://www.medrxiv.org/content/10.1101/2025.07.29.25332380v1" }
+    - { label: Code, url: "https://github.com/s-arvinth/hpv-testing-model-india" }
+- title: "At what probability of occult pelvic nodal disease does whole-pelvic radiotherapy become beneficial?"
+  authors: "Srinivas Chilukuri, <b>S Arvinth</b>, Sham Sundar, Priyamvada Maitre, Vedang Murthy"
+  venue: Clinical and Translational Radiation Oncology
+  status: Published
+  image: /img/pubs/ctro-decision-tree.png
+  alt: "Decision tree comparing whole-pelvic and prostate-only radiotherapy, with the threshold probability formula"
+  links:
+    - { label: Paper, url: "https://doi.org/10.1016/j.ctro.2026.101377" }
+- title: "Markov modelling for estimating transition probabilities for malnutrition during the first two years of life"
+  authors: "Nirav Bhatt<sup>†</sup>, <b>S Arvinth</b><sup>†</sup>, Rasheda Khanam<sup>†</sup>, Naveed Iqbal<sup>†</sup>, …, Fyezah Jehan, Abdullah H. Baqui, Sunil Sazawal"
+  venue: Journal of Global Health
+  status: Accepted
+  image: /img/pubs/markov-states.png
+  alt: "Nine-state Markov model of child malnutrition with transitions between nutritional states"
+  links:
+    - { label: Code, url: "https://github.com/s-arvinth/amanhi-multistate-markov-malnutrition" }
+- title: "Understanding child growth patterns in the first two years of life: a SITAR analysis of AMANHI-ACT cohorts"
+  authors: "Sunil Sazawal<sup>†</sup>, Nirav Bhatt<sup>†</sup>, Rasheda Khanam<sup>†</sup>, Naveed Iqbal<sup>†</sup>, <b>S Arvinth</b>, …, Usha Dhingra"
+  venue: Journal of Global Health
+  status: Accepted
+  image: /img/pubs/sitar-model.png
+  alt: "How SITAR size, timing and intensity parameters shift a child's growth curve from the mean curve"
+  links:
+    - { label: Code, url: "https://github.com/s-arvinth/amanhi-sitar-infant-growth-trajectories" }
