@@ -42,6 +42,13 @@
       @media (max-width: 767px) {
         .hero-full-container h1 { font-size: 40px; min-height: 7.8em; }
       }
+      /* Icon links (GitHub, LinkedIn, Scholar, ...) on the right of the homepage text; edit links in _data/social.yml */
+      :root { --icon-size: 30px; --icon-gap: 20px; --icon-color: #34495e; --icon-hover: #2563eb; }
+      .social-icons { display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: var(--icon-gap); padding-top: 34px; }
+      .social-icon { display: inline-flex; color: var(--icon-color) !important; transition: color .15s ease, transform .15s ease; }
+      .social-icon svg { height: var(--icon-size); width: auto; fill: currentColor; display: block; }
+      .social-icon:hover, .social-icon:focus { color: var(--icon-hover) !important; transform: translateY(-2px); text-decoration: none; }
+      @media (max-width: 991px) { .social-icons { justify-content: center; padding: 10px 0 30px; } }
     </style>
     {% if site.google_analytics and jekyll.environment == 'production' %}
     {% include analytics.html %}
