@@ -1,0 +1,10 @@
+{%- if site.data.news and site.data.news.size > 0 -%}
+<section class="news" aria-labelledby="news-title">
+  <h3 id="news-title">Recent news</h3>
+  <ul>
+  {%- for n in site.data.news limit: 6 -%}
+    <li><span class="news-date">{{ n.date }}</span>{{ n.text }}</li>
+  {%- endfor -%}
+  </ul>
+</section>
+{%- endif -%}
