@@ -1,9 +1,10 @@
-# Recent news on the homepage (under the icons). Newest first.
-# date: free text shown above the item (e.g. "Dec 2026").  text: may contain HTML links.
+# "News and Events" box on the homepage (under the icons). Newest first.
+#   date:  shown above the item (any text, e.g. "Dec 2026" or "12-10-2026")
+#   text:  the news itself (may contain HTML)
+#   link / link_label: optional; shows as e.g. "Paper »" on its own line
 - date: Dec 2026
-  text: >-
-    Our paper on when whole-pelvic radiotherapy becomes beneficial for prostate cancer is now published in
-    <a href="https://doi.org/10.1016/j.ctro.2026.101377" target="_blank" rel="noopener">Clinical and Translational Radiation Oncology</a>.
+  text: Our paper on when whole-pelvic radiotherapy becomes beneficial for prostate cancer is out in Clinical and Translational Radiation Oncology!
+  link: https://doi.org/10.1016/j.ctro.2026.101377
+  link_label: Paper
 - date: Dec 2026
-  text: >-
-    Two papers on early childhood growth and malnutrition in LMICs accepted in the <em>Journal of Global Health</em>.
+  text: Two papers on early childhood growth and malnutrition in LMICs accepted in the Journal of Global Health.

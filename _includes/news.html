@@ -1,10 +1,14 @@
 {%- if site.data.news and site.data.news.size > 0 -%}
 <section class="news" aria-labelledby="news-title">
-  <h3 id="news-title">Recent news</h3>
-  <ul>
+  <h3 id="news-title">News and Events</h3>
+  <hr>
+  <div class="news-items">
   {%- for n in site.data.news limit: 6 -%}
-    <li><span class="news-date">{{ n.date }}</span>{{ n.text }}</li>
+    <div class="news-item">
+      <div class="news-item-date">{{ n.date }}</div>
+      <div class="news-item-text">{{ n.text }}{% if n.link and n.link != "" %}<br><a href="{{ n.link }}" target="_blank" rel="noopener">{{ n.link_label | default: "Read more" }} &raquo;</a>{% endif %}</div>
+    </div>
   {%- endfor -%}
-  </ul>
+  </div>
 </section>
 {%- endif -%}

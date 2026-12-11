@@ -56,14 +56,23 @@
       nav.navbar a { font-family: "Manrope", Helvetica, Arial, sans-serif !important; font-size: 17px !important; font-weight: 400 !important; }
       footer p, footer a { font-family: "Poppins", Helvetica, Arial, sans-serif !important; font-size: 18px !important; font-weight: 500 !important; }
       body, .home-content { background-color: #f8fafc !important; }
-      /* Recent news (under the icons); items live in _data/news.yml, newest first */
-      .news { margin-top: 34px; }
-      .news h3 { font-family: "Outfit", Helvetica, Arial, sans-serif; font-weight: 700; font-size: 26px; letter-spacing: 0.5px; color: #34495e; margin: 0 0 14px; }
-      .news ul { list-style: none; padding: 0; margin: 0; border-left: 2px solid #dbe3ec; }
-      .news li { position: relative; padding: 0 0 16px 18px; font-family: "Montserrat", Helvetica, Arial, sans-serif; font-size: 15px; line-height: 1.55; color: #34495e; }
-      .news li::before { content: ""; position: absolute; left: -6px; top: 6px; width: 10px; height: 10px; border-radius: 50%; background: #0a66c2; }
-      .news .news-date { display: block; font-size: 12px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: #8796a8; margin-bottom: 2px; }
-      .news a { color: #0a66c2; }
+      /* News and Events box (under the icons), modelled on anlab.stanford.edu; items in _data/news.yml.
+         All looks are set by the variables below (site_editor.html changes these). */
+      .news {
+        --news-bg: #E4EEFA; --news-ink: #6E8A9D; --news-link: #6E8A9D; --news-rule: #6E8A9D;
+        --news-pad: 40px; --news-radius: 0px; --news-gap: 28px;
+        --news-rule-width: 3px; --news-rule-length: 50%;
+        --news-title-font: "Outfit"; --news-title-size: 24px; --news-title-weight: 700;
+        --news-font: "Montserrat"; --news-date-size: 16px; --news-date-weight: 600; --news-text-size: 16px; --news-line: 1.55;
+        margin-top: 34px; padding: var(--news-pad); background: var(--news-bg); color: var(--news-ink); border-radius: var(--news-radius);
+      }
+      .news h3 { font-family: var(--news-title-font), Helvetica, Arial, sans-serif; font-size: var(--news-title-size); font-weight: var(--news-title-weight); color: var(--news-ink); margin: 0; }
+      .news hr { border: 0; border-top: var(--news-rule-width) solid var(--news-rule); width: var(--news-rule-length); margin: 18px 0 24px; }
+      .news .news-item { font-family: var(--news-font), Helvetica, Arial, sans-serif; line-height: var(--news-line); }
+      .news .news-item + .news-item { margin-top: var(--news-gap); }
+      .news .news-item-date { font-size: var(--news-date-size); font-weight: var(--news-date-weight); }
+      .news .news-item-text { font-size: var(--news-text-size); }
+      .news a, .news a:hover { color: var(--news-link) !important; font-family: inherit !important; font-size: inherit !important; }
       @media (max-width: 991px) { .news { margin: 0 0 40px; } }
     </style>
     {% if site.google_analytics and jekyll.environment == 'production' %}
