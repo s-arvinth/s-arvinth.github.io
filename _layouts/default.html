@@ -74,6 +74,12 @@
       .news .news-item-text { font-size: var(--news-text-size); }
       .news a, .news a:hover { color: var(--news-link) !important; font-family: inherit !important; font-size: inherit !important; }
       @media (max-width: 991px) { .news { margin: 0 0 40px; } }
+      /* Layout chosen in site_editor.html (desktop and laptop only; phones keep the stacked layout) */
+      @media (min-width: 992px) {
+        .home-content .row > div:first-child { transform: translate(-47px, 4px) !important; }
+        .home-content .social-icons { transform: translate(40px, -7px) !important; }
+        .home-content .news { transform: translate(100px, -14px) !important; }
+      }
     </style>
     {% if site.google_analytics and jekyll.environment == 'production' %}
     {% include analytics.html %}
