@@ -4,7 +4,7 @@
 - title: "Impact of HPV testing for cervical cancer screening in India: a national and subnational modelling study"
   authors: "<b>S Arvinth</b>, Rashmi Tiwari, Prerna Bhalla, …, Prashant Mathur, Ganesh Ramakrishnan, Nirav Bhatt"
   venue: The Lancet Global Health
-  status: Under review
+  status: Submitted
   image: /img/pubs/hpv-testing-model.png
   alt: "Compartmental model of HPV infection, progression to cervical cancer, recovery and reinfection across age bands"
   links:
@@ -21,7 +21,7 @@
 - title: "Markov modelling for estimating transition probabilities for malnutrition during the first two years of life"
   authors: "Nirav Bhatt<sup>†</sup>, <b>S Arvinth</b><sup>†</sup>, Rasheda Khanam<sup>†</sup>, Naveed Iqbal<sup>†</sup>, …, Fyezah Jehan, Abdullah H. Baqui, Sunil Sazawal"
   venue: Journal of Global Health
-  status: Accepted
+  status: Revised & resubmitted
   image: /img/pubs/markov-states.png
   alt: "Nine-state Markov model of child malnutrition with transitions between nutritional states"
   links:
@@ -29,7 +29,7 @@
 - title: "Understanding child growth patterns in the first two years of life: a SITAR analysis of AMANHI-ACT cohorts"
   authors: "Sunil Sazawal<sup>†</sup>, Nirav Bhatt<sup>†</sup>, Rasheda Khanam<sup>†</sup>, Naveed Iqbal<sup>†</sup>, <b>S Arvinth</b>, …, Usha Dhingra"
   venue: Journal of Global Health
-  status: Accepted
+  status: Revised & resubmitted
   image: /img/pubs/sitar-model.png
   alt: "How SITAR size, timing and intensity parameters shift a child's growth curve from the mean curve"
   links:

@@ -3,16 +3,16 @@ layout: page
 title: Publications
 ---
 
-<div class="container pubs">
+<div class="container pubs" data-layout="{{ site.data.pub_style.layout | default: 'zigzag' }}">
   {%- for p in site.data.publications -%}
   <article class="pub">
     <div class="pub-figure"><img src="{{ p.image }}" alt="{{ p.alt }}" loading="lazy"></div>
     <div class="pub-body">
       <h2 class="pub-title">{{ p.title }}</h2>
       <p class="pub-authors">{{ p.authors }}</p>
-      <p class="pub-venue"><em>{{ p.venue }}</em>{% if p.status %} <span class="pub-status pub-status-{{ p.status | slugify }}">{{ p.status }}</span>{% endif %}</p>
+      <p class="pub-venue"><em>{{ p.venue }}</em>{% if p.status %}<span class="pub-status pub-status-{{ p.status | slugify }}">{{ p.status }}</span>{% endif %}</p>
       {%- if p.links -%}
-      <p class="pub-links">{% for l in p.links %}<a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.label }} &raquo;</a>{% endfor %}</p>
+      <p class="pub-links">{% for l in p.links %}<a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.label }}</a>{% endfor %}</p>
       {%- endif -%}
     </div>
   </article>
