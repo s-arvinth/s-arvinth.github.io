@@ -82,7 +82,7 @@
       }
       /* Publications page. Data: _data/publications.yml. Layout + look: _data/pub_style.yml and the --pub-* variables below
          (both set from site_editor.html, Publications tab). Layouts: showcase | zigzag | cards | wide | compact */
-      .pubs {
+      .section-container:has(.pubs) {
         --pub-ink: #34495e; --pub-rule: #e2e8f0; --pub-bg: transparent; --pub-card-bg: #ffffff; --pub-card-radius: 14px; --pub-card-shadow: 0 1px 3px rgba(15,23,42,.08);
         --pub-gap: 40px; --pub-row-pad: 44px; --pub-fig-max-h: 420px; --pub-fig-share: 56%;
         --pub-pagetitle-font: "Outfit"; --pub-pagetitle-size: 44px; --pub-pagetitle-weight: 600; --pub-pagetitle-color: #34495e; --pub-pagetitle-spacing: 1px;
@@ -92,8 +92,9 @@
         --st-pub-bg: #dcfce7; --st-pub-ink: #166534; --st-sub-bg: #fef3c7; --st-sub-ink: #92400e; --st-rev-bg: #e0f2fe; --st-rev-ink: #075985;
         --ln-font: "Montserrat"; --ln-size: 14px; --ln-weight: 600; --ln-case: none; --ln-spacing: 0.3px; --ln-color: #0a66c2; --ln-bg: transparent; --ln-border: transparent;
         --ln-radius: 0px; --ln-pad: 0px; --ln-gap: 18px; --ln-underline: none; --ln-suffix: " \00BB"; --ln-hover-bg: transparent; --ln-hover-color: #0a66c2;
-        padding-bottom: 50px; background: var(--pub-bg);
       }
+      .pubs { padding-bottom: 50px; background: var(--pub-bg); }
+      .pubs[data-layout="cards"]::before, .pubs[data-layout="cards"]::after { display: none !important; }
       .section-container:has(.pubs) .page-title { font-family: var(--pub-pagetitle-font), Helvetica, Arial, sans-serif !important; font-size: var(--pub-pagetitle-size) !important; font-weight: var(--pub-pagetitle-weight) !important; color: var(--pub-pagetitle-color) !important; letter-spacing: var(--pub-pagetitle-spacing); }
       .pub { padding: var(--pub-row-pad) 0; border-bottom: 1px solid var(--pub-rule); }
       .pub:last-of-type { border-bottom: 0; }
