@@ -24,7 +24,6 @@ experience:
     logos: [{ src: wsai.png, alt: "Wadhwani School of Data Science and AI, IIT Madras" }]
     sub: 'Advisors: <a href="https://wsai.iitm.ac.in/faculty/nirav-bhatt/" target="_blank" rel="noopener">Prof. Nirav Bhatt</a>, <a href="https://www.cse.iitb.ac.in/~ganesh/" target="_blank" rel="noopener">Prof. Ganesh Ramakrishnan</a>'
     chips: ["Intervention impact modelling", "Machine learning for health", "Metabolic modelling"]
-    note: "Recipient of a merit-based research fellowship, awarded to exceptional graduates"
     partner: { text: "In collaboration with", name: "ICMR-NINE", url: "https://icmrnine.org", src: icmr-nine.png }
   - when: "Jul 2024 – Jun 2025"
     place: "Mumbai, India"
@@ -33,7 +32,6 @@ experience:
     logos: [{ src: ndmc.png, alt: "National Disease Modelling Consortium" }, { src: iitb.png, alt: "IIT Bombay" }]
     sub: 'Advisors: <a href="https://wsai.iitm.ac.in/faculty/nirav-bhatt/" target="_blank" rel="noopener">Prof. Nirav Bhatt</a>, <a href="https://www.cse.iitb.ac.in/~ganesh/" target="_blank" rel="noopener">Prof. Ganesh Ramakrishnan</a>'
     chips: ["Spatiotemporal modelling", "Longitudinal data analysis", "Disease forecasting"]
-    note: "Nominated for the Batch of 1979 Award for the best dual-degree thesis in Biological Sciences"
   - when: "Dec 2024 – Mar 2026"
     place: "Remote"
     title: "Undergraduate Research Thesis"
@@ -64,6 +62,8 @@ manuscripts:
   - title: "Machine learning maps the global distribution of cervical HPV infection"
     sub: "<b>Arvinth Shanmugam</b><sup>†</sup>, Prerna Bhalla<sup>†</sup>, Sainath Raja, Daljeet Singh, Nirav Bhatt"
 
+# Talks and Teaching are not shown on the Experience page since 13 Dec 2026: each will get its own page (like Experience and Publications).
+# The data stays here for those pages.
 talks:
   - when: "Oct 2026"
     place: "MAHE, Manipal, India"
@@ -144,11 +144,24 @@ service:
     place: "Puducherry, India"
     title: "Volunteer Teacher & Mentor"
     org: '<a href="https://avantifellows.org" target="_blank" rel="noopener">Avanti Fellows</a>'
-    mono: "AF"
+    logos: [{ src: avanti-fellows.svg, alt: "Avanti Fellows" }]
     note: "Taught JEE-level physics, chemistry and maths to under-resourced students; mentored 40 students, 12 of whom secured admission to IITs and NITs"
 
+# Union of the Skills rows of every CV version plus the user's own list (13 Dec 2026), sorted into groups; nothing appears twice.
 skills:
-  - label: "Languages"
-    items: ["Python", "R", "Bash", "HTML", "Markdown", "LaTeX"]
-  - label: "Libraries & tools"
-    items: ["NumPy", "SciPy", "pandas", "Matplotlib", "seaborn", "ggplot2", "scikit-learn", "statsmodels", "PyTorch", "COBRApy", "Optuna", "Gurobi", "sentence-transformers", "Beautiful Soup", "Git"]
+  - label: "Programming"
+    items: ["Python", "R", "Bash", "Java"]
+  - label: "Markup & formats"
+    items: ["LaTeX", "Markdown", "HTML", "JSON", "YAML", "CSV", "Parquet", "Excel"]
+  - label: "Machine learning"
+    items: ["scikit-learn", "PyTorch", "XGBoost", "LightGBM", "CatBoost", "TabPFN", "SHAP", "Optuna", "sentence-transformers"]
+  - label: "Data & statistics"
+    items: ["NumPy", "SciPy", "pandas", "statsmodels"]
+  - label: "Modelling & optimisation"
+    items: ["COBRApy", "Gurobi"]
+  - label: "Visualisation"
+    items: ["Matplotlib", "seaborn", "ggplot2"]
+  - label: "Data extraction"
+    items: ["Beautiful Soup", "pdfplumber", "pypdf", "Tesseract OCR"]
+  - label: "Version control"
+    items: ["Git", "GitHub"]

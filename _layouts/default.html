@@ -159,12 +159,12 @@
         --xp-pt-font: "Outfit"; --xp-pt-size: 50px; --xp-pt-weight: 700; --xp-pt-color: #34495e;
         --xp-ink: #34495e; --xp-title: #1f2937; --xp-muted: #6e8a9d; --xp-rule: #dbe6f3; --xp-link: #0a66c2; --xp-accent: #34495e; --xp-bg: #f8fafc;
         --xp-font: "Raleway"; --xp-size: 15px; --xp-line: 1.55;
-        --xp-h-font: "Outfit"; --xp-h-size: 26px; --xp-h-weight: 700; --xp-h-color: #34495e;
+        --xp-h-font: "Outfit"; --xp-h-size: 32px; --xp-h-weight: 700; --xp-h-color: #34495e;
         --xp-t-font: "Lato"; --xp-t-size: 19px; --xp-t-weight: 700;
         --xp-when-font: "Lato"; --xp-when-size: 11px; --xp-when-weight: 800; --xp-when-case: uppercase; --xp-when-spacing: 1px;
         --xp-chip-bg: #eef3f9; --xp-chip-ink: #355070; --xp-chip-border: transparent; --xp-chip-radius: 4px; --xp-chip-size: 12.5px; --xp-chip-pad: 3px 10px; --xp-chip-sep: "";
         --xp-logo-h: 58px; --xp-logo-filter: none;
-        --xp-tl-logo: 128px; --xp-tl-logo-align: center; --xp-tl-logo-gap: 30px;
+        --xp-tl-logo: 144px; --xp-tl-logo-align: start; --xp-tl-logo-gap: 30px; --xp-tl-width: 930px;
         --xp-card: #ffffff; --xp-radius: 16px; --xp-shadow: 0 1px 3px rgba(15,23,42,.08);
         --xp-sec-gap: 44px; --xp-item-gap: 24px;
       }
@@ -186,7 +186,7 @@
       .xp-nav a[hidden] { display: none !important; }
       .xp-sec { margin: 0 0 var(--xp-sec-gap); min-width: 0; scroll-margin-top: 100px; }
       .xp-sec[hidden] { display: none !important; }
-      .xp-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin: 0 0 16px; }
+      .xp-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin: 0 0 20px; }
       .xp-h { font-family: var(--xp-h-font), Helvetica, Arial, sans-serif !important; font-size: var(--xp-h-size) !important; font-weight: var(--xp-h-weight) !important; color: var(--xp-h-color) !important; letter-spacing: .3px; margin: 0 !important; }
       .xp-more { font: 600 14px "Lato", Helvetica, Arial, sans-serif; letter-spacing: .3px; white-space: nowrap; }
       .xp-headnote { display: inline-flex; align-items: center; gap: 8px; font: 600 13.5px "Lato", Helvetica, Arial, sans-serif; color: var(--xp-muted); white-space: nowrap; }
@@ -252,8 +252,9 @@
       }
 
       /* 2. timeline: one line down the page, dates on its left; a big logo box of one fixed size beside every entry
-            (left or right: data-logo-side; plain, white tile or outline: data-logo-tile) */
-      .xp[data-layout="timeline"] .xp-sections { max-width: 1040px; }
+            (left or right: data-logo-side; plain, white tile or outline: data-logo-tile). --xp-tl-width is the width of the whole
+            column: with the logo on the right, a smaller width brings the logo closer to the text. */
+      .xp[data-layout="timeline"] .xp-sections { max-width: var(--xp-tl-width); }
       .xp[data-layout="timeline"] .xp-list, .xp[data-layout="alternate"] .xp-list { position: relative; }
       @media (min-width: 768px) {
         .xp[data-layout="timeline"] { --tl-when: 150px; }
@@ -387,6 +388,7 @@
       @media (max-width: 767px) {
         .section-container:has(.xp) { --xp-logo-h: 44px; --xp-sec-gap: 36px; }
         .section-container:has(.xp) .page-title { font-size: 40px !important; }
+        .xp-h { font-size: calc(var(--xp-h-size) * .8) !important; }
         .xp-bar { justify-content: space-between; }
         .xp[data-layout="cards"] .xp-item, .xp[data-layout="cards"] .xp-panel { padding: 20px; }
         .xp[data-layout="cards"] .xp-media img { max-width: 110px; }
