@@ -99,37 +99,40 @@ conferences:
 awards:
   - when: "2026"
     title: "Short talk, Nature Conference"
-    note: "One of 4 abstracts selected from ~200 to speak alongside invited speakers"
+    sub: "One of 4 abstracts selected from ~200 to speak alongside invited speakers"
   - when: "2025"
     title: "Post-Baccalaureate Fellowship"
-    note: "Merit-based research fellowship, Wadhwani School of Data Science & AI"
+    sub: "Merit-based research fellowship, Wadhwani School of Data Science & AI"
   - when: "2026"
     title: "WSAI Travel Grant"
-    note: "To attend the Nature Conference 2026 at MAHE, Manipal"
+    sub: "To attend the Nature Conference 2026 at MAHE, Manipal"
   - when: "2024"
     title: "Amazon ML Challenge"
-    note: "Team ranked 130th in India out of ~15,000 teams"
+    sub: "Team ranked 130th in India out of ~15,000 teams"
   - when: "2023"
     title: "Ministry of Railways Travel Grant"
-    note: "Competitive award to attend European Hyperloop Week 2023, Scotland"
+    sub: "Competitive award to attend European Hyperloop Week 2023, Scotland"
   - when: "2022"
     title: "Ministry of Railways Travel Grant"
-    note: "Competitive award to attend European Hyperloop Week 2022, Netherlands"
+    sub: "Competitive award to attend European Hyperloop Week 2022, Netherlands"
 
 teaching:
   - when: "Jul – Nov 2026"
+    logos: [{ src: iitm.png, alt: "IIT Madras" }]
     title: "Introduction to Deep Learning"
     link: { label: "Slides", url: "https://github.com/s-arvinth/Deep-Learning-DA3409-Slides" }
     org: 'Dept. of Data Science &amp; AI · Instructor: <a href="https://wsai.iitm.ac.in/faculty/nirav-bhatt/" target="_blank" rel="noopener">Prof. Nirav Bhatt</a>'
-    note: "Developed the complete lecture content (~30 slide decks), from universal approximation and backpropagation to transformers and GNNs"
+    sub: "Developed the complete lecture content (~30 slide decks), from universal approximation and backpropagation to transformers and GNNs"
   - when: "Jan – May 2025"
+    logos: [{ src: iitm.png, alt: "IIT Madras" }]
     title: "Genomics and Proteomics"
     org: "Dept. of Biotechnology · Instructor: Prof. Nitish R. Mahapatra"
-    note: "Supported a class of 50+ students; wrote and graded assignment problems"
+    sub: "Supported a class of 50+ students; wrote and graded assignment problems"
   - when: "Jul – Nov 2024"
+    logos: [{ src: iitm.png, alt: "IIT Madras" }]
     title: "Life Sciences"
     org: "Dept. of Biotechnology · Instructor: Prof. Narayanan Madaboosi"
-    note: "Mentored 100+ students; designed assignments and project briefs; ran and graded a 24-team presentation project"
+    sub: "Mentored 100+ students; designed assignments and project briefs; ran and graded a 24-team presentation project"
 
 service:
   - when: "Sep 2021 – Apr 2023"

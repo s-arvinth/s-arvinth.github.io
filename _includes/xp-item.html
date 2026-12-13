@@ -1,16 +1,15 @@
-{%- comment -%} One experience-style card. include.e = entry from _data/cv.yml; include.wide = span the full row {%- endcomment -%}
+{%- comment -%} One entry on the Experience page. include.e = entry from _data/cv.yml; include.feature = highlighted entry.
+Three children (media, when, content) so each layout can place them with CSS grid. {%- endcomment -%}
 {%- assign e = include.e -%}
-<article class="xp-card{% if include.wide %} xp-card--wide{% endif %}">
-  <div class="xp-top">
-    <div class="xp-logos">
-      {%- for l in e.logos -%}<img src="/img/logos/{{ l.src }}" alt="{{ l.alt }}" loading="lazy">{%- endfor -%}
-      {%- if e.mono -%}<span class="xp-mono" aria-hidden="true">{{ e.mono }}</span>{%- endif -%}
-      {%- if e.tag -%}<span class="xp-tag xp-tag--{{ e.tag | slugify }}">{{ e.tag }}</span>{%- endif -%}
-    </div>
-    <div class="xp-when">{{ e.when }}{% if e.place %}<span>{{ e.place }}</span>{% endif %}</div>
+<article class="xp-item{% if include.feature %} xp-item--feature{% endif %}{% unless e.logos or e.mono %} xp-item--nologo{% endunless %}">
+  <div class="xp-media">
+    {%- for l in e.logos -%}<img src="/img/logos/{{ l.src }}" alt="{{ l.alt }}" loading="lazy">{%- endfor -%}
+    {%- if e.mono -%}<span class="xp-mono" aria-hidden="true">{{ e.mono }}</span>{%- endif -%}
   </div>
-  <div class="xp-body">
+  <div class="xp-when">{%- if e.when -%}<b>{{ e.when }}</b>{%- endif -%}{%- if e.place -%}<span>{{ e.place }}</span>{%- endif -%}</div>
+  <div class="xp-content">
     <div class="xp-main">
+      {%- if e.tag -%}<span class="xp-tag xp-tag--{{ e.tag | slugify }}">{{ e.tag }}</span>{%- endif -%}
       <h3 class="xp-title">{{ e.title }}{% if e.link %} <a class="xp-ext" href="{{ e.link.url }}" target="_blank" rel="noopener">{{ e.link.label }} &raquo;</a>{% endif %}</h3>
       {%- if e.org -%}<div class="xp-org">{{ e.org }}</div>{%- endif -%}
       {%- if e.sub -%}<div class="xp-sub">{{ e.sub }}</div>{%- endif -%}

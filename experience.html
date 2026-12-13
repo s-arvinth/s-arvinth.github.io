@@ -3,7 +3,7 @@ layout: page
 title: Experience
 ---
 {%- assign cv = site.data.cv -%}
-<div class="container xp">
+<div class="container xp" data-layout="{{ site.data.xp_style.layout | default: 'cards' }}">
   <div class="xp-bar">
     <div class="xp-switch" role="tablist" aria-label="How to view this page">
       <button type="button" role="tab" data-xp="web" aria-selected="true">On this page</button>
@@ -12,88 +12,85 @@ title: Experience
     <a class="xp-download" href="/Arvinth_Shanmugam_CV.pdf" download title="Download the CV as a PDF"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5v8.2m0 0L4.8 6.5M8 9.7l3.2-3.2M2.5 11.5v2h11v-2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Download CV</a>
   </div>
 
-  <div data-pane="web">
-    <div class="xp-grid xp-grid--split">
-      <section class="xp-sec">
-        <div class="xp-head"><h2 class="xp-h">Education</h2></div>
-        {%- for e in cv.education -%}{% include xp-card.html e=e %}{%- endfor -%}
+  <div class="xp-web" data-pane="web">
+    <nav class="xp-nav" aria-label="Sections">
+      <a href="#xp-education">Education</a>
+      <a href="#xp-interests">Interests</a>
+      <a href="#xp-research">Research</a>
+      <a href="#xp-talks">Talks</a>
+      <a href="#xp-manuscripts">Manuscripts</a>
+      <a href="#xp-conferences">Conferences</a>
+      <a href="#xp-awards">Awards</a>
+      <a href="#xp-teaching">Teaching</a>
+      <a href="#xp-leadership">Leadership</a>
+      <a href="#xp-skills">Skills</a>
+    </nav>
+
+    <div class="xp-sections">
+      <div class="xp-pair">
+        <section class="xp-sec" id="xp-education">
+          <div class="xp-head"><h2 class="xp-h">Education</h2></div>
+          <div class="xp-list">{%- for e in cv.education -%}{% include xp-item.html e=e %}{%- endfor -%}</div>
+        </section>
+        <section class="xp-sec" id="xp-interests">
+          <div class="xp-head"><h2 class="xp-h">Research interests</h2></div>
+          <div class="xp-list xp-list--panel"><div class="xp-panel">
+            {%- for r in cv.interests -%}
+            <div class="xp-group"><div class="xp-label">{{ r.label }}</div><div class="xp-chips">{% for c in r.items %}<span class="xp-chip">{{ c }}</span>{% endfor %}</div></div>
+            {%- endfor -%}
+          </div></div>
+        </section>
+      </div>
+
+      <section class="xp-sec" id="xp-research">
+        <div class="xp-head"><h2 class="xp-h">Research experience</h2></div>
+        <div class="xp-list xp-list--2">
+          {%- for e in cv.experience -%}
+            {%- if forloop.first -%}{% include xp-item.html e=e feature=true %}{%- else -%}{% include xp-item.html e=e %}{%- endif -%}
+          {%- endfor -%}
+        </div>
       </section>
-      <section class="xp-sec">
-        <div class="xp-head"><h2 class="xp-h">Research interests</h2></div>
-        <article class="xp-card">
-          {%- for r in cv.interests -%}
+
+      <section class="xp-sec" id="xp-talks">
+        <div class="xp-head"><h2 class="xp-h">Selected talks</h2></div>
+        <div class="xp-list xp-list--2">{%- for e in cv.talks -%}{% include xp-item.html e=e %}{%- endfor -%}</div>
+      </section>
+
+      <section class="xp-sec" id="xp-manuscripts">
+        <div class="xp-head"><h2 class="xp-h">Manuscripts in preparation</h2><a class="xp-more" href="/publications.html">Published papers &raquo;</a></div>
+        <div class="xp-list xp-list--3">{%- for e in cv.manuscripts -%}{% include xp-item.html e=e %}{%- endfor -%}</div>
+      </section>
+
+      <section class="xp-sec" id="xp-conferences">
+        <div class="xp-head"><h2 class="xp-h">Conferences and workshops</h2></div>
+        <div class="xp-list xp-list--2">{%- for e in cv.conferences -%}{% include xp-item.html e=e %}{%- endfor -%}</div>
+      </section>
+
+      <section class="xp-sec" id="xp-awards">
+        <div class="xp-head"><h2 class="xp-h">Honours and awards</h2></div>
+        <div class="xp-list xp-list--3">{%- for e in cv.awards -%}{% include xp-item.html e=e %}{%- endfor -%}</div>
+      </section>
+
+      <section class="xp-sec" id="xp-teaching">
+        <div class="xp-head"><h2 class="xp-h">Teaching</h2><span class="xp-headnote"><img src="/img/logos/iitm.png" alt="" loading="lazy">Teaching Assistant, IIT Madras</span></div>
+        <div class="xp-list xp-list--3">{%- for e in cv.teaching -%}{% include xp-item.html e=e %}{%- endfor -%}</div>
+      </section>
+
+      <section class="xp-sec" id="xp-leadership">
+        <div class="xp-head"><h2 class="xp-h">Leadership and volunteering</h2></div>
+        <div class="xp-list xp-list--2">{%- for e in cv.service -%}{% include xp-item.html e=e %}{%- endfor -%}</div>
+      </section>
+
+      <section class="xp-sec" id="xp-skills">
+        <div class="xp-head"><h2 class="xp-h">Skills</h2></div>
+        <div class="xp-list xp-list--panel"><div class="xp-panel">
+          {%- for r in cv.skills -%}
           <div class="xp-group"><div class="xp-label">{{ r.label }}</div><div class="xp-chips">{% for c in r.items %}<span class="xp-chip">{{ c }}</span>{% endfor %}</div></div>
           {%- endfor -%}
-        </article>
+        </div></div>
       </section>
+      <p class="xp-foot"><sup>†</sup> equal contribution</p>
     </div>
-
-    <section class="xp-sec">
-      <div class="xp-head"><h2 class="xp-h">Research experience</h2></div>
-      <div class="xp-grid xp-grid--2">
-        {%- for e in cv.experience -%}
-          {%- if forloop.first -%}{% include xp-card.html e=e wide=true %}{%- else -%}{% include xp-card.html e=e %}{%- endif -%}
-        {%- endfor -%}
-      </div>
-    </section>
-
-    <section class="xp-sec">
-      <div class="xp-head"><h2 class="xp-h">Selected talks</h2></div>
-      <div class="xp-grid xp-grid--2">
-        {%- for e in cv.talks -%}{% include xp-card.html e=e %}{%- endfor -%}
-      </div>
-    </section>
-
-    <section class="xp-sec">
-      <div class="xp-head"><h2 class="xp-h">Manuscripts in preparation</h2><a class="xp-more" href="/publications.html">Published papers &raquo;</a></div>
-      <div class="xp-grid xp-grid--3">
-        {%- for m in cv.manuscripts -%}
-        <article class="xp-card xp-card--compact"><h3 class="xp-title">{{ m.title }}</h3><div class="xp-sub">{{ m.sub }}</div></article>
-        {%- endfor -%}
-      </div>
-    </section>
-
-    <section class="xp-sec">
-      <div class="xp-head"><h2 class="xp-h">Conferences and workshops</h2></div>
-      <div class="xp-grid xp-grid--2">
-        {%- for e in cv.conferences -%}{% include xp-card.html e=e %}{%- endfor -%}
-      </div>
-    </section>
-
-    <section class="xp-sec">
-      <div class="xp-head"><h2 class="xp-h">Honours and awards</h2></div>
-      <div class="xp-grid xp-grid--3">
-        {%- for a in cv.awards -%}
-        <article class="xp-card xp-card--compact"><div class="xp-when xp-when--left">{{ a.when }}</div><h3 class="xp-title">{{ a.title }}</h3><div class="xp-sub">{{ a.note }}</div></article>
-        {%- endfor -%}
-      </div>
-    </section>
-
-    <section class="xp-sec">
-      <div class="xp-head"><h2 class="xp-h">Teaching</h2><span class="xp-headnote"><img src="/img/logos/iitm.png" alt="" loading="lazy">Teaching Assistant, IIT Madras</span></div>
-      <div class="xp-grid xp-grid--3">
-        {%- for t in cv.teaching -%}
-        <article class="xp-card xp-card--compact"><div class="xp-when xp-when--left">{{ t.when }}</div><h3 class="xp-title">{{ t.title }}{% if t.link %} <a class="xp-ext" href="{{ t.link.url }}" target="_blank" rel="noopener">{{ t.link.label }} &raquo;</a>{% endif %}</h3><div class="xp-org">{{ t.org }}</div><div class="xp-sub">{{ t.note }}</div></article>
-        {%- endfor -%}
-      </div>
-    </section>
-
-    <section class="xp-sec">
-      <div class="xp-head"><h2 class="xp-h">Leadership and volunteering</h2></div>
-      <div class="xp-grid xp-grid--2">
-        {%- for e in cv.service -%}{% include xp-card.html e=e %}{%- endfor -%}
-      </div>
-    </section>
-
-    <section class="xp-sec">
-      <div class="xp-head"><h2 class="xp-h">Skills</h2></div>
-      <article class="xp-card">
-        {%- for r in cv.skills -%}
-        <div class="xp-group"><div class="xp-label">{{ r.label }}</div><div class="xp-chips">{% for c in r.items %}<span class="xp-chip">{{ c }}</span>{% endfor %}</div></div>
-        {%- endfor -%}
-      </article>
-    </section>
-    <p class="xp-foot"><sup>†</sup> equal contribution</p>
   </div>
 
   <div class="xp-pdf" data-pane="pdf" hidden>
@@ -103,14 +100,61 @@ title: Experience
   </div>
 </div>
 <script>
+  /* XP-JS-START */
   (function () {
-    var tabs = document.querySelectorAll('.xp-switch button'), panes = document.querySelectorAll('.xp [data-pane]');
-    function show(v) {
+    var xp = document.querySelector('.xp'); if (!xp) return;
+    var LAYOUTS = ['cards', 'timeline', 'split', 'alternate', 'tabs', 'index'];
+    var secs = [].slice.call(xp.querySelectorAll('.xp-sec')), links = [].slice.call(xp.querySelectorAll('.xp-nav a'));
+    var layout = function () { return xp.getAttribute('data-layout'); };
+
+    /* preview a layout on the live site: experience.html?view=timeline */
+    try { var q = new URLSearchParams(location.search).get('view'); if (q && LAYOUTS.indexOf(q) > -1) xp.setAttribute('data-layout', q); } catch (e) {}
+
+    /* On this page / PDF */
+    var tabs = xp.querySelectorAll('.xp-switch button'), panes = xp.querySelectorAll('[data-pane]');
+    function showPane(v) {
       tabs.forEach(function (t) { t.setAttribute('aria-selected', t.dataset.xp === v); });
       panes.forEach(function (p) { p.hidden = p.dataset.pane !== v; });
-      try { history.replaceState(null, '', v === 'pdf' ? '#pdf' : location.pathname); } catch (e) {}
+      try { history.replaceState(null, '', location.pathname + location.search + (v === 'pdf' ? '#pdf' : '')); } catch (e) {}
     }
-    tabs.forEach(function (t) { t.onclick = function () { show(t.dataset.xp); }; });
-    if (location.hash === '#pdf') show('pdf');
+    tabs.forEach(function (t) { t.onclick = function () { showPane(t.dataset.xp); }; });
+    if (location.hash === '#pdf') showPane('pdf');
+
+    /* section links: tabs (one section at a time) or side index (scroll to it) */
+    function activate(id) {
+      secs.forEach(function (s) { s.classList.toggle('is-active', s.id === id); });
+      links.forEach(function (a) { a.classList.toggle('is-active', a.getAttribute('href') === '#' + id); });
+    }
+    links.forEach(function (a) {
+      a.addEventListener('click', function (ev) {
+        ev.preventDefault();
+        var id = a.getAttribute('href').slice(1), el = document.getElementById(id);
+        if (layout() === 'tabs') activate(id);
+        else if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+    function spy() {
+      if (layout() !== 'split') return;
+      var cur = secs[0];
+      secs.forEach(function (s) { if (!s.hidden && s.getBoundingClientRect().top < 180) cur = s; });
+      links.forEach(function (a) { a.classList.toggle('is-active', a.getAttribute('href') === '#' + cur.id); });
+    }
+    var ticking = false;
+    window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(function () { spy(); ticking = false; }); } }, { passive: true });
+
+    /* compact list: click a row to open it */
+    xp.addEventListener('click', function (ev) {
+      if (layout() !== 'index' || ev.target.closest('a')) return;
+      var it = ev.target.closest('.xp-item'); if (it) it.classList.toggle('is-open');
+    });
+
+    function sync() {
+      xp.querySelectorAll('.xp-item.is-open').forEach(function (i) { i.classList.remove('is-open'); });
+      if (layout() === 'tabs') { var on = xp.querySelector('.xp-sec.is-active:not([hidden])'); activate(on ? on.id : 'xp-research'); }
+      else spy();
+    }
+    activate('xp-research'); sync();
+    new MutationObserver(sync).observe(xp, { attributes: true, attributeFilter: ['data-layout'] });
   })();
+  /* XP-JS-END */
 </script>
