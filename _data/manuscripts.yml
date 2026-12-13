@@ -1,0 +1,8 @@
+# Manuscripts in preparation, listed under the papers on the Publications page (publications.html), the same in every view.
+# Fields: title, authors (HTML; my name in <b>).
+- title: "Elimination of cervical cancer in India through vaccination, screening and treatment: a state-level model"
+  authors: "<b>Arvinth Shanmugam</b>, Prerna Bhalla, Rashmi Tiwari, …, Prashant Mathur, Ganesh Ramakrishnan, Nirav Bhatt"
+- title: "Structured opportunistic prostate cancer screening in urban India: a modelling study for LMICs"
+  authors: "Srinivas Chilukuri, Sham Sundar, <b>Arvinth Shanmugam</b>, Nirav Bhatt"
+- title: "Machine learning maps the global distribution of cervical HPV infection"
+  authors: "<b>Arvinth Shanmugam</b><sup>†</sup>, Prerna Bhalla<sup>†</sup>, Sainath Raja, Daljeet Singh, Nirav Bhatt"

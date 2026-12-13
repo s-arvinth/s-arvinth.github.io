@@ -54,13 +54,7 @@ experience:
     sub: 'Advisors: Prof. Satya Chakravarthy, <a href="http://www.ae.iitm.ac.in/~murgi/murgi.html" target="_blank" rel="noopener">Prof. T. M. Muruganandam</a>'
     chips: ["Non-linear dynamics modelling", "Parameter and state estimation", "Adaptive control"]
 
-manuscripts:
-  - title: "Elimination of cervical cancer in India through vaccination, screening and treatment: a state-level model"
-    sub: "<b>Arvinth Shanmugam</b>, Prerna Bhalla, Rashmi Tiwari, …, Prashant Mathur, Ganesh Ramakrishnan, Nirav Bhatt"
-  - title: "Structured opportunistic prostate cancer screening in urban India: a modelling study for LMICs"
-    sub: "Srinivas Chilukuri, Sham Sundar, <b>Arvinth Shanmugam</b>, Nirav Bhatt"
-  - title: "Machine learning maps the global distribution of cervical HPV infection"
-    sub: "<b>Arvinth Shanmugam</b><sup>†</sup>, Prerna Bhalla<sup>†</sup>, Sainath Raja, Daljeet Singh, Nirav Bhatt"
+# Manuscripts in preparation moved to the Publications page on 13 Dec 2026: see _data/manuscripts.yml.
 
 # Talks and Teaching are not shown on the Experience page since 13 Dec 2026: each will get its own page (like Experience and Publications).
 # The data stays here for those pages.

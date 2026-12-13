@@ -21,8 +21,18 @@ title: Publications
     </div>
   </article>
   {%- endfor -%}
-  <p class="pub-note"><sup>†</sup> equal contribution</p>
 </div>
+{%- if site.data.manuscripts -%}
+<div class="container pub-prep">
+  <h2 class="pub-prep-h">Manuscripts in preparation</h2>
+  <ul class="pub-prep-list">
+    {%- for m in site.data.manuscripts -%}
+    <li><h3 class="pub-prep-title">{{ m.title }}</h3><p class="pub-authors">{{ m.authors }}</p></li>
+    {%- endfor -%}
+  </ul>
+</div>
+{%- endif -%}
+<div class="container"><p class="pub-note"><sup>†</sup> equal contribution</p></div>
 <script>
   (function () {
     var pubs = document.querySelector('.pubs'), btns = document.querySelectorAll('.pub-view button');
