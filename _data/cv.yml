@@ -78,17 +78,17 @@ conferences:
 
 awards:
   - when: "2026"
-    title: "Short talk, Nature Conference: one of 4 abstracts selected from ~200 to speak alongside invited speakers"
+    title: "<b>Short talk, Nature Conference</b>: one of 4 abstracts selected from ~200 to speak alongside invited speakers"
   - when: "2025"
-    title: "Post-Baccalaureate Fellowship, Wadhwani School of Data Science & AI: merit-based research fellowship"
+    title: "<b>Post-Baccalaureate Fellowship</b>, Wadhwani School of Data Science &amp; AI: merit-based research fellowship"
   - when: "2026"
-    title: "WSAI Travel Grant, to attend the Nature Conference 2026"
+    title: "<b>WSAI Travel Grant</b>, to attend the Nature Conference 2026"
   - when: "2024"
-    title: "Amazon ML Challenge: team ranked 130th in India out of ~15,000 teams"
+    title: "<b>Amazon ML Challenge</b>: team ranked 130th in India out of ~15,000 teams"
   - when: "2023"
-    title: "Ministry of Railways Travel Grant, to attend European Hyperloop Week 2023, Scotland"
+    title: "<b>Ministry of Railways Travel Grant</b>, to attend European Hyperloop Week 2023, Scotland"
   - when: "2022"
-    title: "Ministry of Railways Travel Grant, to attend European Hyperloop Week 2022, Netherlands"
+    title: "<b>Ministry of Railways Travel Grant</b>, to attend European Hyperloop Week 2022, Netherlands"
 
 teaching:
   - when: "Jul – Nov 2026"

@@ -159,9 +159,9 @@
       .cv a { color: var(--cv-link); }
       .cv-bar { display: flex; align-items: center; justify-content: flex-end; gap: 16px; margin: -6px 0 14px; }
       .cv-switch { display: inline-flex; background: #eef2f7; border-radius: 999px; padding: 3px; }
-      .cv-switch button { border: 0; background: transparent; font: 600 12.5px "Lato", Helvetica, Arial, sans-serif; letter-spacing: .3px; color: #6b7c8f; padding: 5px 13px; border-radius: 999px; cursor: pointer; }
+      .cv-switch button { border: 0; background: transparent; font: 600 12.5px "Lato", Helvetica, Arial, sans-serif; letter-spacing: .3px; color: #6b7c8f; padding: 5px 13px; border-radius: 999px; cursor: pointer; white-space: nowrap; }
       .cv-switch button[aria-selected="true"] { background: #fff; color: #1f2937; box-shadow: 0 1px 2px rgba(15,23,42,.1); }
-      .cv-download { display: inline-flex; align-items: center; gap: 5px; font: 600 12.5px "Lato", Helvetica, Arial, sans-serif; letter-spacing: .3px; color: #6b7c8f !important; text-decoration: none !important; }
+      .cv-download { display: inline-flex; align-items: center; gap: 5px; font: 600 12.5px "Lato", Helvetica, Arial, sans-serif; letter-spacing: .3px; color: #6b7c8f !important; text-decoration: none !important; white-space: nowrap; }
       .cv-download:hover { color: var(--cv-link) !important; }
       .cv-download svg { width: 14px; height: 14px; }
       .cv-sec { margin: 0 0 38px; }
@@ -178,6 +178,9 @@
       .cv-sub b { color: #122130; }
       .cv-note { font-size: 14px; margin-top: 3px; }
       .cv-plain { line-height: 1.7; }
+      .cv-sec--light .cv-title { font: 400 15px/1.55 "Raleway", Helvetica, Arial, sans-serif; color: var(--cv-ink); letter-spacing: 0; }
+      .cv-sec--light .cv-title b { font-family: "Lato", Helvetica, Arial, sans-serif; font-weight: 700; color: var(--cv-title); }
+      .cv sup, .pub-authors sup, .pub-note sup { font-family: "Lato", Helvetica, Arial, sans-serif; }
       .cv-lead { margin: 0 0 4px; }
       .cv-foot { font-size: 13px; color: #8796a8; }
       .cv-pdf object { width: 100%; height: 85vh; border: 1px solid var(--cv-rule); border-radius: 10px; background: #fff; }
