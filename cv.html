@@ -2,29 +2,86 @@
 layout: page
 title: CV
 ---
-
-<div class="section-container">
-    <div class="container">
-        <div class="row" style="margin: 10px 0 20px;">
-            <div class="col-xs-12" style="text-align:center;">
-                <a href="/Arvinth_Shanmugam_CV.pdf" target="_blank" rel="noopener"
-                   style="display:inline-block; padding: 10px 24px; border: 2px solid #000;
-                          font-weight:700; letter-spacing:1px; text-decoration:none; color:#000;
-                          text-transform:uppercase; font-size:12px;">
-                    <i class="fa fa-file-pdf-o"></i>&nbsp; Download CV (PDF)
-                </a>
-            </div>
-        </div>
-        <div class="row">
-            <div class="col-xs-12">
-                <object data="/Arvinth_Shanmugam_CV.pdf#view=FitH" type="application/pdf"
-                        style="width:100%; height:85vh; border:1px solid #ddd;">
-                    <p style="text-align:center; padding:40px 0;">
-                        Your browser can't show the CV here —
-                        <a href="/Arvinth_Shanmugam_CV.pdf" target="_blank" rel="noopener">open the PDF</a> instead.
-                    </p>
-                </object>
-            </div>
-        </div>
+{%- assign cv = site.data.cv -%}
+<div class="container cv">
+  <div class="cv-bar">
+    <div class="cv-switch" role="tablist" aria-label="How to view the CV">
+      <button type="button" role="tab" data-cv="web" aria-selected="true">On this page</button>
+      <button type="button" role="tab" data-cv="pdf" aria-selected="false">PDF</button>
     </div>
+    <a class="cv-download" href="/Arvinth_Shanmugam_CV.pdf" download title="Download the CV as a PDF"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5v8.2m0 0L4.8 6.5M8 9.7l3.2-3.2M2.5 11.5v2h11v-2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Download PDF</a>
+  </div>
+
+  <div class="cv-web" data-pane="web">
+    <section class="cv-sec">
+      <h2 class="cv-h">Education</h2>
+      {% include cv-entries.html items=cv.education %}
+    </section>
+
+    <section class="cv-sec">
+      <h2 class="cv-h">Research interests</h2>
+      {%- for r in cv.interests -%}<div class="cv-entry"><div class="cv-when">{{ r.label }}</div><div class="cv-what"><div class="cv-plain">{{ r.items }}</div></div></div>{%- endfor -%}
+    </section>
+
+    <section class="cv-sec">
+      <h2 class="cv-h">Research experience</h2>
+      {% include cv-entries.html items=cv.experience %}
+    </section>
+
+    <section class="cv-sec">
+      <h2 class="cv-h">Publications</h2>
+      <p class="cv-lead">Published and submitted papers, with figures, are on the <a href="/publications.html">Publications</a> page.</p>
+      <h3 class="cv-h3">Manuscripts in preparation</h3>
+      {%- for m in cv.manuscripts -%}<div class="cv-entry"><div class="cv-when">In prep.</div><div class="cv-what"><div class="cv-title">{{ m.title }}</div><div class="cv-sub">{{ m.sub }}</div></div></div>{%- endfor -%}
+    </section>
+
+    <section class="cv-sec">
+      <h2 class="cv-h">Selected talks</h2>
+      {% include cv-entries.html items=cv.talks %}
+    </section>
+
+    <section class="cv-sec">
+      <h2 class="cv-h">Conferences and workshops</h2>
+      {% include cv-entries.html items=cv.conferences %}
+    </section>
+
+    <section class="cv-sec">
+      <h2 class="cv-h">Honours and awards</h2>
+      {% include cv-entries.html items=cv.awards %}
+    </section>
+
+    <section class="cv-sec">
+      <h2 class="cv-h">Teaching</h2>
+      {% include cv-entries.html items=cv.teaching %}
+    </section>
+
+    <section class="cv-sec">
+      <h2 class="cv-h">Leadership and volunteering</h2>
+      {% include cv-entries.html items=cv.service %}
+    </section>
+
+    <section class="cv-sec">
+      <h2 class="cv-h">Skills</h2>
+      {%- for r in cv.skills -%}<div class="cv-entry"><div class="cv-when">{{ r.label }}</div><div class="cv-what"><div class="cv-plain">{{ r.items }}</div></div></div>{%- endfor -%}
+    </section>
+    <p class="cv-foot"><sup>†</sup> equal contribution</p>
+  </div>
+
+  <div class="cv-pdf" data-pane="pdf" hidden>
+    <object data="/Arvinth_Shanmugam_CV.pdf#view=FitH" type="application/pdf">
+      <p class="cv-lead">Your browser can't show the PDF here. <a href="/Arvinth_Shanmugam_CV.pdf" target="_blank" rel="noopener">Open it in a new tab</a>.</p>
+    </object>
+  </div>
 </div>
+<script>
+  (function () {
+    var tabs = document.querySelectorAll('.cv-switch button'), panes = document.querySelectorAll('.cv [data-pane]');
+    function show(v) {
+      tabs.forEach(function (t) { t.setAttribute('aria-selected', t.dataset.cv === v); });
+      panes.forEach(function (p) { p.hidden = p.dataset.pane !== v; });
+      try { history.replaceState(null, '', v === 'pdf' ? '#pdf' : location.pathname); } catch (e) {}
+    }
+    tabs.forEach(function (t) { t.onclick = function () { show(t.dataset.cv); }; });
+    if (location.hash === '#pdf') show('pdf');
+  })();
+</script>

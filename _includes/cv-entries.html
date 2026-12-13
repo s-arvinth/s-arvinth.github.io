@@ -1,0 +1,11 @@
+{%- for e in include.items -%}
+<div class="cv-entry">
+  <div class="cv-when">{{ e.when }}</div>
+  <div class="cv-what">
+    <div class="cv-title">{{ e.title }}</div>
+    {%- if e.org or e.place -%}<div class="cv-org">{{ e.org }}{% if e.place %}<span class="cv-place">{{ e.place }}</span>{% endif %}</div>{%- endif -%}
+    {%- if e.sub -%}<div class="cv-sub">{{ e.sub }}</div>{%- endif -%}
+    {%- if e.note -%}<div class="cv-note">{{ e.note }}</div>{%- endif -%}
+  </div>
+</div>
+{%- endfor -%}

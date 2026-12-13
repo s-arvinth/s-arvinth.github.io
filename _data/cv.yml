@@ -1,0 +1,123 @@
+# Web CV (cv.html). Source: PhD_Apps_2026/CV/CV_2026_V2 (Dec 2026). Each section: title, items.
+# item fields: when, title, org (HTML ok), place, sub (HTML, one line under the title), note (HTML), bullets (list)
+education:
+  - when: "2020 – 2025"
+    title: "Integrated B.S. & M.S. in Biological Sciences"
+    org: "Indian Institute of Technology Madras"
+    place: "Chennai, India"
+    sub: "Specialization in Computational Biology · GPA 8.77/10"
+
+experience:
+  - when: "Jul 2025 – Present"
+    title: "Post-Baccalaureate Research Fellow"
+    org: '<a href="https://wsai.iitm.ac.in/researchers/arvinth-s/" target="_blank" rel="noopener">Wadhwani School of Data Science &amp; AI</a>, IIT Madras'
+    place: "Chennai, India"
+    sub: 'Advisors: <a href="https://wsai.iitm.ac.in/faculty/nirav-bhatt/" target="_blank" rel="noopener">Prof. Nirav Bhatt</a>, <a href="https://www.cse.iitb.ac.in/~ganesh/" target="_blank" rel="noopener">Prof. Ganesh Ramakrishnan</a>'
+    note: "Intervention impact modelling, machine learning for health, metabolic modelling"
+  - when: "Jul 2024 – Jun 2025"
+    title: "Master's Research Thesis"
+    org: '<a href="https://www.ndmconsortium.com" target="_blank" rel="noopener">National Disease Modeling Consortium</a>, IIT Bombay'
+    place: "Mumbai, India"
+    sub: 'Advisors: <a href="https://wsai.iitm.ac.in/faculty/nirav-bhatt/" target="_blank" rel="noopener">Prof. Nirav Bhatt</a>, <a href="https://www.cse.iitb.ac.in/~ganesh/" target="_blank" rel="noopener">Prof. Ganesh Ramakrishnan</a>'
+    note: "Spatiotemporal modelling, longitudinal data analysis, disease forecasting · Nominated for the Batch of 1979 Award for the best dual-degree thesis in Biological Sciences"
+  - when: "Dec 2024 – Mar 2026"
+    title: "Undergraduate Research Thesis"
+    org: '<a href="https://cphealthkinetics.org" target="_blank" rel="noopener">Centre for Public Health Kinetics</a>'
+    place: "Remote"
+    sub: 'Advisors: <a href="https://publichealth.jhu.edu/faculty/613/sunil-sazawal" target="_blank" rel="noopener">Dr. Sunil Sazawal</a>, <a href="https://wsai.iitm.ac.in/faculty/nirav-bhatt/" target="_blank" rel="noopener">Prof. Nirav Bhatt</a>'
+    note: "Continuous-time multi-state Markov modelling, mixed-effects growth modelling"
+  - when: "May 2024 – Jul 2024"
+    title: "Research Intern"
+    org: 'Artificial Intelligence and Robotics Laboratory, IISc'
+    place: "Bengaluru, India"
+    sub: 'Advisor: <a href="https://aero.iisc.ac.in/people/sureshsundaram/" target="_blank" rel="noopener">Prof. Suresh Sundaram</a>'
+    note: "Dynamical systems modelling, neural-network function approximation, control"
+  - when: "Sep 2021 – Apr 2023"
+    title: "Undergraduate Researcher"
+    org: '<a href="https://avishkarhyperloop.com" target="_blank" rel="noopener">Team Avishkar Hyperloop</a>, IIT Madras'
+    place: "Chennai, India"
+    sub: 'Advisors: Prof. Satya Chakravarthy, <a href="http://www.ae.iitm.ac.in/~murgi/murgi.html" target="_blank" rel="noopener">Prof. T. M. Muruganandam</a>'
+    note: "Non-linear dynamics modelling, parameter and state estimation, adaptive control"
+
+manuscripts:
+  - title: "Elimination of cervical cancer in India through vaccination, screening and treatment: a state-level model"
+    sub: "<b>S Arvinth</b>, Prerna Bhalla, Rashmi Tiwari, …, Prashant Mathur, Ganesh Ramakrishnan, Nirav Bhatt"
+  - title: "Structured opportunistic prostate cancer screening in urban India: a modelling study for LMICs"
+    sub: "Srinivas Chilukuri, Sham Sundar, <b>S Arvinth</b>, Nirav Bhatt"
+  - title: "Machine learning maps the global distribution of cervical HPV infection"
+    sub: "<b>S Arvinth</b><sup>†</sup>, Prerna Bhalla<sup>†</sup>, Sainath Raja, Daljeet Singh, Nirav Bhatt"
+
+talks:
+  - when: "Oct 2026"
+    title: "Modeling the impact of active HPV testing intervention on cervical cancer burden in India"
+    org: 'Short talk · <a href="https://www.nature.com/naturecareers/event/12848686/meeting-the-challenge-of-infectious-diseases-in-a-changing-world/" target="_blank" rel="noopener">Nature Conference: Meeting the Challenge of Infectious Diseases in a Changing World</a>'
+    place: "MAHE, Manipal, India"
+    note: "One of 4 short talks selected from ~200 poster abstracts"
+  - when: "Jun 2026"
+    title: "Data-driven learning framework for spatio-temporal allocation of cervical cancer interventions"
+    org: 'Early-career talk · <a href="https://www.bdbio.in" target="_blank" rel="noopener">Symposium on Big Data Algorithms for Biology (BDBio) 2026</a>'
+    place: "IISc, Bengaluru, India"
+    note: "Selected by the review committee from submitted abstracts"
+
+conferences:
+  - when: "2025"
+    title: "Modeling the state-wise impact of HPV vaccination and screening on cervical-cancer outcomes in India"
+    org: '<a href="https://www.ndmconsortium.com/conference/" target="_blank" rel="noopener">ICMIPH 2025</a>, International Conference on Modelling and Health Informatics for Public Health'
+    sub: "<b>S Arvinth</b>, Rashmi Tiwari, Prerna Bhalla, Ajit Rajwade, Ganesh Ramakrishnan, Nirav Bhatt"
+  - when: "2024"
+    title: "Optimal active HPV screening strategy for reducing HPV infections and cervical cancer in LMICs"
+    org: '<a href="https://idmconference.net" target="_blank" rel="noopener">IDM 2024</a>, Infectious Disease Modeling Conference, Bangkok, Thailand'
+    sub: "Rashmi Tiwari<sup>†</sup>, <b>S Arvinth</b><sup>†</sup>, S Vishnu Tej, Piyush Sawarkar, Prerna Bhalla, …, Ganesh Ramakrishnan, Nirav Bhatt"
+  - when: "Workshop"
+    title: "Machine learning models to predict HPV prevalence using metadata"
+    org: "Workshop on Core Modeling Frameworks and Open-Source Tools, Institute for Disease Modeling (IDM)"
+    sub: "Nirav Bhatt, <b>S Arvinth</b>, Prerna Bhalla, Sainath Raja, Daljeet Singh"
+  - when: "Organiser"
+    title: "Workshop on the Role of Technology for Advancing Women's Health in India"
+    org: "Co-organised with Nirav Bhatt, Prerna Bhalla and Akash Chakraborty"
+
+awards:
+  - when: "2026"
+    title: "Short talk, Nature Conference: one of 4 abstracts selected from ~200 to speak alongside invited speakers"
+  - when: "2025"
+    title: "Post-Baccalaureate Fellowship, Wadhwani School of Data Science & AI: merit-based research fellowship"
+  - when: "2026"
+    title: "WSAI Travel Grant, to attend the Nature Conference 2026"
+  - when: "2024"
+    title: "Amazon ML Challenge: team ranked 130th in India out of ~15,000 teams"
+  - when: "2023"
+    title: "Ministry of Railways Travel Grant, to attend European Hyperloop Week 2023, Scotland"
+  - when: "2022"
+    title: "Ministry of Railways Travel Grant, to attend European Hyperloop Week 2022, Netherlands"
+
+teaching:
+  - when: "Jul – Nov 2026"
+    title: 'Introduction to Deep Learning <a class="cv-ext" href="https://github.com/s-arvinth/Deep-Learning-DA3409-Slides" target="_blank" rel="noopener">slides »</a>'
+    org: 'Teaching Assistant · Dept. of Data Science &amp; AI, IIT Madras · Instructor: <a href="https://wsai.iitm.ac.in/faculty/nirav-bhatt/" target="_blank" rel="noopener">Prof. Nirav Bhatt</a>'
+    note: "Developed the complete lecture content (~30 slide decks), from universal approximation and backpropagation to transformers and GNNs"
+  - when: "Jan – May 2025"
+    title: "Genomics and Proteomics"
+    org: "Teaching Assistant · Dept. of Biotechnology, IIT Madras · Instructor: Prof. Nitish R. Mahapatra"
+    note: "Supported a class of 50+ students; wrote and graded assignment problems"
+  - when: "Jul – Nov 2024"
+    title: "Life Sciences"
+    org: "Teaching Assistant · Dept. of Biotechnology, IIT Madras · Instructor: Prof. Narayanan Madaboosi"
+    note: "Mentored 100+ students; designed assignments and project briefs; ran and graded a 24-team presentation project"
+
+service:
+  - when: "Sep 2021 – Apr 2023"
+    title: "Lead Chief Engineer, Team Avishkar Hyperloop"
+    org: '<a href="https://avishkarhyperloop.com" target="_blank" rel="noopener">Centre for Innovation, IIT Madras</a>'
+    note: "Led a 72-member team across seven subsystems: technical architecture, integration and validation"
+  - when: "Aug 2021 – Apr 2022"
+    title: "Volunteer Teacher & Mentor, Avanti Fellows"
+    org: '<a href="https://avantifellows.org" target="_blank" rel="noopener">Avanti Fellows</a>, Puducherry'
+    note: "Taught JEE-level physics, chemistry and maths to under-resourced students; mentored 40 students, 12 of whom secured admission to IITs and NITs"
+
+interests:
+  - { label: "Focus", items: "Cancer epidemiology, cancer prevention, biomedical data science, global health, maternal & child health" }
+  - { label: "Expertise", items: "Mathematical modelling, computational biology, machine learning, multi-omics, time-series forecasting" }
+
+skills:
+  - { label: "Languages", items: "Python, R, Bash, HTML, Markdown, LaTeX" }
+  - { label: "Libraries & tools", items: "NumPy, SciPy, pandas, Matplotlib, seaborn, ggplot2, scikit-learn, statsmodels, PyTorch, COBRApy, Optuna, Gurobi, sentence-transformers, Beautiful Soup, Git" }
