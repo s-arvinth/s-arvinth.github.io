@@ -415,6 +415,62 @@
         .xp[data-layout="index"] .xp-when { text-align: left; }
       }
       /* XP-CSS-END */
+
+      /* PJ-CSS-START  Projects page (projects.html; data in _data/projects.yml).
+         One block per project: number, logo, place and advisors on the left; title, points and linked outputs on the right. */
+      .section-container:has(.pj) {
+        --pj-ink: #34495e; --pj-title: #1f2937; --pj-muted: #6e8a9d; --pj-rule: #dbe6f3; --pj-link: #0a66c2;
+        --pj-meta-w: 230px; --pj-gap: 56px; --pj-text-w: 820px;
+      }
+      .section-container:has(.pj) .page-title { font-family: "Outfit", Helvetica, Arial, sans-serif !important; font-size: 50px !important; font-weight: 700 !important; color: #34495e !important; letter-spacing: 0.5px; }
+      .pj { font-family: "Raleway", Helvetica, Arial, sans-serif; color: var(--pj-ink); font-size: 15px; line-height: 1.55; padding-bottom: 60px; }
+      .pj::before, .pj::after { display: none !important; }
+      .pj a { color: var(--pj-link); text-decoration: none; }
+      .pj a:hover { text-decoration: underline; }
+      .pj-item { padding: 44px 0; border-bottom: 1px solid var(--pj-rule); scroll-margin-top: 100px; }
+      .pj-item:first-child { padding-top: 14px; }
+      .pj-item:last-child { border-bottom: 0; }
+      .pj-num { font: 700 30px/1 "Outfit", Helvetica, Arial, sans-serif; letter-spacing: 1px; color: #c3d2e3; }
+      .pj-logo { display: block; width: auto; height: auto; max-width: 170px; max-height: 64px; margin: 18px 0 0; }
+      .pj-org { font: 700 14.5px/1.4 "Lato", Helvetica, Arial, sans-serif; letter-spacing: .2px; color: var(--pj-title); margin-top: 14px; }
+      .pj-adv { font-size: 14px; line-height: 1.5; color: #5b6b7d; margin-top: 5px; }
+      .pj-body { min-width: 0; max-width: var(--pj-text-w); }
+      .pj-title { font: 700 22px/1.3 "Lato", Helvetica, Arial, sans-serif !important; color: var(--pj-title) !important; letter-spacing: .2px; margin: 0 0 14px !important; }
+      .pj-part--sub { margin-top: 22px; }
+      .pj-part--sub + .pj-part--sub { margin-top: 38px; }
+      .pj-part-name { font: 700 17px/1.35 "Lato", Helvetica, Arial, sans-serif !important; color: var(--pj-title) !important; letter-spacing: .2px; margin: 0 0 10px !important; }
+      .pj-points { list-style: disc; margin: 0; padding: 0 0 0 19px; }
+      .pj-points li { margin: 0 0 8px; padding: 0; list-style: disc; }
+      .pj-points li::marker { color: #9fb3c8; }
+      .pj-out { list-style: none; margin: 20px 0 0; padding: 0; border-bottom: 1px solid var(--pj-rule); }
+      .pj-out li { display: grid; grid-template-columns: 104px minmax(0, 1fr); column-gap: 18px; align-items: baseline; padding: 11px 0; margin: 0; border-top: 1px solid var(--pj-rule); list-style: none; }
+      .pj-kind { font: 800 11px/1.6 "Lato", Helvetica, Arial, sans-serif; text-transform: uppercase; letter-spacing: 1px; color: var(--pj-muted); }
+      .pj-out-title { font: 600 15.5px/1.45 "Lato", Helvetica, Arial, sans-serif; letter-spacing: .2px; color: var(--pj-title); }
+      .pj-out-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; margin-top: 3px; font-size: 14px; color: #5b6b7d; }
+      .pj-venue--journal { font-style: italic; }
+      .pj-status { display: inline-block; font: 800 11px/1.5 "Lato", Helvetica, Arial, sans-serif; text-transform: uppercase; letter-spacing: 1px; border-radius: 3px; padding: 2px 8px; background: #eef2f7; color: #475569; }
+      .pj-status-published { background: #dcfce7; color: #166534; }
+      .pj-status-submitted { background: #fef3c7; color: #92400e; }
+      .pj-status-revised-resubmitted { background: #e0f2fe; color: #075985; }
+      .pj-more { font: 600 14px "Lato", Helvetica, Arial, sans-serif; letter-spacing: .3px; white-space: nowrap; }
+      @media (min-width: 992px) {
+        .pj-item { display: grid; grid-template-columns: var(--pj-meta-w) minmax(0, 1fr); column-gap: var(--pj-gap); align-items: start; }
+        .pj-meta { position: sticky; top: 96px; }
+      }
+      @media (max-width: 991px) {
+        .pj-item { padding: 34px 0; }
+        .pj-meta { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 16px; align-items: center; margin-bottom: 16px; }
+        .pj-num { grid-row: 1 / span 2; font-size: 26px; }
+        .pj-logo { display: none; }
+        .pj-org { margin-top: 0; }
+        .pj-adv { margin-top: 2px; }
+        .pj-title { font-size: 20px !important; }
+      }
+      @media (max-width: 767px) {
+        .section-container:has(.pj) .page-title { font-size: 40px !important; }
+        .pj-out li { grid-template-columns: minmax(0, 1fr); row-gap: 2px; }
+      }
+      /* PJ-CSS-END */
     </style>
     {% if site.google_analytics and jekyll.environment == 'production' %}
     {% include analytics.html %}
@@ -439,6 +495,7 @@
                         <li><a href="{{ site.baseurl }}/index.html" title="">01 : Home</a></li>
                         <li><a href="{{ site.baseurl }}/experience.html" title="">02 : Experience</a></li>
                         <li><a href="{{ site.baseurl }}/publications.html" title="">03 : Publications</a></li>
+                        <li><a href="{{ site.baseurl }}/projects.html" title="">04 : Projects</a></li>
                     </ul>
                 </div>
             </div>

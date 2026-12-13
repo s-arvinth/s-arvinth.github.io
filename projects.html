@@ -1,0 +1,46 @@
+---
+layout: page
+title: Projects
+---
+{%- comment -%} Research projects, one block each: who and where on the left; title, what was done and every linked output on the right.
+Data: _data/projects.yml. Styles: PJ-CSS block in _layouts/default.html. {%- endcomment -%}
+<div class="container pj">
+  {%- for p in site.data.projects -%}
+  <article class="pj-item" id="{{ p.id }}">
+    <div class="pj-meta">
+      <div class="pj-num">{{ forloop.index | prepend: '0' | slice: -2, 2 }}</div>
+      {%- if p.logo -%}<img class="pj-logo" src="/img/logos/{{ p.logo }}" alt="" loading="lazy">{%- endif -%}
+      <div class="pj-org">{{ p.org }}</div>
+      {%- if p.advisors -%}<div class="pj-adv">{{ p.advisors }}</div>{%- endif -%}
+    </div>
+    <div class="pj-body">
+      <h2 class="pj-title">{{ p.title }}</h2>
+      {%- for part in p.parts -%}
+      <div class="pj-part{% if part.name %} pj-part--sub{% endif %}">
+        {%- if part.name -%}<h3 class="pj-part-name">{{ part.name }}</h3>{%- endif -%}
+        {%- if part.points -%}<ul class="pj-points">{% for x in part.points %}<li>{{ x }}</li>{% endfor %}</ul>{%- endif -%}
+        {%- if part.outputs -%}
+        <ul class="pj-out">
+          {%- for o in part.outputs -%}
+          <li>
+            <span class="pj-kind">{{ o.kind }}</span>
+            <div class="pj-out-main">
+              <div class="pj-out-title">{% if o.url %}<a href="{{ o.url }}" target="_blank" rel="noopener">{{ o.title }}</a>{% else %}{{ o.title }}{% endif %}</div>
+              {%- if o.venue or o.status or o.links -%}
+              <div class="pj-out-meta">
+                {%- if o.venue -%}<span class="pj-venue{% if o.kind == 'Paper' %} pj-venue--journal{% endif %}">{{ o.venue }}</span>{%- endif -%}
+                {%- if o.status -%}<span class="pj-status pj-status-{{ o.status | slugify }}">{{ o.status }}</span>{%- endif -%}
+                {%- for l in o.links -%}<a class="pj-more" href="{{ l.url }}" target="_blank" rel="noopener">{{ l.label }} &raquo;</a>{%- endfor -%}
+              </div>
+              {%- endif -%}
+            </div>
+          </li>
+          {%- endfor -%}
+        </ul>
+        {%- endif -%}
+      </div>
+      {%- endfor -%}
+    </div>
+  </article>
+  {%- endfor -%}
+</div>
