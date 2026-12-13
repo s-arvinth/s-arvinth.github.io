@@ -10,10 +10,11 @@ education:
     chips: ["Specialization in Computational Biology", "GPA 8.77/10"]
 
 interests:
+  # Union of the Focus / Expertise rows of every CV version (Dec 2026), merged so nothing repeats and nothing sits in both rows.
   - label: "Focus"
-    items: ["Cancer epidemiology", "Cancer prevention", "Biomedical data science", "Global health", "Maternal & child health"]
+    items: ["Cancer epidemiology", "Cancer prevention", "Cancer evolution", "Computational epidemiology", "Infectious disease dynamics", "Host–pathogen dynamics", "Vaccine impact modelling", "Epidemic forecasting", "Disease surveillance", "Global health", "Health equity", "Maternal & child health", "Biomedical data science", "Machine learning for health", "Clinical decision-making"]
   - label: "Expertise"
-    items: ["Mathematical modelling", "Computational biology", "Machine learning", "Multi-omics", "Time-series forecasting"]
+    items: ["Mathematical modelling", "Computational biology", "Machine learning", "Multimodal learning", "Probabilistic modelling", "Statistical inference", "Time-series forecasting", "Multi-omics"]
 
 experience:
   - when: "Jul 2025 – Present"
@@ -44,24 +45,24 @@ experience:
     place: "Bengaluru, India"
     title: "Research Intern"
     org: "Artificial Intelligence and Robotics Laboratory, IISc"
-    mono: "IISc"
+    logos: [{ src: airl.png, alt: "Artificial Intelligence and Robotics Laboratory, IISc" }]
     sub: 'Advisor: <a href="https://aero.iisc.ac.in/people/sureshsundaram/" target="_blank" rel="noopener">Prof. Suresh Sundaram</a>'
     chips: ["Dynamical systems modelling", "Neural-network function approximation", "Control"]
   - when: "Sep 2021 – Apr 2023"
     place: "Chennai, India"
     title: "Undergraduate Researcher"
     org: '<a href="https://avishkarhyperloop.com" target="_blank" rel="noopener">Team Avishkar Hyperloop</a>, IIT Madras'
-    logos: [{ src: iitm.png, alt: "IIT Madras" }]
+    logos: [{ src: avishkar.png, alt: "Team Avishkar Hyperloop" }]
     sub: 'Advisors: Prof. Satya Chakravarthy, <a href="http://www.ae.iitm.ac.in/~murgi/murgi.html" target="_blank" rel="noopener">Prof. T. M. Muruganandam</a>'
     chips: ["Non-linear dynamics modelling", "Parameter and state estimation", "Adaptive control"]
 
 manuscripts:
   - title: "Elimination of cervical cancer in India through vaccination, screening and treatment: a state-level model"
-    sub: "<b>S Arvinth</b>, Prerna Bhalla, Rashmi Tiwari, …, Prashant Mathur, Ganesh Ramakrishnan, Nirav Bhatt"
+    sub: "<b>Arvinth Shanmugam</b>, Prerna Bhalla, Rashmi Tiwari, …, Prashant Mathur, Ganesh Ramakrishnan, Nirav Bhatt"
   - title: "Structured opportunistic prostate cancer screening in urban India: a modelling study for LMICs"
-    sub: "Srinivas Chilukuri, Sham Sundar, <b>S Arvinth</b>, Nirav Bhatt"
+    sub: "Srinivas Chilukuri, Sham Sundar, <b>Arvinth Shanmugam</b>, Nirav Bhatt"
   - title: "Machine learning maps the global distribution of cervical HPV infection"
-    sub: "<b>S Arvinth</b><sup>†</sup>, Prerna Bhalla<sup>†</sup>, Sainath Raja, Daljeet Singh, Nirav Bhatt"
+    sub: "<b>Arvinth Shanmugam</b><sup>†</sup>, Prerna Bhalla<sup>†</sup>, Sainath Raja, Daljeet Singh, Nirav Bhatt"
 
 talks:
   - when: "Oct 2026"
@@ -82,20 +83,21 @@ conferences:
     tag: "Conference"
     title: "Modeling the state-wise impact of HPV vaccination and screening on cervical-cancer outcomes in India"
     org: '<a href="https://www.ndmconsortium.com/conference/" target="_blank" rel="noopener">ICMIPH 2025</a>, International Conference on Modelling and Health Informatics for Public Health'
-    sub: "<b>S Arvinth</b>, Rashmi Tiwari, Prerna Bhalla, Ajit Rajwade, Ganesh Ramakrishnan, Nirav Bhatt"
+    sub: "<b>Arvinth Shanmugam</b>, Rashmi Tiwari, Prerna Bhalla, Ajit Rajwade, Ganesh Ramakrishnan, Nirav Bhatt"
   - when: "2024"
     tag: "Conference"
     title: "Optimal active HPV screening strategy for reducing HPV infections and cervical cancer in LMICs"
     org: '<a href="https://idmconference.net" target="_blank" rel="noopener">IDM 2024</a>, Infectious Disease Modeling Conference, Bangkok, Thailand'
-    sub: "Rashmi Tiwari<sup>†</sup>, <b>S Arvinth</b><sup>†</sup>, S Vishnu Tej, Piyush Sawarkar, Prerna Bhalla, …, Ganesh Ramakrishnan, Nirav Bhatt"
+    sub: "Rashmi Tiwari<sup>†</sup>, <b>Arvinth Shanmugam</b><sup>†</sup>, S Vishnu Tej, Piyush Sawarkar, Prerna Bhalla, …, Ganesh Ramakrishnan, Nirav Bhatt"
   - tag: "Workshop"
     title: "Machine learning models to predict HPV prevalence using metadata"
     org: "Workshop on Core Modeling Frameworks and Open-Source Tools, Institute for Disease Modeling (IDM)"
-    sub: "Nirav Bhatt, <b>S Arvinth</b>, Prerna Bhalla, Sainath Raja, Daljeet Singh"
+    sub: "Nirav Bhatt, <b>Arvinth Shanmugam</b>, Prerna Bhalla, Sainath Raja, Daljeet Singh"
   - tag: "Organiser"
     title: "Workshop on the Role of Technology for Advancing Women's Health in India"
     org: "Co-organised with Nirav Bhatt, Prerna Bhalla and Akash Chakraborty"
 
+# Not shown on the Experience page since 13 Dec 2026 (the user removed the section; it stays in the PDF). Kept here for reference.
 awards:
   - when: "2026"
     title: "Short talk, Nature Conference"
@@ -118,18 +120,15 @@ awards:
 
 teaching:
   - when: "Jul – Nov 2026"
-    logos: [{ src: iitm.png, alt: "IIT Madras" }]
     title: "Introduction to Deep Learning"
     link: { label: "Slides", url: "https://github.com/s-arvinth/Deep-Learning-DA3409-Slides" }
     org: 'Dept. of Data Science &amp; AI · Instructor: <a href="https://wsai.iitm.ac.in/faculty/nirav-bhatt/" target="_blank" rel="noopener">Prof. Nirav Bhatt</a>'
     sub: "Developed the complete lecture content (~30 slide decks), from universal approximation and backpropagation to transformers and GNNs"
   - when: "Jan – May 2025"
-    logos: [{ src: iitm.png, alt: "IIT Madras" }]
     title: "Genomics and Proteomics"
     org: "Dept. of Biotechnology · Instructor: Prof. Nitish R. Mahapatra"
     sub: "Supported a class of 50+ students; wrote and graded assignment problems"
   - when: "Jul – Nov 2024"
-    logos: [{ src: iitm.png, alt: "IIT Madras" }]
     title: "Life Sciences"
     org: "Dept. of Biotechnology · Instructor: Prof. Narayanan Madaboosi"
     sub: "Mentored 100+ students; designed assignments and project briefs; ran and graded a 24-team presentation project"
@@ -139,7 +138,7 @@ service:
     place: "Chennai, India"
     title: "Lead Chief Engineer"
     org: '<a href="https://avishkarhyperloop.com" target="_blank" rel="noopener">Team Avishkar Hyperloop</a>, Centre for Innovation, IIT Madras'
-    logos: [{ src: iitm.png, alt: "IIT Madras" }]
+    logos: [{ src: avishkar.png, alt: "Team Avishkar Hyperloop" }]
     note: "Led a 72-member team across seven subsystems: technical architecture, integration and validation"
   - when: "Aug 2021 – Apr 2022"
     place: "Puducherry, India"

@@ -1,3 +1,6 @@
 # Experience page layout: cards | timeline | split | alternate | tabs | index
 # (preview any of them on the live site with experience.html?view=NAME, or in ~/Documents/Website/experience_editor.html)
 layout: cards
+# Timeline only: which side the big logo sits on (left | right) and what is behind it (none | tile | outline)
+logo_side: left
+logo_tile: none

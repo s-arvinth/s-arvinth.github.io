@@ -3,7 +3,7 @@ layout: page
 title: Experience
 ---
 {%- assign cv = site.data.cv -%}
-<div class="container xp" data-layout="{{ site.data.xp_style.layout | default: 'cards' }}">
+<div class="container xp" data-layout="{{ site.data.xp_style.layout | default: 'cards' }}" data-logo-side="{{ site.data.xp_style.logo_side | default: 'left' }}" data-logo-tile="{{ site.data.xp_style.logo_tile | default: 'none' }}">
   <div class="xp-bar">
     <div class="xp-switch" role="tablist" aria-label="How to view this page">
       <button type="button" role="tab" data-xp="web" aria-selected="true">On this page</button>
@@ -20,7 +20,6 @@ title: Experience
       <a href="#xp-talks">Talks</a>
       <a href="#xp-manuscripts">Manuscripts</a>
       <a href="#xp-conferences">Conferences</a>
-      <a href="#xp-awards">Awards</a>
       <a href="#xp-teaching">Teaching</a>
       <a href="#xp-leadership">Leadership</a>
       <a href="#xp-skills">Skills</a>
@@ -64,11 +63,6 @@ title: Experience
       <section class="xp-sec" id="xp-conferences">
         <div class="xp-head"><h2 class="xp-h">Conferences and workshops</h2></div>
         <div class="xp-list xp-list--2">{%- for e in cv.conferences -%}{% include xp-item.html e=e %}{%- endfor -%}</div>
-      </section>
-
-      <section class="xp-sec" id="xp-awards">
-        <div class="xp-head"><h2 class="xp-h">Honours and awards</h2></div>
-        <div class="xp-list xp-list--3">{%- for e in cv.awards -%}{% include xp-item.html e=e %}{%- endfor -%}</div>
       </section>
 
       <section class="xp-sec" id="xp-teaching">
