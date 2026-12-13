@@ -1,0 +1,26 @@
+{%- comment -%} One experience-style card. include.e = entry from _data/cv.yml; include.wide = span the full row {%- endcomment -%}
+{%- assign e = include.e -%}
+<article class="xp-card{% if include.wide %} xp-card--wide{% endif %}">
+  <div class="xp-top">
+    <div class="xp-logos">
+      {%- for l in e.logos -%}<img src="/img/logos/{{ l.src }}" alt="{{ l.alt }}" loading="lazy">{%- endfor -%}
+      {%- if e.mono -%}<span class="xp-mono" aria-hidden="true">{{ e.mono }}</span>{%- endif -%}
+      {%- if e.tag -%}<span class="xp-tag xp-tag--{{ e.tag | slugify }}">{{ e.tag }}</span>{%- endif -%}
+    </div>
+    <div class="xp-when">{{ e.when }}{% if e.place %}<span>{{ e.place }}</span>{% endif %}</div>
+  </div>
+  <div class="xp-body">
+    <div class="xp-main">
+      <h3 class="xp-title">{{ e.title }}{% if e.link %} <a class="xp-ext" href="{{ e.link.url }}" target="_blank" rel="noopener">{{ e.link.label }} &raquo;</a>{% endif %}</h3>
+      {%- if e.org -%}<div class="xp-org">{{ e.org }}</div>{%- endif -%}
+      {%- if e.sub -%}<div class="xp-sub">{{ e.sub }}</div>{%- endif -%}
+    </div>
+    {%- if e.chips or e.note or e.partner -%}
+    <div class="xp-side">
+      {%- if e.chips -%}<div class="xp-chips">{% for c in e.chips %}<span class="xp-chip">{{ c }}</span>{% endfor %}</div>{%- endif -%}
+      {%- if e.note -%}<div class="xp-note">{{ e.note }}</div>{%- endif -%}
+      {%- if e.partner -%}<a class="xp-partner" href="{{ e.partner.url }}" target="_blank" rel="noopener"><span>{{ e.partner.text }}</span><img src="/img/logos/{{ e.partner.src }}" alt="{{ e.partner.name }}" loading="lazy"></a>{%- endif -%}
+    </div>
+    {%- endif -%}
+  </div>
+</article>

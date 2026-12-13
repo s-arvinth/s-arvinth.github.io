@@ -1,0 +1,116 @@
+---
+layout: page
+title: Experience
+---
+{%- assign cv = site.data.cv -%}
+<div class="container xp">
+  <div class="xp-bar">
+    <div class="xp-switch" role="tablist" aria-label="How to view this page">
+      <button type="button" role="tab" data-xp="web" aria-selected="true">On this page</button>
+      <button type="button" role="tab" data-xp="pdf" aria-selected="false">CV as PDF</button>
+    </div>
+    <a class="xp-download" href="/Arvinth_Shanmugam_CV.pdf" download title="Download the CV as a PDF"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5v8.2m0 0L4.8 6.5M8 9.7l3.2-3.2M2.5 11.5v2h11v-2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Download CV</a>
+  </div>
+
+  <div data-pane="web">
+    <div class="xp-grid xp-grid--split">
+      <section class="xp-sec">
+        <div class="xp-head"><h2 class="xp-h">Education</h2></div>
+        {%- for e in cv.education -%}{% include xp-card.html e=e %}{%- endfor -%}
+      </section>
+      <section class="xp-sec">
+        <div class="xp-head"><h2 class="xp-h">Research interests</h2></div>
+        <article class="xp-card">
+          {%- for r in cv.interests -%}
+          <div class="xp-group"><div class="xp-label">{{ r.label }}</div><div class="xp-chips">{% for c in r.items %}<span class="xp-chip">{{ c }}</span>{% endfor %}</div></div>
+          {%- endfor -%}
+        </article>
+      </section>
+    </div>
+
+    <section class="xp-sec">
+      <div class="xp-head"><h2 class="xp-h">Research experience</h2></div>
+      <div class="xp-grid xp-grid--2">
+        {%- for e in cv.experience -%}
+          {%- if forloop.first -%}{% include xp-card.html e=e wide=true %}{%- else -%}{% include xp-card.html e=e %}{%- endif -%}
+        {%- endfor -%}
+      </div>
+    </section>
+
+    <section class="xp-sec">
+      <div class="xp-head"><h2 class="xp-h">Selected talks</h2></div>
+      <div class="xp-grid xp-grid--2">
+        {%- for e in cv.talks -%}{% include xp-card.html e=e %}{%- endfor -%}
+      </div>
+    </section>
+
+    <section class="xp-sec">
+      <div class="xp-head"><h2 class="xp-h">Manuscripts in preparation</h2><a class="xp-more" href="/publications.html">Published papers &raquo;</a></div>
+      <div class="xp-grid xp-grid--3">
+        {%- for m in cv.manuscripts -%}
+        <article class="xp-card xp-card--compact"><h3 class="xp-title">{{ m.title }}</h3><div class="xp-sub">{{ m.sub }}</div></article>
+        {%- endfor -%}
+      </div>
+    </section>
+
+    <section class="xp-sec">
+      <div class="xp-head"><h2 class="xp-h">Conferences and workshops</h2></div>
+      <div class="xp-grid xp-grid--2">
+        {%- for e in cv.conferences -%}{% include xp-card.html e=e %}{%- endfor -%}
+      </div>
+    </section>
+
+    <section class="xp-sec">
+      <div class="xp-head"><h2 class="xp-h">Honours and awards</h2></div>
+      <div class="xp-grid xp-grid--3">
+        {%- for a in cv.awards -%}
+        <article class="xp-card xp-card--compact"><div class="xp-when xp-when--left">{{ a.when }}</div><h3 class="xp-title">{{ a.title }}</h3><div class="xp-sub">{{ a.note }}</div></article>
+        {%- endfor -%}
+      </div>
+    </section>
+
+    <section class="xp-sec">
+      <div class="xp-head"><h2 class="xp-h">Teaching</h2><span class="xp-headnote"><img src="/img/logos/iitm.png" alt="" loading="lazy">Teaching Assistant, IIT Madras</span></div>
+      <div class="xp-grid xp-grid--3">
+        {%- for t in cv.teaching -%}
+        <article class="xp-card xp-card--compact"><div class="xp-when xp-when--left">{{ t.when }}</div><h3 class="xp-title">{{ t.title }}{% if t.link %} <a class="xp-ext" href="{{ t.link.url }}" target="_blank" rel="noopener">{{ t.link.label }} &raquo;</a>{% endif %}</h3><div class="xp-org">{{ t.org }}</div><div class="xp-sub">{{ t.note }}</div></article>
+        {%- endfor -%}
+      </div>
+    </section>
+
+    <section class="xp-sec">
+      <div class="xp-head"><h2 class="xp-h">Leadership and volunteering</h2></div>
+      <div class="xp-grid xp-grid--2">
+        {%- for e in cv.service -%}{% include xp-card.html e=e %}{%- endfor -%}
+      </div>
+    </section>
+
+    <section class="xp-sec">
+      <div class="xp-head"><h2 class="xp-h">Skills</h2></div>
+      <article class="xp-card">
+        {%- for r in cv.skills -%}
+        <div class="xp-group"><div class="xp-label">{{ r.label }}</div><div class="xp-chips">{% for c in r.items %}<span class="xp-chip">{{ c }}</span>{% endfor %}</div></div>
+        {%- endfor -%}
+      </article>
+    </section>
+    <p class="xp-foot"><sup>†</sup> equal contribution</p>
+  </div>
+
+  <div class="xp-pdf" data-pane="pdf" hidden>
+    <object data="/Arvinth_Shanmugam_CV.pdf#view=FitH" type="application/pdf">
+      <p>Your browser can't show the PDF here. <a href="/Arvinth_Shanmugam_CV.pdf" target="_blank" rel="noopener">Open it in a new tab</a>.</p>
+    </object>
+  </div>
+</div>
+<script>
+  (function () {
+    var tabs = document.querySelectorAll('.xp-switch button'), panes = document.querySelectorAll('.xp [data-pane]');
+    function show(v) {
+      tabs.forEach(function (t) { t.setAttribute('aria-selected', t.dataset.xp === v); });
+      panes.forEach(function (p) { p.hidden = p.dataset.pane !== v; });
+      try { history.replaceState(null, '', v === 'pdf' ? '#pdf' : location.pathname); } catch (e) {}
+    }
+    tabs.forEach(function (t) { t.onclick = function () { show(t.dataset.xp); }; });
+    if (location.hash === '#pdf') show('pdf');
+  })();
+</script>
