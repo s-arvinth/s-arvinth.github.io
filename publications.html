@@ -3,6 +3,10 @@ layout: page
 title: Publications
 ---
 
+<div class="container pub-view" role="group" aria-label="View">
+  <button type="button" data-view="cards" title="Grid view" aria-label="Grid view"><svg viewBox="0 0 16 16"><rect x="1" y="1" width="6" height="6" rx="1.2"/><rect x="9" y="1" width="6" height="6" rx="1.2"/><rect x="1" y="9" width="6" height="6" rx="1.2"/><rect x="9" y="9" width="6" height="6" rx="1.2"/></svg></button>
+  <button type="button" data-view="zigzag" title="List view" aria-label="List view"><svg viewBox="0 0 16 16"><rect x="1" y="2" width="14" height="2.2" rx="1"/><rect x="1" y="6.9" width="14" height="2.2" rx="1"/><rect x="1" y="11.8" width="14" height="2.2" rx="1"/></svg></button>
+</div>
 <div class="container pubs" data-layout="{{ site.data.pub_style.layout | default: 'zigzag' }}">
   {%- for p in site.data.publications -%}
   <article class="pub">
@@ -19,3 +23,12 @@ title: Publications
   {%- endfor -%}
   <p class="pub-note"><sup>†</sup> equal contribution</p>
 </div>
+<script>
+  (function () {
+    var pubs = document.querySelector('.pubs'), btns = document.querySelectorAll('.pub-view button');
+    var saved = null; try { saved = localStorage.getItem('pubView'); } catch (e) {}
+    function show(v) { pubs.setAttribute('data-layout', v); btns.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.view === v); }); }
+    show(saved === 'cards' || saved === 'zigzag' ? saved : pubs.getAttribute('data-layout'));
+    btns.forEach(function (b) { b.onclick = function () { show(b.dataset.view); try { localStorage.setItem('pubView', b.dataset.view); } catch (e) {} }; });
+  })();
+</script>

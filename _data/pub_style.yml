@@ -1,2 +1,2 @@
-# Publications page layout: showcase | zigzag | cards | wide | compact  (pick in site_editor.html, Publications tab)
-layout: zigzag
+# Publications page layout: cards (default; visitors can switch to the list view with the icons) | zigzag | showcase | wide | compact
+layout: cards
