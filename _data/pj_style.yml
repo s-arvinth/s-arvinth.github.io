@@ -3,7 +3,7 @@
 open_max: 1
 # summary: what the closed drop-down says. kinds = "Paper · 2 talks · Code" | count = "Papers, talks and code (4)"
 summary: kinds
-# logos: stack (one above the other, left column) | grid (two per row, left column) | row (in a line above the title)
+# logos: stack (logo groups one above the other, centred in the left column) | row (in a line above the title)
 logos: stack
 # subs: how sub-projects are set apart. rail = line on their left | rule = thin line between them | plain
 subs: rail

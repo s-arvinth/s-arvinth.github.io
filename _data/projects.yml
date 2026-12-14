@@ -5,22 +5,25 @@
 # Wording drafts and alternatives live in ~/Documents/Website/projects_editor.html (not in this repo).
 # Facts come from the CV versions in PhD_Apps_2026 / PhD_Apps_LastYear and the public README of hpv-testing-model-india.
 #
-# Project:     id, title, logos [{src, shape: wide|square, alt}], orgs [..] (HTML), advisors (HTML), about, outputs, subs
+# Project:     id, title, groups [{logos [{src, shape: wide|square, alt}], caption (HTML)}] (each group = logos side by side with its name under them),
+#              advisors (HTML), about, outputs, subs
 # Sub-project: id, title, org (HTML, optional), advisors (HTML, optional), about, outputs
 # Output:      kind (Paper | Manuscript | Talk | Conference | Workshop | Code), title, url, venue, status, links [{label, url}]
 # Only PUBLIC GitHub repositories are linked here.
 
 - id: hpv-cervical-cancer-india
   title: "HPV and cervical cancer in India"
-  logos:
-    - { src: ndmc.png, shape: wide, alt: "National Disease Modelling Consortium" }
-    - { src: iitb.png, shape: square, alt: "IIT Bombay" }
-    - { src: wsai-full.png, shape: square, alt: "Wadhwani School of Data Science and AI, IIT Madras" }
-    - { src: icmr-nine.png, shape: wide, alt: "ICMR-NINE" }
-  orgs:
-    - "National Disease Modelling Consortium, IIT Bombay"
-    - "Wadhwani School of Data Science &amp; AI, IIT Madras"
-    - 'In collaboration with <a href="https://icmrnine.org" target="_blank" rel="noopener">ICMR-NINE</a>'
+  groups:
+    - logos:
+        - { src: wsai-full.png, shape: square, alt: "Wadhwani School of Data Science and AI, IIT Madras" }
+      caption: "Wadhwani School of Data Science &amp; AI, IIT Madras"
+    - logos:
+        - { src: ndmc.png, shape: wide, alt: "National Disease Modelling Consortium" }
+        - { src: iitb.png, shape: square, alt: "IIT Bombay" }
+      caption: "National Disease Modelling Consortium, IIT Bombay"
+    - logos:
+        - { src: icmr-nine.png, shape: wide, alt: "ICMR-NINE" }
+      caption: 'In collaboration with <a href="https://icmrnine.org" target="_blank" rel="noopener">ICMR-NINE</a>'
   advisors: 'Advisors: <a href="https://wsai.iitm.ac.in/faculty/nirav-bhatt/" target="_blank" rel="noopener">Prof. Nirav Bhatt</a>, <a href="https://www.cse.iitb.ac.in/~ganesh/" target="_blank" rel="noopener">Prof. Ganesh Ramakrishnan</a>'
   about: "A set of connected projects that model HPV infection and cervical cancer in India, from the biology of the virus to whole populations, to work out how vaccination, screening and treatment can eliminate cervical cancer in each state."
   subs:
@@ -95,10 +98,10 @@
 
 - id: amanhi-growth-malnutrition
   title: "Longitudinal growth and malnutrition dynamics in early childhood: AMANHI-ACT cohorts"
-  logos:
-    - { src: cphk.png, shape: square, alt: "Centre for Public Health Kinetics" }
-  orgs:
-    - "Centre for Public Health Kinetics"
+  groups:
+    - logos:
+        - { src: cphk.png, shape: square, alt: "Centre for Public Health Kinetics" }
+      caption: "Centre for Public Health Kinetics"
   advisors: 'Advisors: <a href="https://publichealth.jhu.edu/faculty/613/sunil-sazawal" target="_blank" rel="noopener">Dr. Sunil Sazawal</a>, <a href="https://wsai.iitm.ac.in/faculty/nirav-bhatt/" target="_blank" rel="noopener">Prof. Nirav Bhatt</a>'
   about: "How children grow, and how they move in and out of undernutrition, in the first two years of life in the AMANHI-ACT cohorts in Bangladesh, Pakistan and Tanzania."
   subs:
@@ -129,37 +132,36 @@
 
 - id: reaction-network-epidemic-models
   title: "Reaction network theory for epidemic models: discrimination, identifiability and reduction"
-  logos:
-    - { src: wsai-full.png, shape: square, alt: "Wadhwani School of Data Science and AI, IIT Madras" }
-  orgs:
-    - "Wadhwani School of Data Science &amp; AI, IIT Madras"
+  groups:
+    - logos:
+        - { src: wsai-full.png, shape: square, alt: "Wadhwani School of Data Science and AI, IIT Madras" }
+      caption: "Wadhwani School of Data Science &amp; AI, IIT Madras"
   advisors: 'Advisor: <a href="https://wsai.iitm.ac.in/faculty/nirav-bhatt/" target="_blank" rel="noopener">Prof. Nirav Bhatt</a>'
   about: "Recasting epidemic models as chemical reaction networks, so that which models a dataset can tell apart, and which parameters it can pin down, become questions about the structure of the network. The methods are tested on 15 published COVID-19 models."
 
-- id: prostate-screening
-  title: "Markov modelling for cost-effectiveness of opportunistic prostate cancer screening in urban India"
-  logos:
-    - { src: apollo.png, shape: wide, alt: "Apollo Proton Cancer Centre" }
-  orgs:
-    - "Apollo Proton Cancer Centre"
+- id: prostate-cancer
+  title: "Prostate cancer screening and treatment"
+  groups:
+    - logos:
+        - { src: apollo.png, shape: square, alt: "Apollo Proton Cancer Centre" }
+      caption: "Apollo Proton Cancer Centre"
   advisors: 'Advisors: <a href="https://www.apollohospitals.com/cancer-treatment-centres/cancer-hospital/chennai-apcc/radiation/dr-srinivas-chilukuri/" target="_blank" rel="noopener">Dr. Srinivas Chilukuri</a>, <a href="https://wsai.iitm.ac.in/faculty/nirav-bhatt/" target="_blank" rel="noopener">Prof. Nirav Bhatt</a>'
-  about: "A Markov model of prostate cancer natural history and screening in urban India, to estimate whether structured opportunistic screening is cost-effective compared with no screening over 20 years."
-  outputs:
-    - kind: Manuscript
-      title: "Structured opportunistic prostate cancer screening in urban India: a modelling study for LMICs"
-      status: In preparation
-
-- id: whole-pelvic-radiotherapy
-  title: "Decision analysis of whole-pelvic radiotherapy for prostate cancer"
-  logos:
-    - { src: apollo.png, shape: wide, alt: "Apollo Proton Cancer Centre" }
-  orgs:
-    - "Apollo Proton Cancer Centre"
-  advisors: 'Advisor: <a href="https://www.apollohospitals.com/cancer-treatment-centres/cancer-hospital/chennai-apcc/radiation/dr-srinivas-chilukuri/" target="_blank" rel="noopener">Dr. Srinivas Chilukuri</a>'
-  about: "A decision-analytic model that helps clinicians identify the risk of hidden pelvic lymph-node disease above which whole-pelvic radiotherapy benefits prostate cancer patients."
-  outputs:
-    - kind: Paper
-      title: "At what probability of occult pelvic nodal disease does whole-pelvic radiotherapy become beneficial?"
-      url: "https://doi.org/10.1016/j.ctro.2026.101377"
-      venue: "Clinical and Translational Radiation Oncology"
-      status: Published
+  about: "Models that help decide when screening and treatment for prostate cancer are worth their costs and harms."
+  subs:
+    - id: screening
+      title: "Markov modelling for cost-effectiveness of opportunistic prostate cancer screening in urban India"
+      about: "A Markov model of prostate cancer natural history and screening in urban India, to estimate whether structured opportunistic screening is cost-effective compared with no screening over 20 years."
+      outputs:
+        - kind: Manuscript
+          title: "Structured opportunistic prostate cancer screening in urban India: a modelling study for LMICs"
+          status: In preparation
+    - id: whole-pelvic-radiotherapy
+      title: "Decision analysis of whole-pelvic radiotherapy for prostate cancer"
+      advisors: 'Advisor: <a href="https://www.apollohospitals.com/cancer-treatment-centres/cancer-hospital/chennai-apcc/radiation/dr-srinivas-chilukuri/" target="_blank" rel="noopener">Dr. Srinivas Chilukuri</a>'
+      about: "A decision-analytic model that helps clinicians identify the risk of hidden pelvic lymph-node disease above which whole-pelvic radiotherapy benefits prostate cancer patients."
+      outputs:
+        - kind: Paper
+          title: "At what probability of occult pelvic nodal disease does whole-pelvic radiotherapy become beneficial?"
+          url: "https://doi.org/10.1016/j.ctro.2026.101377"
+          venue: "Clinical and Translational Radiation Oncology"
+          status: Published

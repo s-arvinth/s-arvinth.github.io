@@ -11,12 +11,14 @@ data-pj-key attributes are hooks for ~/Documents/Website/projects_editor.html. {
   <article class="pj-item{% if p.subs %} pj-item--group{% endif %}" id="{{ p.id }}">
     <div class="pj-meta">
       <div class="pj-num">{{ forloop.index | prepend: '0' | slice: -2, 2 }}</div>
-      {%- if p.logos -%}
-      <div class="pj-logos pj-logos--{{ p.logos.size }}">
-        {%- for l in p.logos -%}<img class="pj-logo pj-logo--{{ l.shape | default: 'wide' }}" src="/img/logos/{{ l.src }}" alt="{{ l.alt }}" title="{{ l.alt }}" loading="lazy">{%- endfor -%}
+      {%- for g in p.groups -%}
+      <div class="pj-group">
+        <div class="pj-logos pj-logos--{{ g.logos.size }}">
+          {%- for l in g.logos -%}<img class="pj-logo pj-logo--{{ l.shape | default: 'wide' }}" src="/img/logos/{{ l.src }}" alt="{{ l.alt }}" title="{{ l.alt }}" loading="lazy">{%- endfor -%}
+        </div>
+        {%- if g.caption -%}<div class="pj-org">{{ g.caption }}</div>{%- endif -%}
       </div>
-      {%- endif -%}
-      <div class="pj-orgs">{% for o in p.orgs %}<div class="pj-org">{{ o }}</div>{% endfor %}</div>
+      {%- endfor -%}
       {%- if p.advisors -%}<div class="pj-adv">{{ p.advisors }}</div>{%- endif -%}
     </div>
     <div class="pj-body">
