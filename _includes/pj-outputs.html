@@ -1,0 +1,30 @@
+{%- comment -%} Papers, talks and code of one project or sub-project, in a drop-down. include.outs = the outputs list. {%- endcomment -%}
+{%- assign outs = include.outs -%}
+{%- assign open_max = site.data.pj_style.open_max | default: 1 -%}
+{%- assign groups = outs | group_by: "kind" -%}
+<details class="pj-outs"{% if outs.size <= open_max %} open{% endif %}>
+  <summary><span class="pj-sum-kinds">
+    {%- for g in groups -%}
+      {%- unless forloop.first %} &middot; {% endunless -%}
+      {%- if g.name == "Conference" -%}{% assign nm = "Conference abstract" %}{% else %}{% assign nm = g.name %}{% endif -%}
+      {%- if g.size > 1 and g.name != "Code" -%}{{ g.size }} {{ nm | downcase }}s{%- else -%}{{ nm }}{%- endif -%}
+    {%- endfor -%}
+  </span><span class="pj-sum-count">Papers, talks and code ({{ outs.size }})</span></summary>
+  <ul class="pj-out">
+    {%- for o in outs -%}
+    <li>
+      <span class="pj-kind">{{ o.kind }}</span>
+      <div class="pj-out-main">
+        <div class="pj-out-title">{% if o.url %}<a href="{{ o.url }}" target="_blank" rel="noopener">{{ o.title }}</a>{% else %}{{ o.title }}{% endif %}</div>
+        {%- if o.venue or o.status or o.links -%}
+        <div class="pj-out-meta">
+          {%- if o.venue -%}<span class="pj-venue{% if o.kind == 'Paper' %} pj-venue--journal{% endif %}">{{ o.venue }}</span>{%- endif -%}
+          {%- if o.status -%}<span class="pj-status pj-status-{{ o.status | slugify }}">{{ o.status }}</span>{%- endif -%}
+          {%- for l in o.links -%}<a class="pj-more" href="{{ l.url }}" target="_blank" rel="noopener">{{ l.label }} &raquo;</a>{%- endfor -%}
+        </div>
+        {%- endif -%}
+      </div>
+    </li>
+    {%- endfor -%}
+  </ul>
+</details>

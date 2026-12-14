@@ -1,24 +1,33 @@
-# Projects page (projects.html). Source: "Select Research Projects" in PhD_Apps_2026/CV/CV_2026_V2 (Dec 2026).
-# The wording of every point is the CV's own. The last project (whole-pelvic radiotherapy) is not a CV project entry:
-# it was added so that every published paper sits under a project; its one point is taken from the statements of purpose.
+# Projects page (projects.html). Restructured 14 Dec 2026 at Arvinth's request:
+#  - one umbrella project (HPV and cervical cancer in India) with five sub-projects under it;
+#  - each project / sub-project is described by `about` (what it is about and what it aims to do), not by CV achievements;
+#  - outputs (papers, manuscripts, talks, code) sit in a drop-down (see _data/pj_style.yml).
+# Wording drafts and alternatives live in ~/Documents/Website/projects_editor.html (not in this repo).
+# Facts come from the CV versions in PhD_Apps_2026 / PhD_Apps_LastYear and the public README of hpv-testing-model-india.
 #
-# Each project: id, title, org, logo (optional file in /img/logos/), advisors (HTML), and `parts`.
-# A part is {name (optional sub-project title), points [..], outputs [..]}.
-# An output is {kind: Paper | Manuscript | Talk | Conference | Workshop | Code, title, url (optional),
-#               venue (optional), status (optional: Published | Submitted | Revised & resubmitted | In preparation),
-#               links (optional list of {label, url})}.
-# Only PUBLIC repositories are linked here.
+# Project:     id, title, logos [{src, shape: wide|square, alt}], orgs [..] (HTML), advisors (HTML), about, outputs, subs
+# Sub-project: id, title, org (HTML, optional), advisors (HTML, optional), about, outputs
+# Output:      kind (Paper | Manuscript | Talk | Conference | Workshop | Code), title, url, venue, status, links [{label, url}]
+# Only PUBLIC GitHub repositories are linked here.
 
-- id: cervical-cancer-elimination
-  title: "Modelling vaccination, screening & treatment for cervical cancer elimination in India"
-  org: "National Disease Modelling Consortium, IIT Bombay"
-  logo: ndmc.png
+- id: hpv-cervical-cancer-india
+  title: "HPV and cervical cancer in India"
+  logos:
+    - { src: ndmc.png, shape: wide, alt: "National Disease Modelling Consortium" }
+    - { src: iitb.png, shape: square, alt: "IIT Bombay" }
+    - { src: wsai-full.png, shape: square, alt: "Wadhwani School of Data Science and AI, IIT Madras" }
+    - { src: icmr-nine.png, shape: wide, alt: "ICMR-NINE" }
+  orgs:
+    - "National Disease Modelling Consortium, IIT Bombay"
+    - "Wadhwani School of Data Science &amp; AI, IIT Madras"
+    - 'In collaboration with <a href="https://icmrnine.org" target="_blank" rel="noopener">ICMR-NINE</a>'
   advisors: 'Advisors: <a href="https://wsai.iitm.ac.in/faculty/nirav-bhatt/" target="_blank" rel="noopener">Prof. Nirav Bhatt</a>, <a href="https://www.cse.iitb.ac.in/~ganesh/" target="_blank" rel="noopener">Prof. Ganesh Ramakrishnan</a>'
-  parts:
-    - points:
-        - "Built 36 state- and UT-specific age-stratified compartmental models (16 age bands), each calibrated to cervical cancer incidence and mortality data from India's cancer registries, capturing over four-fold variation in burden across India."
-        - "Integrated girls' HPV vaccination, HPV-DNA screening with cytology triage and severity-specific treatment, and ran scenarios varying coverage, target age and start year, alone and combined, for all 36 states and UTs through 2100."
-        - "Showed that under WHO 90-70-90 targets, combining vaccination with screen-and-treat advances elimination by 14 years in India (2047 vs. 2061), and identified high-burden states for prioritising limited vaccines, HPV tests &amp; treatment."
+  about: "A set of connected projects that model HPV infection and cervical cancer in India, from the biology of the virus to whole populations, to work out how vaccination, screening and treatment can eliminate cervical cancer in each state."
+  subs:
+    - id: hpv-testing
+      title: "HPV testing for cervical cancer screening in India"
+      org: "National Disease Modelling Consortium, IIT Bombay"
+      about: "A compartmental model of HPV infection, HPV testing and cervical cancer, fitted for India and for each of its 36 states and union territories, to estimate how much screening women with HPV tests would reduce cervical cancer cases and deaths."
       outputs:
         - kind: Paper
           title: "Impact of HPV testing for cervical cancer screening in India: a national and subnational modelling study"
@@ -27,13 +36,27 @@
           status: Submitted
           links:
             - { label: Preprint, url: "https://www.medrxiv.org/content/10.1101/2025.07.29.25332380v1" }
-        - kind: Manuscript
-          title: "Elimination of cervical cancer in India through vaccination, screening and treatment: a state-level model"
-          status: In preparation
         - kind: Talk
           title: "Modeling the impact of active HPV testing intervention on cervical cancer burden in India"
           url: "https://www.nature.com/naturecareers/event/12848686/meeting-the-challenge-of-infectious-diseases-in-a-changing-world/"
           venue: "Short talk, Nature Conference: Meeting the Challenge of Infectious Diseases in a Changing World, Oct 2026"
+        - kind: Conference
+          title: "Optimal active HPV screening strategy for reducing HPV infections and cervical cancer in LMICs"
+          url: "https://idmconference.net"
+          venue: "IDM 2024, Infectious Disease Modeling Conference, Bangkok, Thailand"
+        - kind: Code
+          title: "hpv-testing-model-india"
+          url: "https://github.com/s-arvinth/hpv-testing-model-india"
+          venue: "The model for India and its 36 states and union territories, with one-command reproduction of every figure and table in the paper"
+
+    - id: elimination
+      title: "Vaccination, screening and treatment for cervical cancer elimination"
+      org: "National Disease Modelling Consortium, IIT Bombay"
+      about: "Age-stratified models for every Indian state and union territory, calibrated to cancer registry data, that combine girls' HPV vaccination, HPV-DNA screening and treatment. The aim is to find when each state could reach the WHO elimination threshold, and where limited vaccines, HPV tests and treatment would matter most."
+      outputs:
+        - kind: Manuscript
+          title: "Elimination of cervical cancer in India through vaccination, screening and treatment: a state-level model"
+          status: In preparation
         - kind: Talk
           title: "Data-driven learning framework for spatio-temporal allocation of cervical cancer interventions"
           url: "https://www.bdbio.in"
@@ -42,34 +65,15 @@
           title: "Modeling the state-wise impact of HPV vaccination and screening on cervical-cancer outcomes in India"
           url: "https://www.ndmconsortium.com/conference/"
           venue: "ICMIPH 2025, International Conference on Modelling and Health Informatics for Public Health"
-        - kind: Conference
-          title: "Optimal active HPV screening strategy for reducing HPV infections and cervical cancer in LMICs"
-          url: "https://idmconference.net"
-          venue: "IDM 2024, Infectious Disease Modeling Conference, Bangkok, Thailand"
-        - kind: Code
-          title: "hpv-testing-model-india"
-          url: "https://github.com/s-arvinth/hpv-testing-model-india"
-          venue: "10-compartment model and one-command reproduction of every paper figure and table"
 
-- id: global-hpv-burden
-  title: "Predicting global HPV/CIN burden from sparse and unstructured data using machine learning"
-  org: "National Disease Modelling Consortium, IIT Bombay"
-  logo: ndmc.png
-  advisors: 'Advisors: <a href="https://wsai.iitm.ac.in/faculty/nirav-bhatt/" target="_blank" rel="noopener">Prof. Nirav Bhatt</a>, <a href="https://www.cse.iitb.ac.in/~ganesh/" target="_blank" rel="noopener">Prof. Ganesh Ramakrishnan</a>'
-  parts:
-    - points:
-        - "Curated a 75-year, multi-country dataset of ~600 epidemiological, sociodemographic and health-system covariates to estimate HPV prevalence over time in low- and middle-income countries where direct measurements are scarce."
-        - "Built cross-validated machine-learning models that generated time-resolved HPV and CIN prevalence estimates for 192 countries, including those with no direct measurements, and presented the results at the IDM workshop."
-        - "Assembled a corpus of ~150,000 research publications reporting HPV, precancer and cervical cancer data from cross-sectional, longitudinal and cohort studies worldwide, to extend prediction beyond structured tabular data."
-        - "Developing a multimodal mixture-of-experts model that combines unstructured evidence, extracted with LLMs from ~150,000 publications, with tabular features, improving HPV/CIN prevalence prediction in data-sparse settings."
+    - id: global-hpv
+      title: "Machine learning for the global distribution of HPV"
+      org: "National Disease Modelling Consortium, IIT Bombay"
+      about: "HPV prevalence has been measured in only some countries and years. This project uses machine learning on a 75-year, multi-country dataset, and on evidence drawn from about 150,000 research papers, to estimate HPV and precancer (CIN) prevalence for every country, including those with no direct measurements."
       outputs:
         - kind: Manuscript
           title: "Machine learning maps the global distribution of cervical HPV infection"
           status: In preparation
-        - kind: Talk
-          title: "Data-driven learning framework for spatio-temporal allocation of cervical cancer interventions"
-          url: "https://www.bdbio.in"
-          venue: "Early-career talk, Symposium on Big Data Algorithms for Biology (BDBio), Jun 2026"
         - kind: Workshop
           title: "Machine learning models to predict HPV prevalence using metadata"
           url: "https://drive.google.com/file/d/18OeqXJsH5UlcADv9BqmLsevJpaieyaGK/view?usp=share_link"
@@ -77,35 +81,30 @@
           links:
             - { label: Slides, url: "https://drive.google.com/file/d/18OeqXJsH5UlcADv9BqmLsevJpaieyaGK/view?usp=share_link" }
 
-- id: metabolic-modelling
-  title: "Genome-scale metabolic modelling of HPV-driven cervical carcinogenesis"
-  org: "Wadhwani School of Data Science &amp; AI, IIT Madras"
-  logo: wsai.png
-  advisors: 'Advisor: <a href="https://wsai.iitm.ac.in/faculty/nirav-bhatt/" target="_blank" rel="noopener">Prof. Nirav Bhatt</a>'
-  parts:
-    - points:
-        - "Built context-specific genome-scale metabolic models of cervical epithelium at 5 stages, from normal tissue through CIN1–3 to invasive carcinoma, integrating transcriptomic data from 128 clinical specimens into Human-GEM with ftINIT."
-        - "Derived an E6/E7-dependent metabolic flux signature from controlled viral-oncogene perturbation systems with growth-matched controls, and identified metabolic biomarkers for cervical cancer screening at precancerous stages."
+    - id: metabolic
+      title: "Genome-scale metabolic modelling of HPV-driven cervical cancer"
+      org: "Wadhwani School of Data Science &amp; AI, IIT Madras"
+      advisors: 'Advisor: <a href="https://wsai.iitm.ac.in/faculty/nirav-bhatt/" target="_blank" rel="noopener">Prof. Nirav Bhatt</a>'
+      about: "Genome-scale metabolic models of the cervical epithelium, from normal tissue through precancer (CIN1–3) to invasive cancer, to follow how metabolism changes as the disease progresses, which of those changes are driven by the HPV oncoproteins E6 and E7, and which could serve as markers for screening at the precancerous stage."
 
-- id: hpvsim-india
-  title: "Agent-based modeling with HPVsim for state-level HPV/cervical-cancer dynamics"
-  org: "National Disease Modelling Consortium, IIT Bombay"
-  logo: ndmc.png
-  advisors: 'Advisor: <a href="https://wsai.iitm.ac.in/faculty/nirav-bhatt/" target="_blank" rel="noopener">Prof. Nirav Bhatt</a>'
-  parts:
-    - points:
-        - 'Extended <a href="https://hpvsim.org" target="_blank" rel="noopener">HPVsim</a> for subnational stratification and assembled granular state-specific inputs on sexual partnerships, marriage, fertility, mortality, migration and condom use to build agent-based models for each Indian state.'
+    - id: hpvsim
+      title: "Agent-based models of HPV for each Indian state"
+      org: "National Disease Modelling Consortium, IIT Bombay"
+      advisors: 'Advisor: <a href="https://wsai.iitm.ac.in/faculty/nirav-bhatt/" target="_blank" rel="noopener">Prof. Nirav Bhatt</a>'
+      about: 'Extending <a href="https://hpvsim.org" target="_blank" rel="noopener">HPVsim</a> to model each Indian state separately, with state-specific data on sexual partnerships, marriage, fertility, mortality, migration and condom use, so that interventions can be tested against the behaviour and demography of each state rather than a national average.'
 
 - id: amanhi-growth-malnutrition
   title: "Longitudinal growth and malnutrition dynamics in early childhood: AMANHI-ACT cohorts"
-  org: "Centre for Public Health Kinetics"
-  logo: cphk.png
+  logos:
+    - { src: cphk.png, shape: square, alt: "Centre for Public Health Kinetics" }
+  orgs:
+    - "Centre for Public Health Kinetics"
   advisors: 'Advisors: <a href="https://publichealth.jhu.edu/faculty/613/sunil-sazawal" target="_blank" rel="noopener">Dr. Sunil Sazawal</a>, <a href="https://wsai.iitm.ac.in/faculty/nirav-bhatt/" target="_blank" rel="noopener">Prof. Nirav Bhatt</a>'
-  parts:
-    - name: "SITAR growth-curve modeling (Bangladesh, Pakistan, Tanzania)"
-      points:
-        - 'Built a <a href="https://cran.r-project.org/web/packages/sitar/index.html" target="_blank" rel="noopener">SITAR</a> growth-modelling pipeline for 3,784 children (~40,700 length and weight measurements). Screened 9,600+ candidate fits to select 166 final models for 83 strata (site, sex, SGA, birth weight, gestational age).'
-        - "Quantified model uncertainty with 17,000 child-level bootstrap refits (median 72% of variance explained). Showed universal length faltering (mean HAZ −0.7 to −2.2, 55% stunted by 24 months) with no catch-up after SGA or LBW."
+  about: "How children grow, and how they move in and out of undernutrition, in the first two years of life in the AMANHI-ACT cohorts in Bangladesh, Pakistan and Tanzania."
+  subs:
+    - id: sitar
+      title: "SITAR growth-curve modeling (Bangladesh, Pakistan, Tanzania)"
+      about: 'Fitting <a href="https://cran.r-project.org/web/packages/sitar/index.html" target="_blank" rel="noopener">SITAR</a> growth curves to the length and weight of about 3,800 children from birth to 24 months, to describe how size, timing and growth rate differ by site, sex, birth weight and gestational age, and whether children born small catch up.'
       outputs:
         - kind: Paper
           title: "Understanding child growth patterns in the first two years of life: a SITAR analysis of AMANHI-ACT cohorts"
@@ -115,10 +114,9 @@
           title: "amanhi-sitar-infant-growth-trajectories"
           url: "https://github.com/s-arvinth/amanhi-sitar-infant-growth-trajectories"
           venue: "SITAR growth-curve analysis of infant length and weight trajectories from birth to 24 months in the AMANHI-ACT cohorts (Bangladesh, Pakistan, Tanzania)"
-    - name: "Multi-state Markov modeling of malnutrition transitions"
-      points:
-        - "Built a nine-state continuous-time Markov model of child malnutrition on 3,772 children and 20,304 visits across Bangladesh, Pakistan and Tanzania, fitting and comparing 86 covariate and age-varying specifications."
-        - "Estimated transition rates, state-occupancy curves and expected months undernourished by site, sex, maternal education and birth category, with child-level bootstrap CIs and site-, interaction- and attrition-robustness checks."
+    - id: markov
+      title: "Multi-state Markov modeling of malnutrition transitions"
+      about: "A continuous-time Markov model of how children move between normal growth, stunting, wasting, underweight and their combinations, to estimate how long children stay undernourished, how quickly they recover, and how this differs by site, sex, maternal education and birth category."
       outputs:
         - kind: Paper
           title: "Markov modelling for estimating transition probabilities for malnutrition during the first two years of life"
@@ -131,36 +129,37 @@
 
 - id: reaction-network-epidemic-models
   title: "Reaction network theory for epidemic models: discrimination, identifiability and reduction"
-  org: "Wadhwani School of Data Science &amp; AI, IIT Madras"
-  logo: wsai.png
+  logos:
+    - { src: wsai-full.png, shape: square, alt: "Wadhwani School of Data Science and AI, IIT Madras" }
+  orgs:
+    - "Wadhwani School of Data Science &amp; AI, IIT Madras"
   advisors: 'Advisor: <a href="https://wsai.iitm.ac.in/faculty/nirav-bhatt/" target="_blank" rel="noopener">Prof. Nirav Bhatt</a>'
-  parts:
-    - points:
-        - "Developed a framework that recasts epidemic models as chemical reaction networks, turning model discrimination and parameter identifiability into structural properties, and derived a kernel bound on what count data can determine."
-        - "Derived comparison theorems that enclose all trajectories over a parameter range with two simulations; built a branch-and-bound algorithm certifying model rejection under bounded data error, validated on 15 published COVID-19 models."
+  about: "Recasting epidemic models as chemical reaction networks, so that which models a dataset can tell apart, and which parameters it can pin down, become questions about the structure of the network. The methods are tested on 15 published COVID-19 models."
 
 - id: prostate-screening
   title: "Markov modelling for cost-effectiveness of opportunistic prostate cancer screening in urban India"
-  org: "Apollo Proton Cancer Centre"
+  logos:
+    - { src: apollo.png, shape: wide, alt: "Apollo Proton Cancer Centre" }
+  orgs:
+    - "Apollo Proton Cancer Centre"
   advisors: 'Advisors: <a href="https://www.apollohospitals.com/cancer-treatment-centres/cancer-hospital/chennai-apcc/radiation/dr-srinivas-chilukuri/" target="_blank" rel="noopener">Dr. Srinivas Chilukuri</a>, <a href="https://wsai.iitm.ac.in/faculty/nirav-bhatt/" target="_blank" rel="noopener">Prof. Nirav Bhatt</a>'
-  parts:
-    - points:
-        - "Developed a discrete-time Markov model of prostate-cancer natural history and estimated costs, QALYs and ICER of structured opportunistic screening versus no screening in urban India over 20 years from a health-system perspective."
-      outputs:
-        - kind: Manuscript
-          title: "Structured opportunistic prostate cancer screening in urban India: a modelling study for LMICs"
-          status: In preparation
+  about: "A Markov model of prostate cancer natural history and screening in urban India, to estimate whether structured opportunistic screening is cost-effective compared with no screening over 20 years."
+  outputs:
+    - kind: Manuscript
+      title: "Structured opportunistic prostate cancer screening in urban India: a modelling study for LMICs"
+      status: In preparation
 
 - id: whole-pelvic-radiotherapy
   title: "Decision analysis of whole-pelvic radiotherapy for prostate cancer"
-  org: "Apollo Proton Cancer Centre"
+  logos:
+    - { src: apollo.png, shape: wide, alt: "Apollo Proton Cancer Centre" }
+  orgs:
+    - "Apollo Proton Cancer Centre"
   advisors: 'Advisor: <a href="https://www.apollohospitals.com/cancer-treatment-centres/cancer-hospital/chennai-apcc/radiation/dr-srinivas-chilukuri/" target="_blank" rel="noopener">Dr. Srinivas Chilukuri</a>'
-  parts:
-    - points:
-        - "Built a decision-analytic model that helps clinicians identify the risk threshold above which pelvic radiotherapy benefits prostate cancer patients."
-      outputs:
-        - kind: Paper
-          title: "At what probability of occult pelvic nodal disease does whole-pelvic radiotherapy become beneficial?"
-          url: "https://doi.org/10.1016/j.ctro.2026.101377"
-          venue: "Clinical and Translational Radiation Oncology"
-          status: Published
+  about: "A decision-analytic model that helps clinicians identify the risk of hidden pelvic lymph-node disease above which whole-pelvic radiotherapy benefits prostate cancer patients."
+  outputs:
+    - kind: Paper
+      title: "At what probability of occult pelvic nodal disease does whole-pelvic radiotherapy become beneficial?"
+      url: "https://doi.org/10.1016/j.ctro.2026.101377"
+      venue: "Clinical and Translational Radiation Oncology"
+      status: Published

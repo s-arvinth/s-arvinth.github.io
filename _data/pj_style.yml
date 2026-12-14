@@ -1,0 +1,13 @@
+# Projects page look (projects.html). Try other values in ~/Documents/Website/projects_editor.html.
+# open_max: a list of papers/talks/code starts OPEN when it has this many items or fewer; longer lists start as a closed drop-down.
+open_max: 1
+# summary: what the closed drop-down says. kinds = "Paper · 2 talks · Code" | count = "Papers, talks and code (4)"
+summary: kinds
+# logos: stack (one above the other, left column) | grid (two per row, left column) | row (in a line above the title)
+logos: stack
+# subs: how sub-projects are set apart. rail = line on their left | rule = thin line between them | plain
+subs: rail
+# subnum: show the small 1.1, 1.2 ... numbers before sub-project titles (on | off)
+subnum: "on"
+# suborg: show the place (e.g. NDMC, IIT Bombay) under each sub-project title (on | off)
+suborg: "on"
