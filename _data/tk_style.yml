@@ -8,4 +8,4 @@
 # text: full | short   (short hides the note line)
 layout: cinema
 wlayout: caption
-text: full
+text: short
