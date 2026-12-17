@@ -1,0 +1,65 @@
+---
+layout: page
+title: Talks
+---
+{%- comment -%} Talks and workshops, with big photos. Data: _data/talks.yml. Look: _data/tk_style.yml. Styles: TK-CSS block in _layouts/default.html.
+data-tk-key attributes are hooks for ~/Documents/Website/talks_editor.html. {%- endcomment -%}
+{%- assign st = site.data.tk_style -%}
+<div class="container tk" data-text="{{ st.text | default: 'full' }}">
+  {%- for sec in site.data.talks.sections -%}
+  {%- if sec.id == 'workshops' -%}{%- assign lay = st.wlayout | default: 'caption' -%}{%- else -%}{%- assign lay = st.layout | default: 'cinema' -%}{%- endif -%}
+  <section class="tk-sec" id="{{ sec.id }}" data-layout="{{ lay }}">
+    <h2 class="tk-sec-title" data-tk-key="{{ sec.id }}.heading">{{ sec.heading }}</h2>
+    <div class="tk-list">
+      {%- for t in sec.items -%}
+      {%- assign sm = t.img | replace: '.jpg', '-sm.jpg' -%}
+      <article class="tk-item" id="{{ t.id }}" data-tk-id="{{ t.id }}" style="--tk-pos: {{ t.pos | default: '50% 50%' }}">
+        <figure class="tk-fig">
+          <img src="/img/talks/{{ t.img }}" srcset="/img/talks/{{ sm }} 1200w, /img/talks/{{ t.img }} 2400w" sizes="(max-width: 991px) 100vw, 1400px" alt="{{ t.alt }}" loading="{% if forloop.first and sec.id == 'talks' %}eager{% else %}lazy{% endif %}" data-full="/img/talks/{{ t.img }}">
+        </figure>
+        <div class="tk-text">
+          <div class="tk-meta"><span class="tk-tag" data-tk-key="{{ t.id }}.tag">{{ t.tag }}</span><span class="tk-when" data-tk-key="{{ t.id }}.when">{{ t.when }}</span><span class="tk-place" data-tk-key="{{ t.id }}.place">{{ t.place }}</span></div>
+          <h3 class="tk-title" data-tk-key="{{ t.id }}.title">{{ t.title }}</h3>
+          <div class="tk-event" data-tk-key="{{ t.id }}.event">{{ t.event }}</div>
+          {%- if t.note -%}<p class="tk-note" data-tk-key="{{ t.id }}.note">{{ t.note }}</p>{%- endif -%}
+        </div>
+      </article>
+      {%- endfor -%}
+    </div>
+    {%- if sec.items.size > 1 -%}
+    <div class="tk-ctrl" aria-label="Browse {{ sec.heading }}">
+      <button type="button" class="tk-prev" aria-label="Previous">&#8249;</button>
+      <span class="tk-dots">{%- for t in sec.items -%}<button type="button" aria-label="{{ forloop.index }}"></button>{%- endfor -%}</span>
+      <button type="button" class="tk-next" aria-label="Next">&#8250;</button>
+    </div>
+    {%- endif -%}
+  </section>
+  {%- endfor -%}
+  <div class="tk-box" hidden><button type="button" class="tk-box-x" aria-label="Close">&times;</button><img alt=""></div>
+</div>
+<script>
+/* Talks page: carousel arrows/dots (only shown in the carousel layout) and a click-to-enlarge photo viewer. */
+(function () {
+  document.querySelectorAll('.tk-sec').forEach(function (sec) {
+    var list = sec.querySelector('.tk-list'), dots = sec.querySelectorAll('.tk-dots button');
+    if (!list || !dots.length) return;
+    function idx() { return Math.round(list.scrollLeft / Math.max(1, list.clientWidth)); }
+    function go(i) { var n = dots.length; i = (i + n) % n; list.scrollTo({ left: i * list.clientWidth, behavior: 'smooth' }); }
+    function mark() { var i = idx(); dots.forEach(function (d, j) { d.classList.toggle('on', i === j); }); }
+    sec.querySelector('.tk-prev').onclick = function () { go(idx() - 1); };
+    sec.querySelector('.tk-next').onclick = function () { go(idx() + 1); };
+    dots.forEach(function (d, j) { d.onclick = function () { go(j); }; });
+    list.addEventListener('scroll', function () { window.requestAnimationFrame(mark); });
+    mark();
+  });
+  var box = document.querySelector('.tk-box');
+  if (!box) return;
+  var bimg = box.querySelector('img');
+  document.querySelectorAll('.tk-fig img').forEach(function (im) {
+    im.addEventListener('click', function () { bimg.src = im.dataset.full; bimg.alt = im.alt; box.hidden = false; });
+  });
+  function close() { box.hidden = true; bimg.removeAttribute('src'); }
+  box.addEventListener('click', close);
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !box.hidden) close(); });
+})();
+</script>

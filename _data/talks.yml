@@ -1,0 +1,54 @@
+# Talks page (talks.html). Look: _data/tk_style.yml. Styles: TK-CSS block in _layouts/default.html
+# (source: ~/Documents/Website/src/talks.css). Editor: ~/Documents/Website/talks_editor.html.
+# Item: id, img (in /img/talks; a "-sm" copy is used on phones), alt, pos (which part of the photo to keep when it is cropped: "x% y%"),
+#       tag, when, place, title, event (HTML), note.
+# Facts come from _data/cv.yml (talks, conferences, awards). Photos: ~/Downloads/Talk Photos and IMG_4943.heic (GPS removed).
+
+sections:
+  - id: talks
+    heading: "Talks"
+    items:
+      - id: nature
+        img: nature-2026.jpg
+        alt: "Arvinth speaking at the podium at the MAHE Nature Conference, with the talk's title slide on the screen"
+        pos: "50% 45%"
+        tag: "Short talk"
+        when: "Oct 2026"
+        place: "MAHE, Manipal, India"
+        title: "Modeling the impact of active HPV testing intervention on cervical cancer burden in India"
+        event: '<a href="https://www.nature.com/naturecareers/event/12848686/meeting-the-challenge-of-infectious-diseases-in-a-changing-world/" target="_blank" rel="noopener">Nature Conference: Meeting the Challenge of Infectious Diseases in a Changing World</a>'
+        note: "One of 4 short talks selected from ~200 poster abstracts"
+      - id: bdbio
+        img: bdbio-2026.jpg
+        alt: "Arvinth presenting at BDBio 2026, in front of a slide on HPV DNA testing"
+        pos: "50% 55%"
+        tag: "Early-career talk"
+        when: "Jun 2026"
+        place: "IISc, Bengaluru, India"
+        title: "Data-driven learning framework for spatio-temporal allocation of cervical cancer interventions"
+        event: '<a href="https://www.bdbio.in" target="_blank" rel="noopener">Symposium on Big Data Algorithms for Biology (BDBio) 2026</a>'
+        note: "Selected by the review committee from submitted abstracts"
+      - id: ehw
+        img: ehw-2023.jpg
+        alt: "Arvinth presenting Team Avishkar Hyperloop's pod to an audience at European Hyperloop Week 2023"
+        pos: "50% 50%"
+        tag: "Team talk"
+        when: "2023"
+        place: "Scotland, UK"
+        title: "Team Avishkar Hyperloop, IIT Madras"
+        event: "European Hyperloop Week 2023"
+        note: "Attended with a competitive travel grant from the Ministry of Railways"
+
+  - id: workshops
+    heading: "Workshops"
+    items:
+      - id: womens-health
+        img: womens-health-workshop-2025.jpg
+        alt: "Organisers and speakers of the Workshop on the Role of Technology for Advancing Women's Health in India, at IIT Madras"
+        pos: "50% 50%"
+        tag: "Organiser"
+        when: "26 Aug 2025"
+        place: "IIT Madras, Chennai, India"
+        title: "Workshop on the Role of Technology for Advancing Women's Health in India"
+        event: "National Disease Modelling Consortium and IIT Madras"
+        note: "Co-organised with Nirav Bhatt, Prerna Bhalla and Akash Chakraborty"

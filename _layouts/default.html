@@ -510,6 +510,93 @@
         .pj-out li { grid-template-columns: minmax(0, 1fr); row-gap: 2px; }
       }
       /* PJ-CSS-END */
+      /* TK-CSS-START  Talks page (talks.html; data in _data/talks.yml, look in _data/tk_style.yml).
+         Big photos, few words. Layouts per section (data-layout): cinema | caption | split | carousel | mosaic.
+         Every size below is a variable so ~/Documents/Website/talks_editor.html can try other values. */
+      .section-container:has(.tk) {
+        --tk-ink: #34495e; --tk-title: #1f2937; --tk-muted: #5b6b7d; --tk-link: #0a66c2; --tk-tagbg: #0a66c2; --tk-rule: #dbe6f3;
+        --tk-max-w: 1400px; --tk-ratio: 1.78; --tk-wratio: 2.6; --tk-gap: 56px; --tk-sec-gap: 80px; --tk-radius: 6px;
+        --tk-title-size: 24px; --tk-meta-size: 13px; --tk-shade: 0.8; --tk-split: 68%; --tk-text-w: 760px;
+      }
+      .section-container:has(.tk) .container { width: auto; max-width: var(--tk-max-w); padding-left: 16px; padding-right: 16px; }
+      .section-container:has(.tk) .page-title { font-family: "Outfit", Helvetica, Arial, sans-serif !important; font-size: 50px !important; font-weight: 700 !important; color: #34495e !important; letter-spacing: 0.5px; }
+      .tk { font-family: "Raleway", Helvetica, Arial, sans-serif; color: var(--tk-ink); padding-bottom: 60px; }
+      .tk::before, .tk::after { display: none !important; }
+      .tk a { color: var(--tk-link); text-decoration: none; }
+      .tk a:hover { text-decoration: underline; }
+      .tk-sec { margin: 10px 0 var(--tk-sec-gap); scroll-margin-top: 100px; }
+      .tk-sec-title { font: 700 13px/1 "Lato", Helvetica, Arial, sans-serif !important; text-transform: uppercase; letter-spacing: 2.5px; color: var(--tk-muted) !important; margin: 0 0 22px !important; display: flex; align-items: center; gap: 16px; }
+      .tk-sec-title::after { content: ""; flex: 1; height: 1px; background: var(--tk-rule); }
+      .tk-list { margin: 0; }
+      .tk-item { position: relative; margin: 0 0 var(--tk-gap); scroll-margin-top: 100px; }
+      .tk-item:last-child { margin-bottom: 0; }
+      .tk-fig { margin: 0; position: relative; overflow: hidden; border-radius: var(--tk-radius); background: #0f172a; }
+      .tk-fig img { display: block; width: 100%; height: auto; aspect-ratio: var(--tk-ratio); object-fit: cover; object-position: var(--tk-pos, 50% 50%); cursor: zoom-in; transition: transform .7s ease; }
+      .tk-item:hover .tk-fig img { transform: scale(1.012); }
+      #workshops .tk-fig img { aspect-ratio: var(--tk-wratio); }
+      .tk-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; font: 700 var(--tk-meta-size)/1.5 "Lato", Helvetica, Arial, sans-serif; letter-spacing: .4px; color: var(--tk-muted); margin: 0 0 8px; }
+      .tk-place::before { content: "\00B7"; margin-right: 14px; opacity: .7; }
+      .tk-tag { font: 800 11px/1.5 "Lato", Helvetica, Arial, sans-serif; text-transform: uppercase; letter-spacing: 1.2px; color: #fff; background: var(--tk-tagbg); border-radius: 3px; padding: 2px 9px; }
+      .tk-title { font: 700 var(--tk-title-size)/1.3 "Lato", Helvetica, Arial, sans-serif !important; color: var(--tk-title) !important; letter-spacing: .2px; margin: 0 0 6px !important; max-width: var(--tk-text-w); }
+      .tk-event { font: 600 15px/1.5 "Lato", Helvetica, Arial, sans-serif; max-width: var(--tk-text-w); }
+      .tk-note { margin: 4px 0 0; font-size: 14px; line-height: 1.5; color: var(--tk-muted); max-width: var(--tk-text-w); }
+      .tk[data-text="short"] .tk-note { display: none; }
+      .tk-ctrl { display: none; }
+      /* cinema and carousel: words over the bottom of the photo */
+      [data-layout="cinema"] .tk-text, [data-layout="carousel"] .tk-text { position: absolute; left: 0; right: 0; bottom: 0; padding: 110px 36px 30px; border-radius: 0 0 var(--tk-radius) var(--tk-radius); pointer-events: none;
+        background: linear-gradient(to top, rgba(8,12,22,var(--tk-shade)) 0%, rgba(8,12,22,calc(var(--tk-shade) * .55)) 55%, rgba(8,12,22,0) 100%); }
+      [data-layout="cinema"] .tk-text a, [data-layout="carousel"] .tk-text a { pointer-events: auto; }
+      [data-layout="cinema"] .tk-text *, [data-layout="carousel"] .tk-text * { color: #fff !important; }
+      [data-layout="cinema"] .tk-text a, [data-layout="carousel"] .tk-text a { text-decoration: underline; text-decoration-color: rgba(255,255,255,.45); text-underline-offset: 3px; }
+      [data-layout="cinema"] .tk-note, [data-layout="carousel"] .tk-note { opacity: .85; }
+      /* caption: a slim line of words under the photo */
+      [data-layout="caption"] .tk-text, [data-layout="mosaic"] .tk-text { padding: 16px 2px 0; }
+      /* carousel: one photo at a time */
+      [data-layout="carousel"] .tk-list { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; border-radius: var(--tk-radius); }
+      [data-layout="carousel"] .tk-list::-webkit-scrollbar { display: none; }
+      [data-layout="carousel"] .tk-item { flex: 0 0 100%; margin: 0; scroll-snap-align: start; }
+      [data-layout="carousel"] .tk-ctrl { display: flex; justify-content: center; align-items: center; gap: 18px; margin-top: 16px; }
+      .tk-ctrl > button { border: 1px solid var(--tk-rule); background: #fff; color: var(--tk-ink); width: 40px; height: 40px; border-radius: 50%; font-size: 24px; line-height: 1; cursor: pointer; }
+      .tk-ctrl > button:hover { border-color: var(--tk-link); color: var(--tk-link); }
+      .tk-dots { display: flex; gap: 8px; }
+      .tk-dots button { width: 9px; height: 9px; padding: 0; border: 0; border-radius: 50%; background: #c9d5e3; cursor: pointer; }
+      .tk-dots button.on { background: var(--tk-link); }
+      /* photo viewer */
+      .tk-box { position: fixed; inset: 0; z-index: 2000; background: rgba(5,8,15,.93); display: flex; align-items: center; justify-content: center; cursor: zoom-out; }
+      .tk-box[hidden] { display: none; }
+      .tk-box img { max-width: 96vw; max-height: 92vh; border-radius: 4px; }
+      .tk-box-x { position: absolute; top: 14px; right: 20px; border: 0; background: none; color: #fff; font-size: 38px; cursor: pointer; }
+      @media (min-width: 992px) {
+        /* split: photo on one side, words on the other; sides alternate */
+        [data-layout="split"] .tk-item { display: grid; grid-template-columns: var(--tk-split) minmax(0, 1fr); column-gap: 40px; align-items: center; }
+        [data-layout="split"] .tk-item:nth-child(even) { grid-template-columns: minmax(0, 1fr) var(--tk-split); }
+        [data-layout="split"] .tk-item:nth-child(even) .tk-fig { order: 2; }
+        [data-layout="split"] .tk-title { font-size: calc(var(--tk-title-size) * .92) !important; }
+        /* mosaic: first photo full width, the rest side by side */
+        [data-layout="mosaic"] .tk-list { display: grid; grid-template-columns: 1fr 1fr; gap: var(--tk-gap) 32px; }
+        [data-layout="mosaic"] .tk-item { margin: 0; }
+        [data-layout="mosaic"] .tk-item:first-child { grid-column: 1 / -1; }
+        [data-layout="mosaic"] .tk-item:not(:first-child) .tk-fig img { aspect-ratio: 1.5; }
+        [data-layout="mosaic"] .tk-item:not(:first-child) .tk-title { font-size: calc(var(--tk-title-size) * .8) !important; }
+      }
+      @media (max-width: 991px) {
+        [data-layout="split"] .tk-text { padding: 16px 2px 0; }
+        .tk-title { font-size: calc(var(--tk-title-size) * .85) !important; }
+      }
+      @media (max-width: 767px) {
+        .section-container:has(.tk) .page-title { font-size: 40px !important; }
+        /* on phones the words always sit under the photo, so the photo stays clear */
+        [data-layout="cinema"] .tk-text, [data-layout="carousel"] .tk-text { position: static; background: none; padding: 14px 2px 0; pointer-events: auto; }
+        [data-layout="cinema"] .tk-text *, [data-layout="carousel"] .tk-text * { color: inherit !important; }
+        [data-layout="cinema"] .tk-tag, [data-layout="carousel"] .tk-tag { color: #fff !important; }
+        [data-layout="cinema"] .tk-text a, [data-layout="carousel"] .tk-text a { color: var(--tk-link) !important; text-decoration: none; }
+        [data-layout="cinema"] .tk-meta, [data-layout="carousel"] .tk-meta, [data-layout="cinema"] .tk-note, [data-layout="carousel"] .tk-note { color: var(--tk-muted) !important; }
+        [data-layout="cinema"] .tk-title, [data-layout="carousel"] .tk-title { color: var(--tk-title) !important; }
+        .tk-fig img { aspect-ratio: 1.5; }
+        #workshops .tk-fig img { aspect-ratio: 2; }
+        .tk-item { margin-bottom: 40px; }
+      }
+      /* TK-CSS-END */
     </style>
     {% if site.google_analytics and jekyll.environment == 'production' %}
     {% include analytics.html %}
@@ -535,6 +622,7 @@
                         <li><a href="{{ site.baseurl }}/experience.html" title="">02 : Experience</a></li>
                         <li><a href="{{ site.baseurl }}/publications.html" title="">03 : Publications</a></li>
                         <li><a href="{{ site.baseurl }}/projects.html" title="">04 : Projects</a></li>
+                        <li><a href="{{ site.baseurl }}/talks.html" title="">05 : Talks</a></li>
                     </ul>
                 </div>
             </div>

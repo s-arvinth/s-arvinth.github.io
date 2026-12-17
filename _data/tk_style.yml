@@ -1,0 +1,11 @@
+# Look of the Talks page (talks.html). Try other values in ~/Documents/Website/talks_editor.html.
+# layout (talks) and wlayout (workshops): cinema | caption | split | carousel | mosaic
+#   cinema   = full-width photo, words laid over the bottom of it
+#   caption  = full-width photo, a slim line of words under it
+#   split    = photo takes ~70%, words beside it, sides alternate
+#   carousel = one photo at a time, swipe or use the arrows
+#   mosaic   = first photo full width, the others side by side under it
+# text: full | short   (short hides the note line)
+layout: cinema
+wlayout: caption
+text: full
