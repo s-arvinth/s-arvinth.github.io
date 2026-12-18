@@ -25,7 +25,7 @@
         - { src: icmr-nine.png, shape: wide, alt: "ICMR-NINE" }
       caption: 'In collaboration with <a href="https://icmrnine.org" target="_blank" rel="noopener">ICMR-NINE</a>'
   advisors: 'Advisors: <a href="https://wsai.iitm.ac.in/faculty/nirav-bhatt/" target="_blank" rel="noopener">Prof. Nirav Bhatt</a>, <a href="https://www.cse.iitb.ac.in/~ganesh/" target="_blank" rel="noopener">Prof. Ganesh Ramakrishnan</a>'
-  about: "A set of connected projects that model HPV infection and cervical cancer in India, from the biology of the virus to whole populations, to work out how vaccination, screening and treatment can eliminate cervical cancer in each state."
+  about: "Connected projects that look at cervical cancer in India from different angles: predicting HPV prevalence, estimating the disease burden, weighing the cost-effectiveness of interventions, and planning how to deliver them with limited resources, all towards eliminating cervical cancer in every state."
   subs:
     - id: hpv-testing
       title: "HPV testing for cervical cancer screening in India"
