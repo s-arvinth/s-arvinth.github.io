@@ -1,7 +1,0 @@
-# Look of the Teaching page (teaching.html). Try other values in ~/Documents/Website/teaching_editor.html.
-# cards: grid | list        (grid = preview pictures in columns; list = one row per lecture, small picture)
-# thumbs: show | hide       (preview picture of a slide from each deck)
-# refs: closed | open       (reading list under each lecture starts closed or open)
-cards: grid
-thumbs: show
-refs: closed
