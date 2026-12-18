@@ -1,0 +1,121 @@
+---
+layout: page
+title: Teaching
+---
+{%- comment -%} Teaching. Words: _data/teaching.yml. Lectures and reading: _data/dl_course.json (built by
+~/Documents/Website/tools/build_teaching_data.py). Look: _data/tc_style.yml. Styles: TC-CSS block in _layouts/default.html.
+data-tc-key attributes are hooks for ~/Documents/Website/teaching_editor.html. {%- endcomment -%}
+{%- assign T = site.data.teaching -%}{%- assign F = T.featured -%}{%- assign D = site.data.dl_course -%}{%- assign st = site.data.tc_style -%}
+<div class="container tc" data-cards="{{ st.cards | default: 'grid' }}" data-thumbs="{{ st.thumbs | default: 'show' }}" data-refs="{{ st.refs | default: 'closed' }}">
+
+  <section class="tc-hero" id="deep-learning">
+    <div class="tc-hero-text">
+      <div class="tc-meta"><span class="tc-code" data-tc-key="f.code">{{ F.code }}</span><span data-tc-key="f.role">{{ F.role }}</span><span class="tc-dot" data-tc-key="f.when">{{ F.when }}</span></div>
+      <h2 class="tc-hero-title" data-tc-key="f.title">{{ F.title }}</h2>
+      <p class="tc-org"><span data-tc-key="f.org">{{ F.org }}</span><br><span data-tc-key="f.instructor">{{ F.instructor }}</span></p>
+      <p class="tc-lead" data-tc-key="f.lead">{{ F.lead }}</p>
+      <p class="tc-body" data-tc-key="f.body">{{ F.body }}</p>
+      <dl class="tc-stats">
+        <div><dt>{{ D.decks }}</dt><dd>lecture decks</dd></div>
+        <div><dt>{{ D.slides_fmt }}</dt><dd>slides</dd></div>
+        <div><dt>{{ D.modules.size }}</dt><dd>topics</dd></div>
+        <div><dt>{{ D.works }}</dt><dd>works cited</dd></div>
+      </dl>
+    </div>
+    <div class="tc-hero-pics" aria-hidden="true">
+      {%- assign picks = "dl-class07,dl-class28,dl-class14,dl-class23" | split: "," -%}
+      {%- for p in picks -%}<img src="/img/teaching/{{ p }}-sm.jpg" alt="" loading="eager">{%- endfor -%}
+    </div>
+  </section>
+
+  <nav class="tc-topics" aria-label="Topics">
+    {%- for m in D.modules -%}<a href="#{{ m.id }}"><span>{{ forloop.index }}</span>{{ m.name }}</a>{%- endfor -%}
+  </nav>
+
+  <h2 class="tc-sec-title" data-tc-key="f.lectures_heading">{{ F.lectures_heading }}</h2>
+  {%- for m in D.modules -%}
+  <section class="tc-mod" id="{{ m.id }}">
+    <h3 class="tc-mod-title"><span class="tc-mod-n">{{ forloop.index | prepend: '0' | slice: -2, 2 }}</span>{{ m.name }}<span class="tc-mod-count">{{ m.lectures.size }} lecture{% if m.lectures.size > 1 %}s{% endif %}</span></h3>
+    <div class="tc-grid">
+      {%- for l in m.lectures -%}
+      {%- assign pdf = '/teaching/deep-learning/' | append: l.id | append: '.pdf' -%}
+      <article class="tc-card" id="{{ l.id }}">
+        <a class="tc-thumb" href="{{ pdf }}" target="_blank" rel="noopener" data-view="{{ pdf }}" data-title="Class {{ l.n }}: {{ l.title }}">
+          <img src="/img/teaching/{{ l.id }}-sm.jpg" srcset="/img/teaching/{{ l.id }}-sm.jpg 640w, /img/teaching/{{ l.id }}.jpg 1200w" sizes="(max-width: 767px) 100vw, 420px" alt="A slide from Class {{ l.n }}: {{ l.title }}" loading="lazy">
+          <span class="tc-open">View slides</span>
+        </a>
+        <div class="tc-card-body">
+          <div class="tc-card-meta">Class {{ l.n }}{% if l.date %} · {{ l.date }}{% endif %} · {{ l.pages }} slides</div>
+          <h4 class="tc-card-title">{{ l.title }}</h4>
+          <p class="tc-card-sub">{{ l.sub }}</p>
+          <div class="tc-actions">
+            <a class="tc-btn" href="{{ pdf }}" target="_blank" rel="noopener" data-view="{{ pdf }}" data-title="Class {{ l.n }}: {{ l.title }}">View</a>
+            <a class="tc-btn tc-btn-ghost" href="{{ pdf }}" download>PDF · {{ l.mb }} MB</a>
+          </div>
+          {%- if l.refs.size > 0 -%}
+          <details class="tc-refs"{% if st.refs == 'open' %} open{% endif %}>
+            <summary>Reading ({{ l.refs.size }})</summary>
+            <ol>
+              {%- for r in l.refs -%}
+              <li><span class="tc-ref-a">{{ r.authors }}{% if r.year %} ({{ r.year }}){% endif %}.</span> {% if r.url %}<a href="{{ r.url }}" target="_blank" rel="noopener">{{ r.title }}</a>{% else %}{{ r.title }}{% endif %}{% if r.venue %}. <span class="tc-ref-v">{{ r.venue }}</span>{% endif %}{% if r.sections and r.type == 'Textbook' %}<span class="tc-ref-s">{{ r.sections }}</span>{% endif %}{% if r.access == 'Open access' or r.access == 'Free online' %}<span class="tc-free">{{ r.access }}</span>{% endif %}</li>
+              {%- endfor -%}
+            </ol>
+          </details>
+          {%- endif -%}
+        </div>
+      </article>
+      {%- endfor -%}
+    </div>
+  </section>
+  {%- endfor -%}
+
+  <section class="tc-books">
+    <h2 class="tc-sec-title" data-tc-key="f.books_heading">{{ F.books_heading }}</h2>
+    <p class="tc-note" data-tc-key="f.books_note">{{ F.books_note }}</p>
+    <ul class="tc-book-list">
+      {%- for b in D.books -%}
+      <li><a href="{{ b.url }}" target="_blank" rel="noopener"><span class="tc-book-t">{{ b.title }}</span><span class="tc-book-a">{{ b.authors }} · {{ b.venue }}, {{ b.year }}</span><span class="tc-book-c">Used in {{ b.classes }} lecture{% if b.classes != '1' %}s{% endif %}</span></a></li>
+      {%- endfor -%}
+    </ul>
+  </section>
+
+  <section class="tc-others">
+    <h2 class="tc-sec-title" data-tc-key="others_heading">{{ T.others_heading }}</h2>
+    {%- for o in T.others -%}
+    <article class="tc-other">
+      <div class="tc-other-when" data-tc-key="{{ o.id }}.when">{{ o.when }}</div>
+      <div>
+        <h3 class="tc-other-title"><span data-tc-key="{{ o.id }}.title">{{ o.title }}</span> <span class="tc-other-role" data-tc-key="{{ o.id }}.role">{{ o.role }}</span></h3>
+        <div class="tc-other-org" data-tc-key="{{ o.id }}.org">{{ o.org }}</div>
+        <p class="tc-other-text" data-tc-key="{{ o.id }}.text">{{ o.text }}</p>
+      </div>
+    </article>
+    {%- endfor -%}
+  </section>
+
+  <div class="tc-viewer" hidden role="dialog" aria-modal="true" aria-label="Slides">
+    <div class="tc-viewer-bar"><span class="tc-viewer-title"></span><a class="tc-viewer-new" target="_blank" rel="noopener">Open in new tab</a><a class="tc-viewer-dl" download>Download</a><button type="button" class="tc-viewer-x" aria-label="Close">&times;</button></div>
+    <iframe title="Slides"></iframe>
+  </div>
+</div>
+<script>
+/* Teaching page: open a deck in an in-page viewer on wide screens; on phones the link opens the PDF itself. */
+(function () {
+  var v = document.querySelector('.tc-viewer'); if (!v) return;
+  var fr = v.querySelector('iframe'), last = null;
+  function close() { v.hidden = true; fr.removeAttribute('src'); document.documentElement.style.overflow = ''; if (last) last.focus(); }
+  document.querySelectorAll('[data-view]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      if (window.innerWidth < 768 || e.metaKey || e.ctrlKey || e.shiftKey) return;
+      e.preventDefault(); last = a;
+      fr.src = a.dataset.view + '#view=Fit&pagemode=none';
+      v.querySelector('.tc-viewer-title').textContent = a.dataset.title;
+      v.querySelector('.tc-viewer-new').href = a.dataset.view; v.querySelector('.tc-viewer-dl').href = a.dataset.view;
+      v.hidden = false; document.documentElement.style.overflow = 'hidden'; v.querySelector('.tc-viewer-x').focus();
+    });
+  });
+  v.querySelector('.tc-viewer-x').addEventListener('click', close);
+  v.addEventListener('click', function (e) { if (e.target === v) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !v.hidden) close(); });
+})();
+</script>

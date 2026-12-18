@@ -1,0 +1,2036 @@
+{
+ "decks": 21,
+ "slides": 1050,
+ "works": 131,
+ "modules": [
+  {
+   "id": "foundations",
+   "name": "Neurons and perceptrons",
+   "lectures": [
+    {
+     "n": 2,
+     "id": "dl-class02",
+     "title": "Introduction to Neural Networks",
+     "sub": "Biology, the McCulloch–Pitts neuron and linear separability",
+     "date": "28 July",
+     "pages": 29,
+     "mb": 0.4,
+     "refs": [
+      {
+       "type": "Textbook",
+       "authors": "R. Rojas",
+       "year": "1996",
+       "title": "Neural Networks: A Systematic Introduction",
+       "venue": "Springer",
+       "sections": "Ch. 1-2: biological motivation, threshold logic, geometric interpretation",
+       "url": "https://www.inf.fu-berlin.de/inst/ag-ki/rojas_home/documents/1996/NeuralNetworks/neuron.pdf",
+       "access": "Free online"
+      },
+      {
+       "type": "Online resource",
+       "authors": "N. J. A. Sloane (ed.)",
+       "title": "A000609: Number of threshold functions of n or fewer variables",
+       "venue": "The On-Line Encyclopedia of Integer Sequences",
+       "url": "https://oeis.org/A000609",
+       "access": "Free online"
+      },
+      {
+       "type": "Paper",
+       "authors": "W. S. McCulloch, W. Pitts",
+       "year": "1943",
+       "title": "A logical calculus of the ideas immanent in nervous activity",
+       "venue": "Bulletin of Mathematical Biophysics 5, 115-133",
+       "url": "https://doi.org/10.1007/BF02478259",
+       "access": "Paywalled"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "id": "dl-class03",
+     "title": "Perceptrons and the Perceptron Learning Algorithm",
+     "sub": "Weighted threshold units, and how they learn",
+     "date": "29 July",
+     "pages": 28,
+     "mb": 0.5,
+     "refs": [
+      {
+       "type": "Textbook",
+       "authors": "R. Rojas",
+       "year": "1996",
+       "title": "Neural Networks: A Systematic Introduction",
+       "venue": "Springer",
+       "sections": "Ch. 3-4: weighted networks, input/weight-space duality, learning algorithm and convergence",
+       "url": "https://www.inf.fu-berlin.de/inst/ag-ki/rojas_home/documents/1996/NeuralNetworks/neuron.pdf",
+       "access": "Free online"
+      },
+      {
+       "type": "Paper",
+       "authors": "F. Rosenblatt",
+       "year": "1958",
+       "title": "The perceptron: a probabilistic model for information storage and organization in the brain",
+       "venue": "Psychological Review 65(6), 386-408",
+       "url": "https://doi.org/10.1037/h0042519",
+       "access": "Paywalled"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shallow",
+   "name": "Shallow networks",
+   "lectures": [
+    {
+     "n": 5,
+     "id": "dl-class05",
+     "title": "Shallow Networks: Regression",
+     "sub": "Basis functions, piecewise-linear fits and region counting",
+     "date": "3 August",
+     "pages": 54,
+     "mb": 1.0,
+     "refs": [
+      {
+       "type": "Textbook",
+       "authors": "S. J. D. Prince",
+       "year": "2023",
+       "title": "Understanding Deep Learning",
+       "venue": "MIT Press",
+       "sections": "Ch. 3: shallow networks, piecewise-linear picture, region counting",
+       "url": "https://udlbook.github.io/udlbook/",
+       "access": "Free online"
+      },
+      {
+       "type": "Textbook",
+       "authors": "C. M. Bishop, H. Bishop",
+       "year": "2024",
+       "title": "Deep Learning: Foundations and Concepts",
+       "venue": "Springer",
+       "sections": "4.1 (basis functions, least squares, geometry of normal equations); 4.2 (decision theory for regression); 6.1 (feed-forward networks, weight-space symmetries)",
+       "url": "https://www.bishopbook.com",
+       "access": "Free online"
+      },
+      {
+       "type": "Book",
+       "authors": "T. Zaslavsky",
+       "year": "1975",
+       "title": "Facing up to arrangements: face-count formulas for partitions of space by hyperplanes",
+       "venue": "Memoirs of the American Mathematical Society 154",
+       "url": "https://doi.org/10.1090/memo/0154",
+       "access": "Paywalled"
+      },
+      {
+       "type": "Paper",
+       "authors": "G. Cybenko",
+       "year": "1989",
+       "title": "Approximation by superpositions of a sigmoidal function",
+       "venue": "Mathematics of Control, Signals and Systems 2, 303-314",
+       "url": "https://doi.org/10.1007/BF02551274",
+       "access": "Paywalled"
+      },
+      {
+       "type": "Paper",
+       "authors": "K. Hornik",
+       "year": "1991",
+       "title": "Approximation capabilities of multilayer feedforward networks",
+       "venue": "Neural Networks 4(2), 251-257",
+       "url": "https://doi.org/10.1016/0893-6080(91)90009-T",
+       "access": "Paywalled"
+      },
+      {
+       "type": "Paper",
+       "authors": "M. Leshno, V. Y. Lin, A. Pinkus, S. Schocken",
+       "year": "1993",
+       "title": "Multilayer feedforward networks with a nonpolynomial activation function can approximate any function",
+       "venue": "Neural Networks 6(6), 861-867",
+       "url": "https://doi.org/10.1016/S0893-6080(05)80131-5",
+       "access": "Paywalled"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "id": "dl-class06",
+     "title": "Shallow Networks: Classification",
+     "sub": "Discriminants, decision theory and cross-entropy",
+     "date": "4 August",
+     "pages": 56,
+     "mb": 0.7,
+     "refs": [
+      {
+       "type": "Textbook",
+       "authors": "S. J. D. Prince",
+       "year": "2023",
+       "title": "Understanding Deep Learning",
+       "venue": "MIT Press",
+       "sections": "Ch. 5: error function from a distribution over outputs; catalogue of output distributions",
+       "url": "https://udlbook.github.io/udlbook/",
+       "access": "Free online"
+      },
+      {
+       "type": "Textbook",
+       "authors": "C. M. Bishop, H. Bishop",
+       "year": "2024",
+       "title": "Deep Learning: Foundations and Concepts",
+       "venue": "Springer",
+       "sections": "5.1 (discriminant functions, geometry); 5.2 (decision theory); 5.3 (probabilistic generative models, logistic posterior); 5.4 (logistic regression, cross-entropy, gradients); 6.1 (feed-forward networks)",
+       "url": "https://www.bishopbook.com",
+       "access": "Free online"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "deep",
+   "name": "Deep networks and what they can represent",
+   "lectures": [
+    {
+     "n": 7,
+     "id": "dl-class07",
+     "title": "From Shallow to Deep Networks",
+     "sub": "Composition, folding and universal approximation",
+     "date": "5 August",
+     "pages": 63,
+     "mb": 0.7,
+     "refs": [
+      {
+       "type": "Textbook",
+       "authors": "S. J. D. Prince",
+       "year": "2023",
+       "title": "Understanding Deep Learning",
+       "venue": "MIT Press",
+       "sections": "Ch. 4: composition, folding, region counting",
+       "url": "https://udlbook.github.io/udlbook/",
+       "access": "Free online"
+      },
+      {
+       "type": "Textbook",
+       "authors": "C. M. Bishop, H. Bishop",
+       "year": "2024",
+       "title": "Deep Learning: Foundations and Concepts",
+       "venue": "Springer",
+       "sections": "Ch. 6: recursive construction, layer counting, hierarchical and distributed representations, representation learning",
+       "url": "https://www.bishopbook.com",
+       "access": "Free online"
+      },
+      {
+       "type": "Paper",
+       "authors": "G. Cybenko",
+       "year": "1989",
+       "title": "Approximation by superpositions of a sigmoidal function",
+       "venue": "Mathematics of Control, Signals and Systems 2, 303-314",
+       "url": "https://doi.org/10.1007/BF02551274",
+       "access": "Paywalled"
+      },
+      {
+       "type": "Paper",
+       "authors": "K. Hornik",
+       "year": "1991",
+       "title": "Approximation capabilities of multilayer feedforward networks",
+       "venue": "Neural Networks 4(2), 251-257",
+       "url": "https://doi.org/10.1016/0893-6080(91)90009-T",
+       "access": "Paywalled"
+      },
+      {
+       "type": "Paper",
+       "authors": "M. Leshno, V. Y. Lin, A. Pinkus, S. Schocken",
+       "year": "1993",
+       "title": "Multilayer feedforward networks with a nonpolynomial activation function can approximate any function",
+       "venue": "Neural Networks 6(6), 861-867",
+       "url": "https://doi.org/10.1016/S0893-6080(05)80131-5",
+       "access": "Paywalled"
+      },
+      {
+       "type": "Paper",
+       "authors": "G. Montufar, R. Pascanu, K. Cho, Y. Bengio",
+       "year": "2014",
+       "title": "On the number of linear regions of deep neural networks",
+       "venue": "NeurIPS 2014; arXiv:1402.1869",
+       "url": "https://arxiv.org/abs/1402.1869",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "M. Telgarsky",
+       "year": "2016",
+       "title": "Benefits of depth in neural networks",
+       "venue": "COLT 2016 (PMLR 49); arXiv:1602.04485",
+       "url": "https://arxiv.org/abs/1602.04485",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "R. Arora, A. Basu, P. Mianjy, A. Mukherjee",
+       "year": "2018",
+       "title": "Understanding deep neural networks with rectified linear units",
+       "venue": "ICLR 2018; arXiv:1611.01491",
+       "url": "https://arxiv.org/abs/1611.01491",
+       "access": "Open access"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "id": "dl-class09",
+     "title": "Universal Function Approximation",
+     "sub": "The curse of dimensionality, approximation theorems and rates",
+     "date": "10 August",
+     "pages": 30,
+     "mb": 0.2,
+     "refs": [
+      {
+       "type": "Textbook",
+       "authors": "S. J. D. Prince",
+       "year": "2023",
+       "title": "Understanding Deep Learning",
+       "venue": "MIT Press",
+       "sections": "Ch. 4: universal approximation theorem and its width version",
+       "url": "https://udlbook.github.io/udlbook/",
+       "access": "Free online"
+      },
+      {
+       "type": "Textbook",
+       "authors": "C. M. Bishop, H. Bishop",
+       "year": "2024",
+       "title": "Deep Learning: Foundations and Concepts",
+       "venue": "Springer",
+       "sections": "6.1 (limitations of fixed basis functions, curse of dimensionality); 6.2 (multilayer networks); 6.3 (deep networks)",
+       "url": "https://www.bishopbook.com",
+       "access": "Free online"
+      },
+      {
+       "type": "Paper",
+       "authors": "G. Cybenko",
+       "year": "1989",
+       "title": "Approximation by superpositions of a sigmoidal function",
+       "venue": "Mathematics of Control, Signals and Systems 2, 303-314",
+       "url": "https://doi.org/10.1007/BF02551274",
+       "access": "Paywalled"
+      },
+      {
+       "type": "Paper",
+       "authors": "R. A. DeVore, R. Howard, C. Micchelli",
+       "year": "1989",
+       "title": "Optimal nonlinear approximation",
+       "venue": "Manuscripta Mathematica 63, 469-478",
+       "url": "https://doi.org/10.1007/BF01171759",
+       "access": "Paywalled"
+      },
+      {
+       "type": "Paper",
+       "authors": "K. Hornik",
+       "year": "1991",
+       "title": "Approximation capabilities of multilayer feedforward networks",
+       "venue": "Neural Networks 4(2), 251-257",
+       "url": "https://doi.org/10.1016/0893-6080(91)90009-T",
+       "access": "Paywalled"
+      },
+      {
+       "type": "Paper",
+       "authors": "M. Leshno, V. Y. Lin, A. Pinkus, S. Schocken",
+       "year": "1993",
+       "title": "Multilayer feedforward networks with a nonpolynomial activation function can approximate any function",
+       "venue": "Neural Networks 6(6), 861-867",
+       "url": "https://doi.org/10.1016/S0893-6080(05)80131-5",
+       "access": "Paywalled"
+      },
+      {
+       "type": "Paper",
+       "authors": "A. R. Barron",
+       "year": "1993",
+       "title": "Universal approximation bounds for superpositions of a sigmoidal function",
+       "venue": "IEEE Trans. Information Theory 39(3), 930-945",
+       "url": "https://doi.org/10.1109/18.256500",
+       "access": "Paywalled"
+      },
+      {
+       "type": "Paper",
+       "authors": "Z. Lu, H. Pu, F. Wang, Z. Hu, L. Wang",
+       "year": "2017",
+       "title": "The expressive power of neural networks: a view from the width",
+       "venue": "NeurIPS 2017; arXiv:1709.02540",
+       "url": "https://arxiv.org/abs/1709.02540",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "B. Hanin, M. Sellke",
+       "year": "2017",
+       "title": "Approximating continuous functions by ReLU nets of minimal width",
+       "venue": "arXiv:1710.11278",
+       "url": "https://arxiv.org/abs/1710.11278",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "J. Johnson",
+       "year": "2019",
+       "title": "Deep, skinny neural networks are not universal approximators",
+       "venue": "ICLR 2019; arXiv:1810.00393",
+       "url": "https://arxiv.org/abs/1810.00393",
+       "access": "Open access"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "id": "dl-class10",
+     "title": "Depth and Width Efficiency",
+     "sub": "Depth-separation theorems and what each one gives",
+     "date": "11 August",
+     "pages": 39,
+     "mb": 0.2,
+     "refs": [
+      {
+       "type": "Textbook",
+       "authors": "S. J. D. Prince",
+       "year": "2023",
+       "title": "Understanding Deep Learning",
+       "venue": "MIT Press",
+       "sections": "Ch. 4 and its notes on depth efficiency, width efficiency, number of linear regions",
+       "url": "https://udlbook.github.io/udlbook/",
+       "access": "Free online"
+      },
+      {
+       "type": "Textbook",
+       "authors": "C. M. Bishop, H. Bishop",
+       "year": "2024",
+       "title": "Deep Learning: Foundations and Concepts",
+       "venue": "Springer",
+       "sections": "Ch. 6: hierarchical representations and compositional inductive bias",
+       "url": "https://www.bishopbook.com",
+       "access": "Free online"
+      },
+      {
+       "type": "Paper",
+       "authors": "M. Telgarsky",
+       "year": "2016",
+       "title": "Benefits of depth in neural networks",
+       "venue": "COLT 2016 (PMLR 49); arXiv:1602.04485",
+       "url": "https://arxiv.org/abs/1602.04485",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "R. Eldan, O. Shamir",
+       "year": "2016",
+       "title": "The power of depth for feedforward neural networks",
+       "venue": "COLT 2016 (PMLR 49); arXiv:1512.03965",
+       "url": "https://arxiv.org/abs/1512.03965",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "N. Cohen, O. Sharir, A. Shashua",
+       "year": "2016",
+       "title": "On the expressive power of deep learning: a tensor analysis",
+       "venue": "COLT 2016 (PMLR 49); arXiv:1509.05009",
+       "url": "https://arxiv.org/abs/1509.05009",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "S. Liang, R. Srikant",
+       "year": "2017",
+       "title": "Why deep neural networks for function approximation?",
+       "venue": "ICLR 2017; arXiv:1610.04161",
+       "url": "https://arxiv.org/abs/1610.04161",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "I. Safran, O. Shamir",
+       "year": "2017",
+       "title": "Depth-width tradeoffs in approximating natural functions with neural networks",
+       "venue": "ICML 2017 (PMLR 70); arXiv:1610.09887",
+       "url": "https://arxiv.org/abs/1610.09887",
+       "access": "Open access"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "training",
+   "name": "Training deep networks",
+   "lectures": [
+    {
+     "n": 11,
+     "id": "dl-class11",
+     "title": "Activations, Error Functions and Backpropagation",
+     "sub": "And automatic differentiation",
+     "date": "12 August",
+     "pages": 55,
+     "mb": 0.4,
+     "refs": [
+      {
+       "type": "Textbook",
+       "authors": "S. J. D. Prince",
+       "year": "2023",
+       "title": "Understanding Deep Learning",
+       "venue": "MIT Press",
+       "sections": "Ch. 5 (loss functions incl. heteroscedastic and mixture models); Ch. 7 (gradients, backpropagation, initialisation, exploding gradients)",
+       "url": "https://udlbook.github.io/udlbook/",
+       "access": "Free online"
+      },
+      {
+       "type": "Textbook",
+       "authors": "C. M. Bishop, H. Bishop",
+       "year": "2024",
+       "title": "Deep Learning: Foundations and Concepts",
+       "venue": "Springer",
+       "sections": "6.2-6.3 (activation functions); 6.4 (error functions, canonical link); 6.5 (mixture density networks); Ch. 8 (8.1 backpropagation; 8.2 automatic differentiation)",
+       "url": "https://www.bishopbook.com",
+       "access": "Free online"
+      },
+      {
+       "type": "Paper",
+       "authors": "W. Baur, V. Strassen",
+       "year": "1983",
+       "title": "The complexity of partial derivatives",
+       "venue": "Theoretical Computer Science 22(3), 317-330",
+       "url": "https://doi.org/10.1016/0304-3975(83)90110-X",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "D. E. Rumelhart, G. E. Hinton, R. J. Williams",
+       "year": "1986",
+       "title": "Learning representations by back-propagating errors",
+       "venue": "Nature 323, 533-536",
+       "url": "https://doi.org/10.1038/323533a0",
+       "access": "Paywalled"
+      },
+      {
+       "type": "Paper",
+       "authors": "A. G. Baydin, B. A. Pearlmutter, A. A. Radul, J. M. Siskind",
+       "year": "2018",
+       "title": "Automatic differentiation in machine learning: a survey",
+       "venue": "JMLR 18(153), 1-43",
+       "url": "https://jmlr.org/papers/v18/17-468.html",
+       "access": "Open access"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "id": "dl-class13",
+     "title": "Gradient Descent and Optimization",
+     "sub": "The error surface, step sizes and stochastic gradients",
+     "date": "17 August",
+     "pages": 69,
+     "mb": 1.8,
+     "refs": [
+      {
+       "type": "Textbook",
+       "authors": "S. J. D. Prince",
+       "year": "2023",
+       "title": "Understanding Deep Learning",
+       "venue": "MIT Press",
+       "sections": "Ch. 6, 6.1-6.2; 7.1",
+       "url": "https://udlbook.github.io/udlbook/",
+       "access": "Free online"
+      },
+      {
+       "type": "Textbook",
+       "authors": "C. M. Bishop, H. Bishop",
+       "year": "2024",
+       "title": "Deep Learning: Foundations and Concepts",
+       "venue": "Springer",
+       "sections": "Ch. 7, 7.1-7.2",
+       "url": "https://www.bishopbook.com",
+       "access": "Free online"
+      },
+      {
+       "type": "Book",
+       "authors": "Y. Nesterov",
+       "year": "2004",
+       "title": "Introductory Lectures on Convex Optimization: A Basic Course",
+       "venue": "Kluwer / Springer",
+       "url": "https://doi.org/10.1007/978-1-4419-8853-9",
+       "access": "Library/purchase"
+      },
+      {
+       "type": "Paper",
+       "authors": "H. Robbins, S. Monro",
+       "year": "1951",
+       "title": "A stochastic approximation method",
+       "venue": "Annals of Mathematical Statistics 22(3)",
+       "url": "https://doi.org/10.1214/aoms/1177729586",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "L. Bottou",
+       "year": "2010",
+       "title": "Large-scale machine learning with stochastic gradient descent",
+       "venue": "COMPSTAT 2010",
+       "url": "https://doi.org/10.1007/978-3-7908-2604-3_16",
+       "access": "Paywalled"
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "id": "dl-class14",
+     "title": "Convergence",
+     "sub": "Momentum, adaptive methods and learning-rate schedules",
+     "date": "18 August",
+     "pages": 72,
+     "mb": 0.6,
+     "refs": [
+      {
+       "type": "Textbook",
+       "authors": "S. J. D. Prince",
+       "year": "2023",
+       "title": "Understanding Deep Learning",
+       "venue": "MIT Press",
+       "sections": "6.3-6.5",
+       "url": "https://udlbook.github.io/udlbook/",
+       "access": "Free online"
+      },
+      {
+       "type": "Textbook",
+       "authors": "C. M. Bishop, H. Bishop",
+       "year": "2024",
+       "title": "Deep Learning: Foundations and Concepts",
+       "venue": "Springer",
+       "sections": "7.3",
+       "url": "https://www.bishopbook.com",
+       "access": "Free online"
+      },
+      {
+       "type": "Paper",
+       "authors": "H. Robbins, S. Monro",
+       "year": "1951",
+       "title": "A stochastic approximation method",
+       "venue": "Annals of Mathematical Statistics 22(3)",
+       "url": "https://doi.org/10.1214/aoms/1177729586",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "B. T. Polyak",
+       "year": "1964",
+       "title": "Some methods of speeding up the convergence of iteration methods",
+       "venue": "USSR Computational Mathematics and Mathematical Physics 4(5)",
+       "url": "https://doi.org/10.1016/0041-5553(64)90137-5",
+       "access": "Paywalled"
+      },
+      {
+       "type": "Paper",
+       "authors": "Y. Nesterov",
+       "year": "1983",
+       "title": "A method for solving the convex programming problem with convergence rate O(1/k^2)",
+       "venue": "Doklady AN SSSR 269",
+       "url": "https://scholar.google.com/scholar?q=A+method+for+solving+the+convex+programming+problem+with+convergence+rate+O%281%2Fk%5E2%29+Nesterov+1983",
+       "access": "Library/purchase"
+      },
+      {
+       "type": "Paper",
+       "authors": "J. Duchi, E. Hazan, Y. Singer",
+       "year": "2011",
+       "title": "Adaptive subgradient methods for online learning and stochastic optimization",
+       "venue": "JMLR 12(61)",
+       "url": "https://jmlr.org/papers/v12/duchi11a.html",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "D. P. Kingma, J. Ba",
+       "year": "2015",
+       "title": "Adam: a method for stochastic optimization",
+       "venue": "ICLR 2015",
+       "url": "https://arxiv.org/abs/1412.6980",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "I. Loshchilov, F. Hutter",
+       "year": "2017",
+       "title": "SGDR: Stochastic gradient descent with warm restarts",
+       "venue": "ICLR 2017",
+       "url": "https://arxiv.org/abs/1608.03983",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "S. J. Reddi, S. Kale, S. Kumar",
+       "year": "2018",
+       "title": "On the convergence of Adam and beyond",
+       "venue": "ICLR 2018",
+       "url": "https://arxiv.org/abs/1904.09237",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "I. Loshchilov, F. Hutter",
+       "year": "2019",
+       "title": "Decoupled weight decay regularization",
+       "venue": "ICLR 2019",
+       "url": "https://arxiv.org/abs/1711.05101",
+       "access": "Open access"
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "id": "dl-class15",
+     "title": "Normalization",
+     "sub": "Initialisation, batch, layer and group normalization",
+     "date": "19 August",
+     "pages": 55,
+     "mb": 0.4,
+     "refs": [
+      {
+       "type": "Textbook",
+       "authors": "S. J. D. Prince",
+       "year": "2023",
+       "title": "Understanding Deep Learning",
+       "venue": "MIT Press",
+       "sections": "7.5",
+       "url": "https://udlbook.github.io/udlbook/",
+       "access": "Free online"
+      },
+      {
+       "type": "Textbook",
+       "authors": "C. M. Bishop, H. Bishop",
+       "year": "2024",
+       "title": "Deep Learning: Foundations and Concepts",
+       "venue": "Springer",
+       "sections": "7.2.5, 7.4",
+       "url": "https://www.bishopbook.com",
+       "access": "Free online"
+      },
+      {
+       "type": "Paper",
+       "authors": "X. Glorot, Y. Bengio",
+       "year": "2010",
+       "title": "Understanding the difficulty of training deep feedforward neural networks",
+       "venue": "AISTATS 2010 (PMLR 9)",
+       "url": "https://proceedings.mlr.press/v9/glorot10a.html",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "K. He, X. Zhang, S. Ren, J. Sun",
+       "year": "2015",
+       "title": "Delving deep into rectifiers: surpassing human-level performance on ImageNet classification",
+       "venue": "ICCV 2015",
+       "url": "https://arxiv.org/abs/1502.01852",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "S. Ioffe, C. Szegedy",
+       "year": "2015",
+       "title": "Batch normalization: accelerating deep network training by reducing internal covariate shift",
+       "venue": "ICML 2015",
+       "url": "https://arxiv.org/abs/1502.03167",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "J. L. Ba, J. R. Kiros, G. E. Hinton",
+       "year": "2016",
+       "title": "Layer normalization",
+       "venue": "arXiv:1607.06450",
+       "url": "https://arxiv.org/abs/1607.06450",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "Y. Wu, K. He",
+       "year": "2018",
+       "title": "Group normalization",
+       "venue": "ECCV 2018",
+       "url": "https://arxiv.org/abs/1803.08494",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "S. Santurkar, D. Tsipras, A. Ilyas, A. Madry",
+       "year": "2018",
+       "title": "How does batch normalization help optimization?",
+       "venue": "NeurIPS 2018",
+       "url": "https://arxiv.org/abs/1805.11604",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "R. Xiong, Y. Yang, D. He, K. Zheng, S. Zheng, C. Xing, H. Zhang, Y. Lan, L. Wang, T.-Y. Liu",
+       "year": "2020",
+       "title": "On layer normalization in the transformer architecture",
+       "venue": "ICML 2020",
+       "url": "https://arxiv.org/abs/2002.04745",
+       "access": "Open access"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "generalisation",
+   "name": "Generalisation and regularisation",
+   "lectures": [
+    {
+     "n": 17,
+     "id": "dl-class17",
+     "title": "Bias, Variance and Double Descent",
+     "sub": "Capacity, interpolation and the modern regime",
+     "date": "24 August",
+     "pages": 46,
+     "mb": 0.5,
+     "refs": [
+      {
+       "type": "Textbook",
+       "authors": "S. J. D. Prince",
+       "year": "2023",
+       "title": "Understanding Deep Learning",
+       "venue": "MIT Press",
+       "sections": "Ch. 8",
+       "url": "https://udlbook.github.io/udlbook/",
+       "access": "Free online"
+      },
+      {
+       "type": "Textbook",
+       "authors": "C. M. Bishop, H. Bishop",
+       "year": "2024",
+       "title": "Deep Learning: Foundations and Concepts",
+       "venue": "Springer",
+       "sections": "4.3; 9.3, 9.3.2",
+       "url": "https://www.bishopbook.com",
+       "access": "Free online"
+      },
+      {
+       "type": "Paper",
+       "authors": "C. Zhang, S. Bengio, M. Hardt, B. Recht, O. Vinyals",
+       "year": "2017",
+       "title": "Understanding deep learning requires rethinking generalization",
+       "venue": "ICLR 2017",
+       "url": "https://arxiv.org/abs/1611.03530",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "M. Belkin, D. Hsu, S. Ma, S. Mandal",
+       "year": "2019",
+       "title": "Reconciling modern machine-learning practice and the classical bias-variance trade-off",
+       "venue": "PNAS 116(32)",
+       "url": "https://arxiv.org/abs/1812.11118",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "P. Nakkiran, G. Kaplun, Y. Bansal, T. Yang, B. Barak, I. Sutskever",
+       "year": "2020",
+       "title": "Deep double descent: where bigger models and more data hurt",
+       "venue": "ICLR 2020",
+       "url": "https://arxiv.org/abs/1912.02292",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "P. L. Bartlett, P. M. Long, G. Lugosi, A. Tsigler",
+       "year": "2020",
+       "title": "Benign overfitting in linear regression",
+       "venue": "PNAS 117(48)",
+       "url": "https://arxiv.org/abs/1906.11300",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "T. Hastie, A. Montanari, S. Rosset, R. J. Tibshirani",
+       "year": "2022",
+       "title": "Surprises in high-dimensional ridgeless least squares interpolation",
+       "venue": "Annals of Statistics 50(2)",
+       "url": "https://arxiv.org/abs/1903.08560",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "F. Yilmaz, R. Heckel",
+       "year": "2022",
+       "title": "Regularization-wise double descent: why it occurs and how to eliminate it",
+       "venue": "ISIT 2022",
+       "url": "https://arxiv.org/abs/2206.01378",
+       "access": "Open access"
+      }
+     ]
+    },
+    {
+     "n": 18,
+     "id": "dl-class18",
+     "title": "Regularization: Explicit and Implicit",
+     "sub": "Penalties, priors and the implicit bias of gradient descent",
+     "date": "25 August",
+     "pages": 52,
+     "mb": 1.5,
+     "refs": [
+      {
+       "type": "Textbook",
+       "authors": "S. J. D. Prince",
+       "year": "2023",
+       "title": "Understanding Deep Learning",
+       "venue": "MIT Press",
+       "sections": "9.1, 9.2",
+       "url": "https://udlbook.github.io/udlbook/",
+       "access": "Free online"
+      },
+      {
+       "type": "Textbook",
+       "authors": "C. M. Bishop, H. Bishop",
+       "year": "2024",
+       "title": "Deep Learning: Foundations and Concepts",
+       "venue": "Springer",
+       "sections": "9.1, 9.2, 9.4, 9.5",
+       "url": "https://www.bishopbook.com",
+       "access": "Free online"
+      },
+      {
+       "type": "Paper",
+       "authors": "P. Simard, B. Victorri, Y. LeCun, J. Denker",
+       "year": "1992",
+       "title": "Tangent prop - a formalism for specifying selected invariances in an adaptive network",
+       "venue": "NIPS 1991 (published 1992)",
+       "url": "https://scholar.google.com/scholar?q=Tangent+prop+a+formalism+for+specifying+selected+invariances+in+an+adaptive+network+Simard+Victorri+LeCun+Denker",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "S. J. Nowlan, G. E. Hinton",
+       "year": "1992",
+       "title": "Simplifying neural networks by soft weight-sharing",
+       "venue": "Neural Computation 4(4)",
+       "url": "https://doi.org/10.1162/neco.1992.4.4.473",
+       "access": "Paywalled"
+      },
+      {
+       "type": "Paper",
+       "authors": "D. H. Wolpert",
+       "year": "1996",
+       "title": "The lack of a priori distinctions between learning algorithms",
+       "venue": "Neural Computation 8(7)",
+       "url": "https://doi.org/10.1162/neco.1996.8.7.1341",
+       "access": "Paywalled"
+      },
+      {
+       "type": "Paper",
+       "authors": "R. Tibshirani",
+       "year": "1996",
+       "title": "Regression shrinkage and selection via the lasso",
+       "venue": "J. Royal Statistical Society B 58(1)",
+       "url": "https://doi.org/10.1111/j.2517-6161.1996.tb02080.x",
+       "access": "Paywalled"
+      },
+      {
+       "type": "Paper",
+       "authors": "K. He, X. Zhang, S. Ren, J. Sun",
+       "year": "2016",
+       "title": "Deep residual learning for image recognition",
+       "venue": "CVPR 2016",
+       "url": "https://arxiv.org/abs/1512.03385",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "D. Balduzzi, M. Frean, L. Leary, J. P. Lewis, K. W.-D. Ma, B. McWilliams",
+       "year": "2017",
+       "title": "The shattered gradients problem: if resnets are the answer, then what is the question?",
+       "venue": "ICML 2017",
+       "url": "https://arxiv.org/abs/1702.08591",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "D. G. T. Barrett, B. Dherin",
+       "year": "2021",
+       "title": "Implicit gradient regularization",
+       "venue": "ICLR 2021",
+       "url": "https://arxiv.org/abs/2009.11162",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "S. L. Smith, B. Dherin, D. G. T. Barrett, S. De",
+       "year": "2021",
+       "title": "On the origin of implicit regularization in stochastic gradient descent",
+       "venue": "ICLR 2021",
+       "url": "https://arxiv.org/abs/2101.12176",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "M. M. Bronstein, J. Bruna, T. Cohen, P. Velickovic",
+       "year": "2021",
+       "title": "Geometric deep learning: grids, groups, graphs, geodesics, and gauges",
+       "venue": "arXiv:2104.13478",
+       "url": "https://arxiv.org/abs/2104.13478",
+       "access": "Open access"
+      }
+     ]
+    },
+    {
+     "n": 19,
+     "id": "dl-class19",
+     "title": "Regularization: Heuristic Methods",
+     "sub": "Early stopping, dropout, ensembles, noise and augmentation",
+     "date": "28 August",
+     "pages": 46,
+     "mb": 0.6,
+     "refs": [
+      {
+       "type": "Textbook",
+       "authors": "S. J. D. Prince",
+       "year": "2023",
+       "title": "Understanding Deep Learning",
+       "venue": "MIT Press",
+       "sections": "9.3",
+       "url": "https://udlbook.github.io/udlbook/",
+       "access": "Free online"
+      },
+      {
+       "type": "Textbook",
+       "authors": "C. M. Bishop, H. Bishop",
+       "year": "2024",
+       "title": "Deep Learning: Foundations and Concepts",
+       "venue": "Springer",
+       "sections": "9.3.1, 9.6; Exercises 9.6, 9.14, 9.15",
+       "url": "https://www.bishopbook.com",
+       "access": "Free online"
+      },
+      {
+       "type": "Paper",
+       "authors": "C. M. Bishop",
+       "year": "1995",
+       "title": "Regularization and complexity control in feed-forward networks",
+       "venue": "ICANN 1995",
+       "url": "https://scholar.google.com/scholar?q=Regularization+and+complexity+control+in+feed-forward+networks+Bishop+1995",
+       "access": "Library/purchase"
+      },
+      {
+       "type": "Paper",
+       "authors": "C. M. Bishop",
+       "year": "1995",
+       "title": "Training with noise is equivalent to Tikhonov regularization",
+       "venue": "Neural Computation 7(1)",
+       "url": "https://doi.org/10.1162/neco.1995.7.1.108",
+       "access": "Paywalled"
+      },
+      {
+       "type": "Paper",
+       "authors": "L. Breiman",
+       "year": "1996",
+       "title": "Bagging predictors",
+       "venue": "Machine Learning 24(2)",
+       "url": "https://doi.org/10.1007/BF00058655",
+       "access": "Paywalled"
+      },
+      {
+       "type": "Paper",
+       "authors": "Y. Freund, R. E. Schapire",
+       "year": "1996",
+       "title": "Experiments with a new boosting algorithm",
+       "venue": "ICML 1996",
+       "url": "https://scholar.google.com/scholar?q=Experiments+with+a+new+boosting+algorithm+Freund+Schapire+1996",
+       "access": "Library/purchase"
+      },
+      {
+       "type": "Paper",
+       "authors": "N. Srivastava, G. Hinton, A. Krizhevsky, I. Sutskever, R. Salakhutdinov",
+       "year": "2014",
+       "title": "Dropout: a simple way to prevent neural networks from overfitting",
+       "venue": "JMLR 15(56)",
+       "url": "https://jmlr.org/papers/v15/srivastava14a.html",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "I. J. Goodfellow, J. Shlens, C. Szegedy",
+       "year": "2015",
+       "title": "Explaining and harnessing adversarial examples",
+       "venue": "ICLR 2015",
+       "url": "https://arxiv.org/abs/1412.6572",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "Y. Gal, Z. Ghahramani",
+       "year": "2016",
+       "title": "Dropout as a Bayesian approximation: representing model uncertainty in deep learning",
+       "venue": "ICML 2016",
+       "url": "https://arxiv.org/abs/1506.02142",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "C. Szegedy, V. Vanhoucke, S. Ioffe, J. Shlens, Z. Wojna",
+       "year": "2016",
+       "title": "Rethinking the Inception architecture for computer vision",
+       "venue": "CVPR 2016",
+       "url": "https://arxiv.org/abs/1512.00567",
+       "access": "Open access"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cnn",
+   "name": "Convolutional networks",
+   "lectures": [
+    {
+     "n": 23,
+     "id": "dl-class23",
+     "title": "Convolution Filters",
+     "sub": "Convolution, equivariance, padding, stride and dilation",
+     "date": "7 September",
+     "pages": 43,
+     "mb": 0.6,
+     "refs": [
+      {
+       "type": "Textbook",
+       "authors": "S. J. D. Prince",
+       "year": "2023",
+       "title": "Understanding Deep Learning",
+       "venue": "MIT Press",
+       "sections": "§10.1–10.4 (Eqs. 10.1–10.6, Figs. 10.1–10.13)",
+       "url": "https://udlbook.github.io/udlbook/",
+       "access": "Free online"
+      },
+      {
+       "type": "Textbook",
+       "authors": "C. M. Bishop, H. Bishop",
+       "year": "2024",
+       "title": "Deep Learning: Foundations and Concepts",
+       "venue": "Springer",
+       "sections": "§10.1–10.1.1; §10.2.1–10.2.6 (Eq. 10.1, Figs. 10.1–10.7, Exercise 10.1)",
+       "url": "https://www.bishopbook.com",
+       "access": "Free online"
+      },
+      {
+       "type": "Paper",
+       "authors": "K. Fukushima",
+       "year": "1980",
+       "title": "Neocognitron: A self-organizing neural network model for a mechanism of pattern recognition unaffected by shift in position",
+       "venue": "Biological Cybernetics 36(4), 193–202",
+       "url": "https://doi.org/10.1007/bf00344251",
+       "access": "Paywalled"
+      },
+      {
+       "type": "Paper",
+       "authors": "Y. LeCun, B. Boser, J. S. Denker, D. Henderson, R. E. Howard, W. Hubbard, L. D. Jackel",
+       "year": "1989",
+       "title": "Backpropagation Applied to Handwritten Zip Code Recognition",
+       "venue": "Neural Computation 1(4), 541–551",
+       "url": "https://doi.org/10.1162/neco.1989.1.4.541",
+       "access": "Paywalled"
+      },
+      {
+       "type": "Paper",
+       "authors": "Y. LeCun, L. Bottou, Y. Bengio, P. Haffner",
+       "year": "1998",
+       "title": "Gradient-based learning applied to document recognition",
+       "venue": "Proceedings of the IEEE 86(11)",
+       "url": "https://doi.org/10.1109/5.726791",
+       "access": "Paywalled"
+      },
+      {
+       "type": "Paper",
+       "authors": "T. S. Cohen, M. Welling",
+       "year": "2016",
+       "title": "Group Equivariant Convolutional Networks",
+       "venue": "ICML 2016",
+       "url": "https://arxiv.org/abs/1602.07576",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "F. Yu, V. Koltun",
+       "year": "2016",
+       "title": "Multi-Scale Context Aggregation by Dilated Convolutions",
+       "venue": "ICLR 2016",
+       "url": "https://arxiv.org/abs/1511.07122",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "V. Dumoulin, F. Visin",
+       "year": "2016",
+       "title": "A guide to convolution arithmetic for deep learning",
+       "venue": "arXiv:1603.07285",
+       "url": "https://arxiv.org/abs/1603.07285",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "W. Luo, Y. Li, R. Urtasun, R. Zemel",
+       "year": "2016",
+       "title": "Understanding the Effective Receptive Field in Deep Convolutional Neural Networks",
+       "venue": "NIPS 2016",
+       "url": "https://arxiv.org/abs/1701.04128",
+       "access": "Open access"
+      }
+     ]
+    },
+    {
+     "n": 24,
+     "id": "dl-class24",
+     "title": "CNN Applications",
+     "sub": "Classification, object detection and segmentation",
+     "date": "8 September",
+     "pages": 55,
+     "mb": 1.3,
+     "refs": [
+      {
+       "type": "Textbook",
+       "authors": "S. J. D. Prince",
+       "year": "2023",
+       "title": "Understanding Deep Learning",
+       "venue": "MIT Press",
+       "sections": "§10.5 (Figs. 10.15–10.21)",
+       "url": "https://udlbook.github.io/udlbook/",
+       "access": "Free online"
+      },
+      {
+       "type": "Textbook",
+       "authors": "C. M. Bishop, H. Bishop",
+       "year": "2024",
+       "title": "Deep Learning: Foundations and Concepts",
+       "venue": "Springer",
+       "sections": "§10.4 (Figs. 10.19–10.25, Exercise 10.12); §10.5 (Figs. 10.26–10.31, Exercise 10.13)",
+       "url": "https://www.bishopbook.com",
+       "access": "Free online"
+      },
+      {
+       "type": "Paper",
+       "authors": "A. Krizhevsky, I. Sutskever, G. E. Hinton",
+       "year": "2012",
+       "title": "ImageNet Classification with Deep Convolutional Neural Networks",
+       "venue": "NeurIPS 2012 (Advances in Neural Information Processing Systems 25)",
+       "url": "https://papers.nips.cc/paper_files/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "P. Sermanet, D. Eigen, X. Zhang, M. Mathieu, R. Fergus, Y. LeCun",
+       "year": "2014",
+       "title": "OverFeat: Integrated Recognition, Localization and Detection using Convolutional Networks",
+       "venue": "ICLR 2014 (arXiv 2013)",
+       "url": "https://arxiv.org/abs/1312.6229",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "K. Simonyan, A. Zisserman",
+       "year": "2015",
+       "title": "Very Deep Convolutional Networks for Large-Scale Image Recognition",
+       "venue": "ICLR 2015",
+       "url": "https://arxiv.org/abs/1409.1556",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "O. Russakovsky, J. Deng, H. Su, J. Krause, S. Satheesh, S. Ma, Z. Huang, A. Karpathy, A. Khosla, M. Bernstein, A. C. Berg, L. Fei-Fei",
+       "year": "2015",
+       "title": "ImageNet Large Scale Visual Recognition Challenge",
+       "venue": "International Journal of Computer Vision 115",
+       "url": "https://doi.org/10.1007/s11263-015-0816-y",
+       "access": "Paywalled"
+      },
+      {
+       "type": "Paper",
+       "authors": "R. Girshick",
+       "year": "2015",
+       "title": "Fast R-CNN",
+       "venue": "ICCV 2015",
+       "url": "https://arxiv.org/abs/1504.08083",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "S. Ren, K. He, R. Girshick, J. Sun",
+       "year": "2015",
+       "title": "Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks",
+       "venue": "NeurIPS 2015",
+       "url": "https://arxiv.org/abs/1506.01497",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "J. Long, E. Shelhamer, T. Darrell",
+       "year": "2015",
+       "title": "Fully Convolutional Networks for Semantic Segmentation",
+       "venue": "CVPR 2015",
+       "url": "https://arxiv.org/abs/1411.4038",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "H. Noh, S. Hong, B. Han",
+       "year": "2015",
+       "title": "Learning Deconvolution Network for Semantic Segmentation",
+       "venue": "ICCV 2015",
+       "url": "https://arxiv.org/abs/1505.04366",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "O. Ronneberger, P. Fischer, T. Brox",
+       "year": "2015",
+       "title": "U-Net: Convolutional Networks for Biomedical Image Segmentation",
+       "venue": "MICCAI 2015",
+       "url": "https://arxiv.org/abs/1505.04597",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "J. Redmon, S. Divvala, R. Girshick, A. Farhadi",
+       "year": "2016",
+       "title": "You Only Look Once: Unified, Real-Time Object Detection",
+       "venue": "CVPR 2016",
+       "url": "https://arxiv.org/abs/1506.02640",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "V. Dumoulin, F. Visin",
+       "year": "2016",
+       "title": "A guide to convolution arithmetic for deep learning",
+       "venue": "arXiv:1603.07285",
+       "url": "https://arxiv.org/abs/1603.07285",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "V. Badrinarayanan, A. Kendall, R. Cipolla",
+       "year": "2017",
+       "title": "SegNet: A Deep Convolutional Encoder-Decoder Architecture for Image Segmentation",
+       "venue": "IEEE TPAMI 39(12) (arXiv 2015)",
+       "url": "https://arxiv.org/abs/1511.00561",
+       "access": "Open access"
+      }
+     ]
+    },
+    {
+     "n": 25,
+     "id": "dl-class25",
+     "title": "Convolution Filters: What They Learn",
+     "sub": "Composition of kernels, receptive fields and visualisation",
+     "date": "9 September",
+     "pages": 47,
+     "mb": 0.9,
+     "refs": [
+      {
+       "type": "Textbook",
+       "authors": "S. J. D. Prince",
+       "year": "2023",
+       "title": "Understanding Deep Learning",
+       "venue": "MIT Press",
+       "sections": "§10.5.1, Fig. 10.14",
+       "url": "https://udlbook.github.io/udlbook/",
+       "access": "Free online"
+      },
+      {
+       "type": "Textbook",
+       "authors": "C. M. Bishop, H. Bishop",
+       "year": "2024",
+       "title": "Deep Learning: Foundations and Concepts",
+       "venue": "Springer",
+       "sections": "§10.2.7–10.2.8 (Figs. 10.9–10.10, Exercise 10.8); §10.3 (Eqs. 10.6–10.12, Figs. 10.11–10.18); §10.6 (Eqs. 10.13–10.17, Fig. 10.32)",
+       "url": "https://www.bishopbook.com",
+       "access": "Free online"
+      },
+      {
+       "type": "Book",
+       "authors": "A. Hyvärinen, J. Hurri, P. O. Hoyer",
+       "year": "2009",
+       "title": "Natural Image Statistics",
+       "venue": "Springer",
+       "url": "https://doi.org/10.1007/978-1-84882-491-1",
+       "access": "Library/purchase"
+      },
+      {
+       "type": "Paper",
+       "authors": "D. H. Hubel, T. N. Wiesel",
+       "year": "1959",
+       "title": "Receptive fields of single neurones in the cat's striate cortex",
+       "venue": "Journal of Physiology 148(3), 574–591",
+       "url": "https://doi.org/10.1113/jphysiol.1959.sp006308",
+       "access": "Paywalled"
+      },
+      {
+       "type": "Paper",
+       "authors": "K. Fukushima",
+       "year": "1980",
+       "title": "Neocognitron: A self-organizing neural network model for a mechanism of pattern recognition unaffected by shift in position",
+       "venue": "Biological Cybernetics 36(4), 193–202",
+       "url": "https://doi.org/10.1007/bf00344251",
+       "access": "Paywalled"
+      },
+      {
+       "type": "Paper",
+       "authors": "Y. LeCun, B. Boser, J. S. Denker, D. Henderson, R. E. Howard, W. Hubbard, L. D. Jackel",
+       "year": "1989",
+       "title": "Backpropagation Applied to Handwritten Zip Code Recognition",
+       "venue": "Neural Computation 1(4), 541–551",
+       "url": "https://doi.org/10.1162/neco.1989.1.4.541",
+       "access": "Paywalled"
+      },
+      {
+       "type": "Paper",
+       "authors": "A. Krizhevsky, I. Sutskever, G. E. Hinton",
+       "year": "2012",
+       "title": "ImageNet Classification with Deep Convolutional Neural Networks",
+       "venue": "NeurIPS 2012 (Advances in Neural Information Processing Systems 25)",
+       "url": "https://papers.nips.cc/paper_files/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "M. D. Zeiler, R. Fergus",
+       "year": "2014",
+       "title": "Visualizing and Understanding Convolutional Networks",
+       "venue": "ECCV 2014 (arXiv 2013)",
+       "url": "https://arxiv.org/abs/1311.2901",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "K. Simonyan, A. Zisserman",
+       "year": "2015",
+       "title": "Very Deep Convolutional Networks for Large-Scale Image Recognition",
+       "venue": "ICLR 2015",
+       "url": "https://arxiv.org/abs/1409.1556",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "J. Yosinski, J. Clune, A. Nguyen, T. Fuchs, H. Lipson",
+       "year": "2015",
+       "title": "Understanding Neural Networks Through Deep Visualization",
+       "venue": "ICML 2015 Deep Learning Workshop",
+       "url": "https://arxiv.org/abs/1506.06579",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "I. J. Goodfellow, J. Shlens, C. Szegedy",
+       "year": "2015",
+       "title": "Explaining and Harnessing Adversarial Examples",
+       "venue": "ICLR 2015 (arXiv 2014)",
+       "url": "https://arxiv.org/abs/1412.6572",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "L. A. Gatys, A. S. Ecker, M. Bethge",
+       "year": "2015",
+       "title": "A Neural Algorithm of Artistic Style",
+       "venue": "arXiv:1508.06576",
+       "url": "https://arxiv.org/abs/1508.06576",
+       "access": "Open access"
+      },
+      {
+       "type": "Online resource",
+       "authors": "A. Mordvintsev, C. Olah, M. Tyka",
+       "year": "2015",
+       "title": "Inceptionism: Going Deeper into Neural Networks",
+       "venue": "Google Research Blog, 18 June 2015",
+       "url": "https://research.google/blog/inceptionism-going-deeper-into-neural-networks/",
+       "access": "Free online"
+      },
+      {
+       "type": "Paper",
+       "authors": "R. R. Selvaraju, M. Cogswell, A. Das, R. Vedantam, D. Parikh, D. Batra",
+       "year": "2017",
+       "title": "Grad-CAM: Visual Explanations from Deep Networks via Gradient-based Localization",
+       "venue": "ICCV 2017 (arXiv 2016)",
+       "url": "https://arxiv.org/abs/1610.02391",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "K. Eykholt, I. Evtimov, E. Fernandes, B. Li, A. Rahmati, C. Xiao, A. Prakash, T. Kohno, D. Song",
+       "year": "2018",
+       "title": "Robust Physical-World Attacks on Deep Learning Visual Classification",
+       "venue": "CVPR 2018",
+       "url": "https://arxiv.org/abs/1707.08945",
+       "access": "Open access"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rnn",
+   "name": "Recurrent networks and sequence models",
+   "lectures": [
+    {
+     "n": 26,
+     "id": "dl-class26",
+     "title": "Back-propagation Through Time",
+     "sub": "And bidirectional RNNs",
+     "date": "11 September",
+     "pages": 59,
+     "mb": 0.5,
+     "refs": [
+      {
+       "type": "Textbook",
+       "authors": "Goodfellow, I., Bengio, Y. & Courville, A.",
+       "year": "2016",
+       "title": "Deep Learning",
+       "venue": "MIT Press",
+       "sections": "10.1-10.2.2, 10.3",
+       "url": "https://www.deeplearningbook.org",
+       "access": "Free online"
+      },
+      {
+       "type": "Textbook",
+       "authors": "Jurafsky, D. & Martin, J. H.",
+       "year": "2026",
+       "title": "Speech and Language Processing (3rd ed. draft, August 2026)",
+       "venue": "Online draft",
+       "sections": "Ch. 14, 14.1, 14.4.2",
+       "url": "https://web.stanford.edu/~jurafsky/slp3/",
+       "access": "Free online"
+      },
+      {
+       "type": "Book",
+       "authors": "Graves, A.",
+       "year": "2012",
+       "title": "Supervised Sequence Labelling with Recurrent Neural Networks",
+       "venue": "Springer (Studies in Computational Intelligence 385)",
+       "url": "https://doi.org/10.1007/978-3-642-24797-2",
+       "access": "Library/purchase"
+      },
+      {
+       "type": "Paper",
+       "authors": "Rumelhart, D. E., Hinton, G. E. & Williams, R. J.",
+       "year": "1986",
+       "title": "Learning representations by back-propagating errors",
+       "venue": "Nature 323, 533-536",
+       "url": "https://doi.org/10.1038/323533a0",
+       "access": "Paywalled"
+      },
+      {
+       "type": "Paper",
+       "authors": "Elman, J. L.",
+       "year": "1990",
+       "title": "Finding structure in time",
+       "venue": "Cognitive Science 14, 179-211",
+       "url": "https://doi.org/10.1207/s15516709cog1402_1",
+       "access": "Paywalled"
+      },
+      {
+       "type": "Paper",
+       "authors": "Werbos, P. J.",
+       "year": "1990",
+       "title": "Backpropagation through time: what it does and how to do it",
+       "venue": "Proceedings of the IEEE 78, 1550-1560",
+       "url": "https://doi.org/10.1109/5.58337",
+       "access": "Paywalled"
+      },
+      {
+       "type": "Paper",
+       "authors": "Williams, R. J. & Peng, J.",
+       "year": "1990",
+       "title": "An efficient gradient-based algorithm for on-line training of recurrent network trajectories",
+       "venue": "Neural Computation 2(4), 490-501",
+       "url": "https://doi.org/10.1162/neco.1990.2.4.490",
+       "access": "Paywalled"
+      },
+      {
+       "type": "Paper",
+       "authors": "Siegelmann, H. T. & Sontag, E. D.",
+       "year": "1995",
+       "title": "On the computational power of neural nets",
+       "venue": "Journal of Computer and System Sciences 50, 132-150",
+       "url": "https://doi.org/10.1006/jcss.1995.1013",
+       "access": "Paywalled"
+      },
+      {
+       "type": "Paper",
+       "authors": "Schuster, M. & Paliwal, K. K.",
+       "year": "1997",
+       "title": "Bidirectional recurrent neural networks",
+       "venue": "IEEE Trans. Signal Processing 45, 2673-2681",
+       "url": "https://doi.org/10.1109/78.650093",
+       "access": "Paywalled"
+      }
+     ]
+    },
+    {
+     "n": 27,
+     "id": "dl-class27",
+     "title": "Encoder–Decoder Models",
+     "sub": "Sequence to sequence",
+     "date": "15 September",
+     "pages": 53,
+     "mb": 0.5,
+     "refs": [
+      {
+       "type": "Textbook",
+       "authors": "Goodfellow, I., Bengio, Y. & Courville, A.",
+       "year": "2016",
+       "title": "Deep Learning",
+       "venue": "MIT Press",
+       "sections": "10.2.1 (Eqs. 10.15-10.16, Figs. 10.4, 10.6), 10.2.3 (Eq. 10.34), 10.2.4 (Eq. 10.35, Figs. 10.9-10.10), 10.4 (Fig. 10.12)",
+       "url": "https://www.deeplearningbook.org",
+       "access": "Free online"
+      },
+      {
+       "type": "Textbook",
+       "authors": "Jurafsky, D. & Martin, J. H.",
+       "year": "2026",
+       "title": "Speech and Language Processing (3rd ed. draft, August 2026)",
+       "venue": "Online draft",
+       "sections": "Ch. 14: 14.2 (Eqs. 14.4-14.9, Fig. 14.5), 14.3.3 (Fig. 14.9), 14.7 (Eqs. 14.28-14.33, Figs. 14.16-14.19), 14.8 (Eqs. 14.34-14.37, Figs. 14.20-14.22); Ch. 13: 13.2, 13.4 (Fig. 13.7)",
+       "url": "https://web.stanford.edu/~jurafsky/slp3/",
+       "access": "Free online"
+      },
+      {
+       "type": "Paper",
+       "authors": "Shannon, C. E.",
+       "year": "1951",
+       "title": "Prediction and entropy of printed English",
+       "venue": "Bell System Technical Journal 30(1), 50-64",
+       "url": "https://doi.org/10.1002/j.1538-7305.1951.tb01366.x",
+       "access": "Paywalled"
+      },
+      {
+       "type": "Paper",
+       "authors": "Williams, R. J. & Zipser, D.",
+       "year": "1989",
+       "title": "A learning algorithm for continually running fully recurrent neural networks",
+       "venue": "Neural Computation 1(2), 270-280",
+       "url": "https://doi.org/10.1162/neco.1989.1.2.270",
+       "access": "Paywalled"
+      },
+      {
+       "type": "Paper",
+       "authors": "Mikolov, T., Karafiat, M., Burget, L., Cernocky, J. & Khudanpur, S.",
+       "year": "2010",
+       "title": "Recurrent neural network based language model",
+       "venue": "Interspeech 2010, 1045-1048",
+       "url": "https://www.isca-archive.org/interspeech_2010/mikolov10_interspeech.html",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "Cho, K., van Merrienboer, B., Gulcehre, C., Bahdanau, D., Bougares, F., Schwenk, H. & Bengio, Y.",
+       "year": "2014",
+       "title": "Learning phrase representations using RNN encoder-decoder for statistical machine translation",
+       "venue": "EMNLP 2014",
+       "url": "https://arxiv.org/abs/1406.1078",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "Sutskever, I., Vinyals, O. & Le, Q. V.",
+       "year": "2014",
+       "title": "Sequence to sequence learning with neural networks",
+       "venue": "NeurIPS 2014",
+       "url": "https://arxiv.org/abs/1409.3215",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "Bahdanau, D., Cho, K. & Bengio, Y.",
+       "year": "2015",
+       "title": "Neural machine translation by jointly learning to align and translate",
+       "venue": "ICLR 2015",
+       "url": "https://arxiv.org/abs/1409.0473",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "Luong, M.-T., Pham, H. & Manning, C. D.",
+       "year": "2015",
+       "title": "Effective approaches to attention-based neural machine translation",
+       "venue": "EMNLP 2015",
+       "url": "https://arxiv.org/abs/1508.04025",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "Bengio, S., Vinyals, O., Jaitly, N. & Shazeer, N.",
+       "year": "2015",
+       "title": "Scheduled sampling for sequence prediction with recurrent neural networks",
+       "venue": "NeurIPS 2015",
+       "url": "https://arxiv.org/abs/1506.03099",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "Ranzato, M., Chopra, S., Auli, M. & Zaremba, W.",
+       "year": "2016",
+       "title": "Sequence level training with recurrent neural networks",
+       "venue": "ICLR 2016",
+       "url": "https://arxiv.org/abs/1511.06732",
+       "access": "Open access"
+      }
+     ]
+    },
+    {
+     "n": 28,
+     "id": "dl-class28",
+     "title": "LSTM and Gated RNNs",
+     "sub": "Long-range dependencies, gated cells and gradient clipping",
+     "date": "16 September",
+     "pages": 49,
+     "mb": 0.4,
+     "refs": [
+      {
+       "type": "Textbook",
+       "authors": "Goodfellow, I., Bengio, Y. & Courville, A.",
+       "year": "2016",
+       "title": "Deep Learning",
+       "venue": "MIT Press",
+       "sections": "10.7 (Eqs. 10.36-10.39, Fig. 10.15), 10.8, 10.9, 10.10 (Eqs. 10.40-10.47, Fig. 10.16), 10.11 (Eqs. 10.48-10.52, Fig. 10.17), 10.12 (Fig. 10.18)",
+       "url": "https://www.deeplearningbook.org",
+       "access": "Free online"
+      },
+      {
+       "type": "Textbook",
+       "authors": "Jurafsky, D. & Martin, J. H.",
+       "year": "2026",
+       "title": "Speech and Language Processing (3rd ed. draft, August 2026)",
+       "venue": "Online draft",
+       "sections": "Ch. 14: 14.5 (Eqs. 14.20-14.27, Figs. 14.13-14.14), 14.5.1",
+       "url": "https://web.stanford.edu/~jurafsky/slp3/",
+       "access": "Free online"
+      },
+      {
+       "type": "Paper",
+       "authors": "Mozer, M. C.",
+       "year": "1992",
+       "title": "Induction of multiscale temporal structure",
+       "venue": "NeurIPS (NIPS 4), 1991 proceedings, publ. 1992",
+       "url": "https://papers.nips.cc/paper_files/paper/1991/hash/53fde96fcc4b4ce72d7739202324cd49-Abstract.html",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "Bengio, Y., Simard, P. & Frasconi, P.",
+       "year": "1994",
+       "title": "Learning long-term dependencies with gradient descent is difficult",
+       "venue": "IEEE Trans. Neural Networks 5(2), 157-166",
+       "url": "https://doi.org/10.1109/72.279181",
+       "access": "Paywalled"
+      },
+      {
+       "type": "Paper",
+       "authors": "Lin, T., Horne, B. G., Tino, P. & Giles, C. L.",
+       "year": "1996",
+       "title": "Learning long-term dependencies in NARX recurrent neural networks",
+       "venue": "IEEE Trans. Neural Networks 7(6), 1329-1338",
+       "url": "https://scholar.google.com/scholar?q=Learning+long-term+dependencies+in+NARX+recurrent+neural+networks",
+       "access": "Paywalled"
+      },
+      {
+       "type": "Paper",
+       "authors": "Hochreiter, S. & Schmidhuber, J.",
+       "year": "1997",
+       "title": "Long short-term memory",
+       "venue": "Neural Computation 9(8), 1735-1780",
+       "url": "https://doi.org/10.1162/neco.1997.9.8.1735",
+       "access": "Paywalled"
+      },
+      {
+       "type": "Paper",
+       "authors": "Gers, F. A., Schmidhuber, J. & Cummins, F.",
+       "year": "2000",
+       "title": "Learning to forget: continual prediction with LSTM",
+       "venue": "Neural Computation 12(10), 2451-2471",
+       "url": "https://doi.org/10.1162/089976600300015015",
+       "access": "Paywalled"
+      },
+      {
+       "type": "Paper",
+       "authors": "Jaeger, H. & Haas, H.",
+       "year": "2004",
+       "title": "Harnessing nonlinearity: predicting chaotic systems and saving energy in wireless communication",
+       "venue": "Science 304, 78-80",
+       "url": "https://doi.org/10.1126/science.1091277",
+       "access": "Paywalled"
+      },
+      {
+       "type": "Paper",
+       "authors": "Mikolov, T.",
+       "year": "2012",
+       "title": "Statistical Language Models Based on Neural Networks (PhD thesis)",
+       "venue": "Brno University of Technology",
+       "url": "https://www.fit.vutbr.cz/~imikolov/rnnlm/thesis.pdf",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "Pascanu, R., Mikolov, T. & Bengio, Y.",
+       "year": "2013",
+       "title": "On the difficulty of training recurrent neural networks",
+       "venue": "ICML 2013",
+       "url": "https://arxiv.org/abs/1211.5063",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "Cho, K., van Merrienboer, B., Gulcehre, C., Bahdanau, D., Bougares, F., Schwenk, H. & Bengio, Y.",
+       "year": "2014",
+       "title": "Learning phrase representations using RNN encoder-decoder for statistical machine translation",
+       "venue": "EMNLP 2014",
+       "url": "https://arxiv.org/abs/1406.1078",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "Chung, J., Gulcehre, C., Cho, K. & Bengio, Y.",
+       "year": "2014",
+       "title": "Empirical evaluation of gated recurrent neural networks on sequence modeling",
+       "venue": "arXiv preprint (NeurIPS 2014 DL Workshop)",
+       "url": "https://arxiv.org/abs/1412.3555",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "Graves, A., Wayne, G. & Danihelka, I.",
+       "year": "2014",
+       "title": "Neural Turing machines",
+       "venue": "arXiv:1410.5401",
+       "url": "https://arxiv.org/abs/1410.5401",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "Jozefowicz, R., Zaremba, W. & Sutskever, I.",
+       "year": "2015",
+       "title": "An empirical exploration of recurrent network architectures",
+       "venue": "ICML 2015",
+       "url": "https://proceedings.mlr.press/v37/jozefowicz15.html",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "Weston, J., Chopra, S. & Bordes, A.",
+       "year": "2015",
+       "title": "Memory networks",
+       "venue": "ICLR 2015 (arXiv 2014)",
+       "url": "https://arxiv.org/abs/1410.3916",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "Greff, K., Srivastava, R. K., Koutnik, J., Steunebrink, B. R. & Schmidhuber, J.",
+       "year": "2017",
+       "title": "LSTM: a search space odyssey",
+       "venue": "IEEE TNNLS 28(10)",
+       "url": "https://arxiv.org/abs/1503.04069",
+       "access": "Open access"
+      }
+     ]
+    },
+    {
+     "n": 29,
+     "id": "dl-class29",
+     "title": "RNNs for NLP Tasks",
+     "sub": "Language modelling, tagging and generation",
+     "date": "18 September",
+     "pages": 50,
+     "mb": 0.4,
+     "refs": [
+      {
+       "type": "Textbook",
+       "authors": "Goodfellow, I., Bengio, Y. & Courville, A.",
+       "year": "2016",
+       "title": "Deep Learning",
+       "venue": "MIT Press",
+       "sections": "10.2.3, 10.3, 10.5-10.6",
+       "url": "https://www.deeplearningbook.org",
+       "access": "Free online"
+      },
+      {
+       "type": "Textbook",
+       "authors": "Jurafsky, D. & Martin, J. H.",
+       "year": "2026",
+       "title": "Speech and Language Processing (3rd ed. draft, August 2026)",
+       "venue": "Online draft",
+       "sections": "Ch. 14: 14.2-14.4, 14.6; Ch. 3: 3.3, 3.7; Ch. 7: 7.6",
+       "url": "https://web.stanford.edu/~jurafsky/slp3/",
+       "access": "Free online"
+      },
+      {
+       "type": "Dataset/Text",
+       "authors": "O. Henry (William Sydney Porter)",
+       "year": "1905",
+       "title": "The Gift of the Magi",
+       "venue": "Project Gutenberg eBook #7256",
+       "url": "https://www.gutenberg.org/ebooks/7256",
+       "access": "Free online"
+      },
+      {
+       "type": "Paper",
+       "authors": "Shannon, C. E.",
+       "year": "1951",
+       "title": "Prediction and entropy of printed English",
+       "venue": "Bell System Technical Journal 30(1), 50-64",
+       "url": "https://doi.org/10.1002/j.1538-7305.1951.tb01366.x",
+       "access": "Paywalled"
+      },
+      {
+       "type": "Paper",
+       "authors": "Elman, J. L.",
+       "year": "1990",
+       "title": "Finding structure in time",
+       "venue": "Cognitive Science 14, 179-211",
+       "url": "https://doi.org/10.1207/s15516709cog1402_1",
+       "access": "Paywalled"
+      },
+      {
+       "type": "Paper",
+       "authors": "Pollack, J. B.",
+       "year": "1990",
+       "title": "Recursive distributed representations",
+       "venue": "Artificial Intelligence 46, 77-105",
+       "url": "https://doi.org/10.1016/0004-3702(90)90005-k",
+       "access": "Paywalled"
+      },
+      {
+       "type": "Paper",
+       "authors": "Schuster, M. & Paliwal, K. K.",
+       "year": "1997",
+       "title": "Bidirectional recurrent neural networks",
+       "venue": "IEEE Trans. Signal Processing 45, 2673-2681",
+       "url": "https://doi.org/10.1109/78.650093",
+       "access": "Paywalled"
+      },
+      {
+       "type": "Paper",
+       "authors": "Mikolov, T., Karafiat, M., Burget, L., Cernocky, J. & Khudanpur, S.",
+       "year": "2010",
+       "title": "Recurrent neural network based language model",
+       "venue": "Interspeech 2010, 1045-1048",
+       "url": "https://www.isca-archive.org/interspeech_2010/mikolov10_interspeech.html",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "Socher, R., Lin, C. C., Ng, A. Y. & Manning, C. D.",
+       "year": "2011",
+       "title": "Parsing natural scenes and natural language with recursive neural networks",
+       "venue": "ICML 2011",
+       "url": "https://icml.cc/2011/papers/125_icmlpaper.pdf",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "Schmidhuber, J.",
+       "year": "2012",
+       "title": "Self-delimiting neural networks",
+       "venue": "arXiv:1210.0118",
+       "url": "https://arxiv.org/abs/1210.0118",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "Graves, A., Mohamed, A. & Hinton, G.",
+       "year": "2013",
+       "title": "Speech recognition with deep recurrent neural networks",
+       "venue": "ICASSP 2013",
+       "url": "https://arxiv.org/abs/1303.5778",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "Graves, A.",
+       "year": "2013",
+       "title": "Generating sequences with recurrent neural networks",
+       "venue": "arXiv:1308.0850",
+       "url": "https://arxiv.org/abs/1308.0850",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "Socher, R., Perelygin, A., Wu, J., Chuang, J., Manning, C. D., Ng, A. & Potts, C.",
+       "year": "2013",
+       "title": "Recursive deep models for semantic compositionality over a sentiment treebank",
+       "venue": "EMNLP 2013, 1631-1642",
+       "url": "https://aclanthology.org/D13-1170/",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "Pascanu, R., Gulcehre, C., Cho, K. & Bengio, Y.",
+       "year": "2014",
+       "title": "How to construct deep recurrent neural networks",
+       "venue": "ICLR 2014",
+       "url": "https://arxiv.org/abs/1312.6026",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "Press, O. & Wolf, L.",
+       "year": "2017",
+       "title": "Using the output embedding to improve language models",
+       "venue": "EACL 2017",
+       "url": "https://arxiv.org/abs/1608.05859",
+       "access": "Open access"
+      },
+      {
+       "type": "Paper",
+       "authors": "Inan, H., Khosravi, K. & Socher, R.",
+       "year": "2017",
+       "title": "Tying word vectors and word classifiers: a loss framework for language modeling",
+       "venue": "ICLR 2017",
+       "url": "https://arxiv.org/abs/1611.01462",
+       "access": "Open access"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "books": [
+  {
+   "authors": "C. M. Bishop, H. Bishop",
+   "title": "Deep Learning: Foundations and Concepts",
+   "year": "2024",
+   "venue": "Springer",
+   "url": "https://www.bishopbook.com",
+   "classes": "15"
+  },
+  {
+   "authors": "S. J. D. Prince",
+   "title": "Understanding Deep Learning",
+   "year": "2023",
+   "venue": "MIT Press",
+   "url": "https://udlbook.github.io/udlbook/",
+   "classes": "15"
+  },
+  {
+   "authors": "Goodfellow, I., Bengio, Y. & Courville, A.",
+   "title": "Deep Learning",
+   "year": "2016",
+   "venue": "MIT Press",
+   "url": "https://www.deeplearningbook.org",
+   "classes": "4"
+  },
+  {
+   "authors": "Jurafsky, D. & Martin, J. H.",
+   "title": "Speech and Language Processing (3rd ed. draft, August 2026)",
+   "year": "2026",
+   "venue": "Online draft",
+   "url": "https://web.stanford.edu/~jurafsky/slp3/",
+   "classes": "4"
+  },
+  {
+   "authors": "R. Rojas",
+   "title": "Neural Networks: A Systematic Introduction",
+   "year": "1996",
+   "venue": "Springer",
+   "url": "https://www.inf.fu-berlin.de/inst/ag-ki/rojas_home/documents/1996/NeuralNetworks/neuron.pdf",
+   "classes": "2"
+  }
+ ],
+ "slides_fmt": "1,050"
+}
