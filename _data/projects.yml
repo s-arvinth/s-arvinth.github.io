@@ -12,7 +12,7 @@
 # Only PUBLIC GitHub repositories are linked here.
 
 - id: hpv-cervical-cancer-india
-  title: "HPV and cervical cancer in India"
+  title: "Towards cervical cancer elimination in India"
   groups:
     - logos:
         - { src: wsai-full.png, shape: square, alt: "Wadhwani School of Data Science and AI, IIT Madras" }
@@ -25,7 +25,7 @@
         - { src: icmr-nine.png, shape: wide, alt: "ICMR-NINE" }
       caption: 'In collaboration with <a href="https://icmrnine.org" target="_blank" rel="noopener">ICMR-NINE</a>'
   advisors: 'Advisors: <a href="https://wsai.iitm.ac.in/faculty/nirav-bhatt/" target="_blank" rel="noopener">Prof. Nirav Bhatt</a>, <a href="https://www.cse.iitb.ac.in/~ganesh/" target="_blank" rel="noopener">Prof. Ganesh Ramakrishnan</a>'
-  about: "Our work on cervical cancer in India brings several lines of research together: modelling the natural history of HPV infection and its progression to cervical cancer, alongside prevalence prediction, burden estimation, cost-effectiveness analysis and implementation under limited resources, to evaluate the impact of interventions and inform health policy. The shared goal is eliminating cervical cancer across India's states."
+  about: "Our work on cervical cancer in India brings several lines of research together: natural-history models that evaluate the impact of interventions, burden estimation, cost-effectiveness analysis and implementation under limited resources, to inform health policy with the shared goal of eliminating cervical cancer across India's states."
   subs:
     - id: hpv-testing
       title: "HPV testing for cervical cancer screening in India"
