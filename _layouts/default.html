@@ -14,7 +14,7 @@
 
     <!-- <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-icon-180x180.png"> -->
 
-    <title>{{page.title}}</title>
+    <title>{% if page.url == "/" or page.url == "/index.html" %}{{ site.name }}{% else %}{{ page.title }} | {{ site.name }}{% endif %}</title>
 
     <link href="/css/default.css" rel="stylesheet" type="text/css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
