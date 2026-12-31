@@ -27,7 +27,7 @@
   links:
     - { label: Code, url: "https://github.com/s-arvinth/amanhi-multistate-markov-malnutrition" }
 - title: "Understanding child growth patterns in the first two years of life: a SITAR analysis of AMANHI-ACT cohorts"
-  authors: "Sunil Sazawal<sup>†</sup>, Nirav Bhatt<sup>†</sup>, Rasheda Khanam<sup>†</sup>, Naveed Iqbal<sup>†</sup>, <b>Arvinth Shanmugam</b>, …, Usha Dhingra"
+  authors: "Sunil Sazawal<sup>†</sup>, <b>Arvinth Shanmugam</b><sup>†</sup>, Nirav Bhatt, Rasheda Khanam, Naveed Iqbal, …, Usha Dhingra"
   venue: Journal of Global Health
   status: Revised & resubmitted
   image: /img/pubs/sitar-model.png
